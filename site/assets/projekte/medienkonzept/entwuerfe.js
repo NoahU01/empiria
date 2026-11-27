@@ -2575,6 +2575,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 289,
     "reaktionen": 9,
     "kommentare": 3
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 405,
+    "reichweite": 296,
+    "reaktionen": 9,
+    "kommentare": 3
    }
   ],
   "bild": "rp39",
@@ -2634,6 +2641,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 218,
     "reaktionen": 11,
     "kommentare": 0
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 303,
+    "reichweite": 224,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp40",
@@ -2686,6 +2700,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 860,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 1130,
+    "reichweite": 868,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp41",
@@ -2731,6 +2752,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 397,
     "reaktionen": 15,
     "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 569,
+    "reichweite": 416,
+    "reaktionen": 15,
+    "kommentare": 0
    }
   ],
   "bild": "rp42",
@@ -2769,6 +2797,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 154,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 236,
+    "reichweite": 168,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp44",
@@ -2800,6 +2835,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 102,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 147,
+    "reichweite": 111,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp45",
@@ -2824,6 +2866,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 48,
     "reaktionen": 1,
     "kommentare": 0
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 160,
+    "reichweite": 114,
+    "reaktionen": 4,
+    "kommentare": 2
    }
   ],
   "bild": "rp46",
@@ -2841,7 +2890,15 @@ window.MK_ENTWUERFE = [
   "text": "Wenn du nicht bereit bist, drei Abende Netflix gegen YouTube zu tauschen, brauchst du dich nicht zu wundern, dass deine Kollegen dir voraus sind.\n\nIch bin kein Genie. Ich wende an, was da ist. Da ist inzwischen eine Menge, frei verfügbar für jeden.\n\nMit Google und KI gibt es keine Ausreden mehr. Wer wissen will, wie etwas geht, findet es an einem Abend.\n\nNur macht das kaum jemand. Lieber noch eine Folge.\n\nWas mich interessiert, mache ich mit Vollgas. KI hat mich interessiert. Also habe ich abends angefangen, statt die nächste Serie zu starten.\n\nWelche Serie hast du zuletzt durchgeschaut, und was hättest du in der Zeit lernen können?",
   "status": "veroeffentlicht",
   "datum": "2026-11-27",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 276,
+    "reichweite": 219,
+    "reaktionen": 5,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp47",
   "format": "Werkstatt · Foto mit Wort",
   "offen": "",
