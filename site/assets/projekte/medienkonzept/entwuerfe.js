@@ -2912,14 +2912,14 @@ window.MK_ENTWUERFE = [
   "art": "Weitergedacht · Foto mit Satz",
   "kern": "„Ich überlege, wie ich mit den bestehenden Regeln am besten gewinne. Das mache ich auch beim Monopoly.“",
   "text": "„Ich überlege, wie ich mit den bestehenden Regeln am besten gewinne. Das mache ich auch beim Monopoly.“\n\nSo antworte ich, wenn mir jemand vorwirft, ich würde Konzernregeln umgehen.\n\nWer die Regeln am besten kennt, gewinnt. Beim Spiel, im Steuerrecht und im Unternehmen.\n\nKein Haus hat seine Regeln und Zuständigkeiten als Gesamtlogik gebaut. Es gibt immer Stellen, an denen sie nicht zusammenpassen.\n\nWenn deine wichtigste Frage ist, wer noch alles zuständig sein könnte, kommst du keinen Meter voran.\n\nIch halte es so. Gesetze akzeptiere ich. Regeln biege ich, ohne sie zu brechen. Strukturen baue ich um.\n\nWas Menschen geschaffen haben, darf man hinterfragen.\n\nWelche Regel in deinem Haus kennst du gut genug, um mit ihr zu gewinnen?",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-11-28",
   "kennzahlen": [],
   "bild": "rp49",
   "format": "Weitergedacht · Foto mit Satz",
   "offen": "",
   "termin": "Sa 28.11.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7532333818926571520"
  },
  {
   "id": 154,
