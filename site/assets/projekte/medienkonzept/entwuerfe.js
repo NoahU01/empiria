@@ -2648,6 +2648,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 224,
     "reaktionen": 11,
     "kommentare": 0
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 305,
+    "reichweite": 226,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp40",
@@ -2707,6 +2714,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 868,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 1136,
+    "reichweite": 871,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp41",
@@ -2759,6 +2773,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 416,
     "reaktionen": 15,
     "kommentare": 0
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 578,
+    "reichweite": 425,
+    "reaktionen": 15,
+    "kommentare": 0
    }
   ],
   "bild": "rp42",
@@ -2804,6 +2825,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 168,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 248,
+    "reichweite": 177,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp44",
@@ -2842,6 +2870,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 111,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 150,
+    "reichweite": 113,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp45",
@@ -2873,6 +2908,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 114,
     "reaktionen": 4,
     "kommentare": 2
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 187,
+    "reichweite": 131,
+    "reaktionen": 4,
+    "kommentare": 2
    }
   ],
   "bild": "rp46",
@@ -2897,6 +2939,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 219,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 603,
+    "reichweite": 481,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp47",
@@ -2914,7 +2963,15 @@ window.MK_ENTWUERFE = [
   "text": "„Ich überlege, wie ich mit den bestehenden Regeln am besten gewinne. Das mache ich auch beim Monopoly.“\n\nSo antworte ich, wenn mir jemand vorwirft, ich würde Konzernregeln umgehen.\n\nWer die Regeln am besten kennt, gewinnt. Beim Spiel, im Steuerrecht und im Unternehmen.\n\nKein Haus hat seine Regeln und Zuständigkeiten als Gesamtlogik gebaut. Es gibt immer Stellen, an denen sie nicht zusammenpassen.\n\nWenn deine wichtigste Frage ist, wer noch alles zuständig sein könnte, kommst du keinen Meter voran.\n\nIch halte es so. Gesetze akzeptiere ich. Regeln biege ich, ohne sie zu brechen. Strukturen baue ich um.\n\nWas Menschen geschaffen haben, darf man hinterfragen.\n\nWelche Regel in deinem Haus kennst du gut genug, um mit ihr zu gewinnen?",
   "status": "veroeffentlicht",
   "datum": "2026-11-28",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 121,
+    "reichweite": 66,
+    "reaktionen": 2,
+    "kommentare": 1
+   }
+  ],
   "bild": "rp49",
   "format": "Weitergedacht · Foto mit Satz",
   "offen": "",
