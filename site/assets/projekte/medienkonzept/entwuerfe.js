@@ -2721,6 +2721,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 871,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 1138,
+    "reichweite": 873,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp41",
@@ -2780,6 +2787,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 425,
     "reaktionen": 15,
     "kommentare": 0
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 583,
+    "reichweite": 430,
+    "reaktionen": 15,
+    "kommentare": 0
    }
   ],
   "bild": "rp42",
@@ -2832,6 +2846,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 177,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 256,
+    "reichweite": 184,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp44",
@@ -2877,6 +2898,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 113,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 156,
+    "reichweite": 118,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp45",
@@ -2915,6 +2943,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 131,
     "reaktionen": 4,
     "kommentare": 2
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 205,
+    "reichweite": 143,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp46",
@@ -2946,6 +2981,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 481,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 732,
+    "reichweite": 589,
+    "reaktionen": 7,
+    "kommentare": 2
    }
   ],
   "bild": "rp47",
@@ -2970,6 +3012,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 66,
     "reaktionen": 2,
     "kommentare": 1
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 313,
+    "reichweite": 198,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp49",
@@ -2987,7 +3036,15 @@ window.MK_ENTWUERFE = [
   "text": "„Die Zusammenarbeit mit Daniel ist wirklich anstrengend.“\n\nVor uns lagen drei Tage Klausur im Hotel, und das war der erste Eindruck, den das Team von mir bekam. Denn genau so hatte mich der Vorstand damals vorgestellt.\n\nGemeint war es als Lob. Ich pushe, ich hinterfrage, ich fordere heraus und wechsle die Perspektive.\n\nAnstrengend bin ich, weil ich unbequeme Fragen stelle, die zum Denken anregen. Und hoffentlich nur deshalb. 😉\n\nDie Leute, mit denen ich arbeite, haben einen hohen Anspruch, viele Themen und viel Feuer. Einfach ist das für keinen von uns. Wäre es ein Selbstläufer, bräuchte man mich nicht.\n\nJetzt du: Wann hat dich zuletzt jemand so richtig gefordert? Und hat es dein Thema weitergebracht?",
   "status": "veroeffentlicht",
   "datum": "2026-11-29",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 273,
+    "reichweite": 169,
+    "reaktionen": 6,
+    "kommentare": 1
+   }
+  ],
   "bild": "rp53",
   "format": "Geschichte · Foto pur",
   "offen": "",
