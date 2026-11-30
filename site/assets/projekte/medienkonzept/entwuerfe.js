@@ -3107,14 +3107,14 @@ window.MK_ENTWUERFE = [
   "art": "Frage · Foto mit Verlauf und Wort",
   "kern": "„Dabei sein ist alles“ gilt im Job nicht – wir werden als Profis bezahlt: entweder wir entscheiden uns für ein Projekt und machen es, oder bewusst nicht.",
   "text": "„Dabei sein ist alles“ gilt im Job nicht.\n\nWir sind da alle als Profis unterwegs. Wir werden dafür bezahlt, diesen Job zu machen. Wie soll da jemand ernsthaft sagen, dass es reicht, dabei zu sein?\n\nBei einem Projekt gibt es für mich zwei Möglichkeiten.\n\nEntweder wir entscheiden uns dafür. Dann ist es wichtig für den Erfolg des Unternehmens, und dann wird es gemacht, weil wir genau dafür alle da sind.\n\nOder wir lassen es bewusst bleiben, und das ist völlig in Ordnung. Etwas Drittes gibt es für mich nicht.\n\nTrotzdem sehe ich das Dritte ständig. Ein Projekt läuft nebenher, keiner stoppt es, keiner treibt es. Am Ende stecken Zeit und Geld drin, und das Ergebnis landet in der Schublade. Ich habe keine Lust, für die Tonne zu arbeiten.\n\nWenn bei dir gerade so ein Projekt mitläuft, entscheide dich. Entweder ganz oder gar nicht.",
-  "status": "entwurf",
+  "status": "veroeffentlicht",
   "datum": "2026-11-30",
   "kennzahlen": [],
   "bild": "rp50",
   "format": "Frage · Foto mit Verlauf und Wort",
   "offen": "",
   "termin": "Mo 30.11.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533126883958259713"
  },
  {
   "id": 152,
@@ -3187,7 +3187,7 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · Foto pur",
   "kern": "Mit Anfang 30 auf dem Weg zum Hauptabteilungsleiter habe ich mich selbstständig gemacht – aus Logik: „Ich hätte es mir nie verziehen.“",
   "text": "„Ich hätte es mir nie verziehen.“\n\nMit Anfang 30 habe ich zwei Abteilungen geleitet und war auf dem Weg zum Hauptabteilungsleiter, als ich mich selbstständig gemacht habe.\n\nMein Vater hat mich unterstützt, auch wenn er es verrückt fand.\n\nFür mich war es Logik. Die Boxen waren abgehakt, ein Wiedereinstieg jederzeit möglich. Und über Geschäftsmodelle hatte ich schon immer nachgedacht.\n\nHätte ich es nie ausprobiert, wären all diese Gedanken Quatsch gewesen. Oder reines Hobby.\n\nMein damaliger Arbeitgeber ist mir sehr entgegengekommen. Dafür bin ich bis heute dankbar.\n\nWenn du gerade vor so einem Schritt stehst, stelle dir eine Frage: Was passiert, wenn es schiefgeht?\n\nBei mir war die Antwort: Dann steige ich wieder ein. Damit war die Entscheidung klar.",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-05",
   "kennzahlen": [],
   "bild": "rp55",
