@@ -3203,7 +3203,7 @@ window.MK_ENTWUERFE = [
   "art": "Szene · Foto mit Sprachnachricht",
   "kern": "Menschen wachsen lassen: kurze Regelkontakte, Rückhalt und die Sache auf den einen Punkt herunterbrechen, bis die Person im Driver Seat sitzt.",
   "text": "„Mache es genau so, es wird funktionieren.“\n\nDiesen Satz schicke ich auch mal per Sprachnachricht.\n\nMit einigen Führungskräften arbeite ich in kurzen Regelkontakten. Ein Anruf, ein kurzer Termin, eine Sprachnachricht. Den großen Strategieworkshop alle drei Monate braucht es dafür selten.\n\nMeine Aufgabe dabei: die Sache auf den einen Punkt herunterbrechen, der zum Erfolg führt. Damit es einfacher wird.\n\nUnd Rückhalt geben, wenn jemand den nächsten Schritt gehen will und noch zögert.\n\nIrgendwann merkt die Person, dass sie selbst im Driver Seat sitzt.\n\nDa geht mir das Herz auf.\n\nWenn du ein Team führst: Wann hast du zuletzt jemandem gesagt „Mache es genau so“?",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-06",
   "kennzahlen": [],
   "bild": "rp56",
