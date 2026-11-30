@@ -18,8 +18,9 @@ def sektionen(NAME, vb, SYS):
         return '<section class="p vollbild" id="%s">%s<span class="chip">%s</span><div class="verlauf" style="height:14%%"></div>%s</section>' % (pid, vb(bild, pos), chip, weiss_name)
 
     def kritzel(pid, bild, pos, text, links=520, oben=150, breite=500, durchgestrichen=False, groesse=92):
-        strich = ('<svg viewBox="0 0 1080 1350" style="position:absolute;inset:0" fill="none" stroke="#e8261c" stroke-width="9" stroke-linecap="round">'
-                  '<path d="M%d %d C %d %d, %d %d, %d %d"/></svg>' % (links - 20, oben + 70, links + 160, oben + 40, links + 330, oben + 80, links + breite - 30, oben + 50)) if durchgestrichen else ""
+        f = groesse / 120  # Strich wächst mit der Schrift (Daniel 30.11.2026: „Kickoff“ präsenter)
+        strich = ('<svg viewBox="0 0 1080 1350" style="position:absolute;inset:0" fill="none" stroke="#e8261c" stroke-width="%d" stroke-linecap="round">'
+                  '<path d="M%d %d C %d %d, %d %d, %d %d"/></svg>' % (round(9 * f), links - 20, oben + 70 * f, links + breite * .3, oben + 40 * f, links + breite * .65, oben + 80 * f, links + breite - 30, oben + 50 * f)) if durchgestrichen else ""
         return """<section class="p vollbild" id="%s">%s
   <p style="position:absolute;left:%dpx;top:%dpx;width:%dpx;transform:rotate(-4deg);font:700 %dpx/1.02 Caveat,cursive;color:#1a1817">%s</p>%s
 </section>""" % (pid, vb(bild, pos), links, oben, breite, groesse, text, strich)
@@ -51,7 +52,7 @@ def sektionen(NAME, vb, SYS):
         pur("rp48", "foto-sw-hoodie.jpg", "50% 30%"),                                        # 03.12. (149) bis Daniels Foto der gelben E-Gitarre kommt
         satz_oben("rp49", "foto-gold.jpg", "50% 30%", "Regeln biegen,<br>ohne sie zu brechen."),  # 28.11. (150) Monopoly – Porträt statt Spielbrett
         wort("rp50", "foto-arena.jpg", "40% 50%", "Vollgas."),                               # 30.11. (151) Mannschaft, die gewinnt
-        kritzel("rp51", "foto-konferenz-lang.jpg", "35% 50%", "Kickoff", 580, 220, 420, True, 120),  # 01.12. (152) gestrichener Kickoff
+        kritzel("rp51", "foto-konferenz-lang.jpg", "35% 50%", "Kickoff", 415, 260, 540, True, 220),  # 01.12. (152) gestrichener Kickoff
         pur("rp52", "foto-unterwegs-laptop.jpg", "45% 50%"),                                 # 02.12. (153) Entwurf zum Anfassen
         pur("rp53", "foto-praesentation.jpg", "35% 50%"),                                    # 29.11. (154) „sehr anstrengend“ – Satz bleibt im Text
         uhr("rp54", "foto-tagungsort.jpg", "45% 50%", "Mittwoch, 14:21 · nach der Mittagspause"),  # 04.12. (155) echte Aufnahmezeit
