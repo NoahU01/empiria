@@ -65,7 +65,7 @@ def sektionen(NAME, vb, SYS):
         satz_oben("rp49", "foto-gold.jpg", "50% 30%", "Regeln biegen,<br>ohne sie zu brechen."),  # 28.11. (150) Monopoly – Porträt statt Spielbrett
         wort("rp50", "foto-arena.jpg", "40% 50%", "Wir sind nicht<br>bei Olympia."),                        # 30.11. (151) Dabei sein ist alles gilt im Job nicht
         kritzel("rp51", "foto-konferenz-lang.jpg", "35% 50%", "Kickoff", 415, 260, 540, True, 220),  # 01.12. (152) gestrichener Kickoff
-        frage_gross("rp52", "foto-unterwegs-laptop.jpg", "45% 50%", "Was greifbar ist,<br>wird angreifbar."),  # 02.12. (153) greifbar = angreifbar
+        frage_gross("rp52", "foto-unterwegs-laptop.jpg", "45% 50%", "Was greifbar ist,<br>wird angreifbar.<span style=\"display:block;margin-top:64px;font-size:46px;font-weight:600;letter-spacing:0\">… und genau das will ich!</span>"),  # 02.12. (153) greifbar = angreifbar
         pur("rp53", "foto-praesentation.jpg", "35% 50%"),                                    # 29.11. (154) „sehr anstrengend“ – Satz bleibt im Text
         uhr("rp54", "foto-gang.jpg", "47% 50%", "Dienstag, 14:10 · nach der Mittagspause"),  # 04.12. (155) Walk and Talk, echte Aufnahmezeit IMG_5200
         pur("rp55", "foto-buero-stehend.jpg", "55% 50%"),                                    # 05.12. (156) Selbstständigkeit
