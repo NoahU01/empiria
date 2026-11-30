@@ -3123,7 +3123,7 @@ window.MK_ENTWUERFE = [
   "art": "Szene · Kritzelei auf dem Foto",
   "kern": "Der Kickoff hätte mehr geschadet als genutzt – Einzelgespräche statt großer Runde, danach Rekordzeit.",
   "text": "Der Kickoff hätte mehr geschadet als genutzt. Also habe ich ihn gestrichen.\n\nRiesiger Aufwand, alle am Tisch, jeder in seiner Rolle, vom Vertrieb über das Aktuariat bis hin zur IT. Die langsamen Mühlen hätten wir damit gleich zu Beginn zementiert.\n\nStattdessen habe ich mit jedem Einzelnen gesprochen, so wie es in den Kalender gepasst hat.\n\nJeder hatte seine eigene Bühne und musste keine Maske aufsetzen. Ich konnte heraushören, was jeden motiviert und welches Problem ich ihm lösen kann.\n\nErst danach kam das gemeinsame Briefing. Das lief auf einem anderen Level.\n\nDie Leute waren mit Begeisterung dabei, und das Projekt lief in Rekordzeit.\n\nDen Kickoff hat übrigens niemand vermisst.",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-01",
   "kennzahlen": [],
   "bild": "rp51",
