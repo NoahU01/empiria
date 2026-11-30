@@ -51,7 +51,7 @@ def sektionen(NAME, vb, SYS):
         pur("rp47", "foto-buero-flagge.jpg", "75% 40%"),  # foto-schreiben lief schon am 27.10.                         # 27.11. (148) drei Abende
         pur("rp48", "foto-sw-hoodie.jpg", "50% 30%"),                                        # 03.12. (149) bis Daniels Foto der gelben E-Gitarre kommt
         satz_oben("rp49", "foto-gold.jpg", "50% 30%", "Regeln biegen,<br>ohne sie zu brechen."),  # 28.11. (150) Monopoly – Porträt statt Spielbrett
-        wort("rp50", "foto-arena.jpg", "40% 50%", "Vollgas."),                               # 30.11. (151) Mannschaft, die gewinnt
+        wort("rp50", "foto-arena.jpg", "40% 50%", "Wir sind nicht<br>bei Olympia."),                        # 30.11. (151) Dabei sein ist alles gilt im Job nicht
         kritzel("rp51", "foto-konferenz-lang.jpg", "35% 50%", "Kickoff", 415, 260, 540, True, 220),  # 01.12. (152) gestrichener Kickoff
         pur("rp52", "foto-unterwegs-laptop.jpg", "45% 50%"),                                 # 02.12. (153) Entwurf zum Anfassen
         pur("rp53", "foto-praesentation.jpg", "35% 50%"),                                    # 29.11. (154) „sehr anstrengend“ – Satz bleibt im Text
