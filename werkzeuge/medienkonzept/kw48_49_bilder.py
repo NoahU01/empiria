@@ -38,6 +38,18 @@ def sektionen(NAME, vb, SYS):
         return """<section class="p vollbild" id="%s">%s<div class="verlauf" style="height:50%%"></div>
   <p style="position:absolute;left:72px;right:72px;bottom:96px;font:800 84px/1.06 Poppins,sans-serif;letter-spacing:-.02em;color:#fff">%s</p></section>""" % (pid, vb(bild, pos), satz)
 
+    def sprachnachricht(pid, bild, pos, dauer):
+        # Foto mit Sprachnachricht-Blase: dunkle Blase, gelber Abspielknopf, Wellenform (Daniel 30.11.2026: nie Schwarz auf Weiß)
+        hoehen = [18, 34, 52, 28, 64, 44, 80, 56, 36, 70, 92, 60, 40, 76, 50, 30, 62, 84, 46, 26, 58, 38, 22, 48, 30, 18]
+        balken = "".join('<i style="display:block;width:9px;height:%dpx;border-radius:5px;background:#fff;opacity:%s"></i>' % (h, "1" if k < 11 else ".45") for k, h in enumerate(hoehen))
+        return """<section class="p vollbild" id="%s">%s<div class="verlauf" style="height:38%%"></div>
+  <div style="position:absolute;left:64px;right:64px;bottom:132px;display:flex;align-items:center;gap:30px;padding:22px 40px 22px 22px;border-radius:60px;background:rgba(26,24,23,.9)">
+    <span style="flex:none;width:96px;height:96px;border-radius:50%%;background:#ffed00;display:flex;align-items:center;justify-content:center">
+      <svg width="38" height="43" viewBox="0 0 44 50" style="margin-left:6px"><path d="M4 3 L41 25 L4 47 Z" fill="#1a1817"/></svg></span>
+    <span style="flex:1;display:flex;align-items:center;justify-content:space-between;height:96px">%s</span>
+    <span style="flex:none;font:600 38px Poppins,sans-serif;color:#fff">%s</span>
+  </div>%s</section>""" % (pid, vb(bild, pos), balken, dauer, weiss_name)
+
     def satzkarte(pid, satz, groesse=104):
         # Satzkarte der Woche: Schwarz auf Weiß, ohne Markierung
         return """<section class="p" id="%s" style="padding:84px;background:#fff">
@@ -57,5 +69,5 @@ def sektionen(NAME, vb, SYS):
         pur("rp53", "foto-praesentation.jpg", "35% 50%"),                                    # 29.11. (154) „sehr anstrengend“ – Satz bleibt im Text
         uhr("rp54", "foto-gang.jpg", "47% 50%", "Dienstag, 14:10 · nach der Mittagspause"),  # 04.12. (155) Walk and Talk, echte Aufnahmezeit IMG_5200
         pur("rp55", "foto-buero-stehend.jpg", "55% 50%"),                                    # 05.12. (156) Selbstständigkeit
-        satzkarte("rp56", "„Da geht mir das Herz auf.“", 112),                              # 06.12. (157)
+        sprachnachricht("rp56", "foto-zeigt.jpg", "62% 50%", "0:14"),                         # 06.12. (157) Sprachnachricht statt Satzkarte
     ]
