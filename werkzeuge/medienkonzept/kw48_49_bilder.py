@@ -55,7 +55,7 @@ def sektionen(NAME, vb, SYS):
         kritzel("rp51", "foto-konferenz-lang.jpg", "35% 50%", "Kickoff", 415, 260, 540, True, 220),  # 01.12. (152) gestrichener Kickoff
         pur("rp52", "foto-unterwegs-laptop.jpg", "45% 50%"),                                 # 02.12. (153) Entwurf zum Anfassen
         pur("rp53", "foto-praesentation.jpg", "35% 50%"),                                    # 29.11. (154) „sehr anstrengend“ – Satz bleibt im Text
-        uhr("rp54", "foto-tagungsort.jpg", "45% 50%", "Mittwoch, 14:21 · nach der Mittagspause"),  # 04.12. (155) echte Aufnahmezeit
+        uhr("rp54", "foto-gang.jpg", "47% 50%", "Dienstag, 14:10 · nach der Mittagspause"),  # 04.12. (155) Walk and Talk, echte Aufnahmezeit IMG_5200
         pur("rp55", "foto-buero-stehend.jpg", "55% 50%"),                                    # 05.12. (156) Selbstständigkeit
         satzkarte("rp56", "„Da geht mir das Herz auf.“", 112),                              # 06.12. (157)
     ]
