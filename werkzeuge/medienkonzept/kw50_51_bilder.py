@@ -57,6 +57,7 @@ def sektionen(NAME, vb, SYS):
   %s</section>""" % (pid, LORA % groesse, satz, NAME)
 
     return [
+        satz_unten("rp71", "foto-anzug-balkon.jpg", "45% 50%", "Was kann ich ihm bis zum nächsten Termin abnehmen?"),  # 06.12. neuer Post (Daniel 01.12.2026), Umsetzungsturbo
         kritzel("rp57", "foto-polo-brille.jpg", "50% 40%", "8,49 %?!", 50, 40, 620, False, 150),          # 07.12. (176) 29 Händler
         frage_gross("rp58", "foto-chesterfield-anzug.jpg", "50% 40%", "Der Vorstand<br>wartet auf dich."),       # 08.12. (177) nur ich verstanden
         satz_oben("rp59", "foto-skizzenwand.jpg", "50% 40%", "Der Porsche macht dich<br>nicht zum besseren Fahrer."),  # 09.12. (178) KI-Agenten
