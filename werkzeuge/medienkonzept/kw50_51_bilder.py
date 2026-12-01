@@ -62,13 +62,13 @@ def sektionen(NAME, vb, SYS):
         satz_oben("rp59", "foto-skizzenwand.jpg", "50% 40%", "Der Porsche macht dich<br>nicht zum besseren Fahrer."),  # 09.12. (178) KI-Agenten
         wort("rp60", "foto-gang-orange.jpg", "50% 40%", "Alarmmodus."),                                        # 10.12. (179) beförderte Führungskraft
         # rp61 Bühne gestrichen (Daniel 01.12.2026: Thema und Bild hatten wir schon)                                                 # 11.12. (180) Vertriebstagung
-        satz_unten("rp62", "foto-chesterfield-seitlich.jpg", "50% 40%", "Hauptsache, das Ding läuft."),          # 12.12. (181) Rampenlicht
+        satz_unten("rp62", "foto-polo-besprechung.jpg", "50% 40%", "Hauptsache, das Ding läuft."),  # Chesterfield-Serie schon am 08.12.          # 12.12. (181) Rampenlicht
         pur("rp63", "foto-atrium-anzug.jpg", "50% 40%"),  # sw-flipcharts lief schon als v1                                             # 13.12. (182) keinen Strategieberater
         pur("rp64", "foto-seminar-brezel.jpg", "55% 50%"),  # Folie „3 goldene Regeln“ erzählt das Seminar# 14.12. (183) Schublade
         satz_oben("rp65", "foto-draussen-schal.jpg", "45% 50%", "Fachlich recht haben<br>reicht im Vorstand nicht."),  # 15.12. (184) Entscheider impfen
         satz_unten("rp66", "foto-leinwand-pullover.jpg", "50% 50%", "Die erste Seite entscheidet."),             # 16.12. (185) falsche Flugebene
         pur("rp67", "foto-zehn-meter.jpg", "50% 50%"),                                                       # 17.12. (186) LinkedIn-Skeptiker
-        wort("rp68", "foto-flughafen-kappe.jpg", "55% 50%", "Vertrauen."),                                    # 18.12. (187) London
+        wort("rp68", "foto-london-shard.jpg", "50% 40%", "Vertrauen."),  # London, The Shard (Daniel 01.12.2026: Flughafen verbindet keiner mit London)                                   # 18.12. (187) London
         frage_gross("rp69", "foto-strickpulli.jpg", "50% 40%", "Warten ist<br>keine Strategie."),               # 19.12. (188) Abi
         pur("rp70", "foto-besprechung-hemd.jpg", "60% 50%"),                                                 # 20.12. (189) mittendrin
     ]
