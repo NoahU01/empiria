@@ -31,10 +31,10 @@ def bauen():
     s1 = seite(titelseite(
         "BudgetRetter · Klärungssprint", 'Mit klarem Zielbild<br><span class="hl">in 2027 starten.</span>',
         "Wie würdest Du Deinen Bereich morgen neu gründen? Im Klärungssprint beantworten wir diese Frage noch im Dezember. "
-        "Mitte Januar startest Du mit Zielbild, Stoßrichtungen und Fahrplan ins neue Jahr.",
+        "Im Januar startest Du auf einer sauberen Basis ins neue Jahr: mit Zielbild, Stoßrichtungen und Fahrplan.",
         WECKER,
-        [("Für wen", "Abteilungs- &amp; Bereichsleitungen"), ("Im Dezember", "Gespräche und Workshop-Tag"),
-         ("Ergebnis", "Mitte Januar 2027"), ("Rechnung", "Noch in diesem Jahr")]))
+        [("Für wen", "Abteilungs- &amp; Bereichsleitungen"), ("Im Dezember", "Alle drei Schritte"),
+         ("Im Januar", "Start auf sauberer Basis"), ("Rechnung", "Noch in diesem Jahr")]))
 
     vorliegt = [
         ("", "Zielbild und Grundstory", "<p>Wofür Dein Bereich steht, welches Problem er löst und welchen Mehrwert er stiftet.</p>"),
@@ -45,16 +45,16 @@ def bauen():
     s2 = seite(
         kopf(T) + '<div class="rand weiss" style="padding-top:12mm">' + kicker("So läuft der Klärungssprint")
         + '<h2>Drei Schritte, <span class="hl">ein Ergebnis.</span></h2>'
-        + '<p class="lead">Im Dezember hören wir zu und legen gemeinsam fest. Über den Jahreswechsel arbeiten wir alles aus.</p>'
+        + '<p class="lead">Alle drei Schritte liegen im Dezember. Im Januar startest Du auf einer sauberen Basis ins neue Jahr.</p>'
         + zeitstrahl([("01", "Zuhören und entwerfen",
-                       "Im Dezember schildern Du und die Personen, die Deinen Bereich prägen, in Einzelgesprächen ihre Sicht. "
+                       "Du und die Personen, die Deinen Bereich prägen, schildern in Einzelgesprächen ihre Sicht. "
                        "Daraus entsteht ein erster Entwurf mit Skizzen."),
                       ("02", "Schärfen und festlegen",
                        "Am Workshop-Tag schärfen wir den Entwurf und leiten erste Stoßrichtungen ab, mit der Frage: "
                        "Woran wären wir in zwei bis drei Jahren gescheitert? Am Abend steht fest, was ab Januar passiert."),
                       ("03", "Sauber ausarbeiten",
-                       "Über den Jahreswechsel arbeitet Daniel die Ergebnisse aus. Mitte Januar liegen die Unterlagen vor.")])
-        + kicker("Was Mitte Januar vorliegt").replace('class="kicker"', 'class="kicker" style="margin-top:9mm"')
+                       "Daniel arbeitet die Ergebnisse des Workshops sauber aus. Noch im Dezember liegen die Unterlagen vor.")])
+        + kicker("Womit Du ins neue Jahr startest").replace('class="kicker"', 'class="kicker" style="margin-top:9mm"')
         + liste(vorliegt)
         # Kontakt kompakt: die drei Kontaktdaten in einer Zeile (Klasse team3 wie im
         # Strategie-PDF). Mit Foto passt der Ablauf nicht mehr auf zwei Seiten.
