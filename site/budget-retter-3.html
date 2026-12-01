@@ -21,6 +21,26 @@
    sich gegenseitig. Die Kachel steht dort, wo sie eine Aufgabe hat: am
    Telefon und im Briefkopf der Rechnung. */
 
+/* ---- Timer -------------------------------------------------------------
+   Mittig direkt ueber dem Knopf: erst der Grund, dann die Handlung.
+   Ziffern in Lora mit tabellarischen Zahlen, damit beim Zaehlen nichts
+   springt. */
+.br-count { margin: 0 auto clamp(16px,2vw,22px); text-align: center; }
+.br-count-txt { display: block; font-size: .72rem; letter-spacing: .16em;
+                text-transform: uppercase; color: var(--grey-50); font-weight: 600;
+                margin-bottom: 10px; }
+.br-uhr { display: inline-flex; align-items: flex-start; justify-content: center; gap: 0; }
+.br-feldchen { display: flex; flex-direction: column; align-items: center; gap: 4px;
+               min-width: clamp(56px,6vw,74px); }
+.br-feldchen b { font-family: var(--font-serif); font-weight: 700;
+                 font-size: clamp(1.9rem,3.2vw,2.6rem); line-height: .94; color: var(--ink);
+                 font-variant-numeric: tabular-nums; }
+.br-feldchen small { font-size: .58rem; letter-spacing: .14em; text-transform: uppercase;
+                     color: var(--grey-50); font-weight: 600; }
+.br-trenn { width: 1px; align-self: stretch; margin: 4px 0 16px; background: var(--grey-bg); }
+/* Die Sekunden etwas ruhiger, damit das Auge nicht dauernd hinspringt */
+.br-feldchen--sek b { color: var(--grey-70); }
+
 /* ---- Aufmacher ----------------------------------------------------------
    Zweigeteilt wie auf der Startseite: linke Spalte, rechte Spalte. Der Text
    bekommt die Breite seiner Spalte, keine kuenstliche Verengung. */
@@ -1021,6 +1041,18 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
       </div>
       <div class="br-cta">
+        <div class="br-count" id="count">
+          <span class="br-count-txt">Budget verfällt in</span>
+          <div class="br-uhr">
+            <span class="br-feldchen"><b id="c-tage">–</b><small>Tage</small></span>
+            <span class="br-trenn" aria-hidden="true"></span>
+            <span class="br-feldchen"><b id="c-std">–</b><small>Stunden</small></span>
+            <span class="br-trenn" aria-hidden="true"></span>
+            <span class="br-feldchen"><b id="c-min">–</b><small>Minuten</small></span>
+            <span class="br-trenn" aria-hidden="true"></span>
+            <span class="br-feldchen br-feldchen--sek"><b id="c-sek">–</b><small>Sekunden</small></span>
+          </div>
+        </div>
         <a class="btn btn--dark" href="#kontakt">Budget jetzt retten</a>
       </div>
     </div>
@@ -1279,6 +1311,27 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   if (!location.hash) window.scrollTo(0, 0);
 })();
 </script>
+<script>
+/* Timer bis zum Jahresende. Das Zieldatum steht bewusst als EINE Zeile -
+   es ist eine Geschaeftsentscheidung, kein technisches Detail. */
+(function () {
+  var ZIEL = new Date(2026, 11, 31, 23, 59, 59);
+
+  var f = { tage: document.getElementById('c-tage'), std: document.getElementById('c-std'),
+            min: document.getElementById('c-min'), sek: document.getElementById('c-sek') };
+  function zwei(n) { return n < 10 ? '0' + n : String(n); }
+  function tick() {
+    var s = Math.max(0, Math.floor((ZIEL.getTime() - Date.now()) / 1000));
+    f.tage.textContent = Math.floor(s / 86400);
+    f.std.textContent  = zwei(Math.floor(s % 86400 / 3600));
+    f.min.textContent  = zwei(Math.floor(s % 3600 / 60));
+    f.sek.textContent  = zwei(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
 <script src="/script.js"></script>
 <script src="/assets/lead/lead.js"></script>
 </body>
