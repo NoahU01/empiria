@@ -3266,7 +3266,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto mit Wort",
   "kern": "Beförderte Führungskräfte gehen unter, wenn ihnen niemand vorher ein System gibt.",
-  "text": "Erst holt man jemanden, der endlich Struktur in einen Bereich bringen soll. Dann bekommt er volle Regeltermine, brennende Themen und unbesetzte Stellen.\n\nEr läuft jeden Tag im Alarmmodus und kommt nie dazu, seinen Bereich nach vorn zu bringen. Nach einem Jahr heißt es dann, von dieser Person hätte man sich aber auch mehr erwartet.\n\nDas macht mich jedes Mal sauer.\n\nIm schlimmsten Fall will die Person nach 12 bis 18 Monaten die Führungsrolle zurückgeben. Auch das habe ich erlebt.\n\nWenn du jemanden beförderst, kläre vor dem ersten Tag mit ihm, was von ihm erwartet wird, wofür sein Bereich da ist und woran ihr ihn messt.\n\nDie Enttäuschung hat sonst meistens wenig mit der Person zu tun.",
+  "text": "Erst holt man jemanden, der endlich Struktur in einen Bereich bringen soll. Dann bekommt er volle Regeltermine, brennende Themen und unbesetzte Stellen.\n\nEr läuft jeden Tag im Alarmmodus und kommt nie dazu, seinen Bereich nach vorn zu bringen. Nach einem Jahr heißt es dann, von dieser Person hätte man sich aber auch mehr erwartet.\n\nIm schlimmsten Fall will die Person nach 12 bis 18 Monaten die Führungsrolle zurückgeben. Auch das habe ich erlebt.\n\nWenn du eine Person beförderst, kläre mit ihr, was du von ihr erwartest, wofür ihr Bereich da ist und woran ihr sie messt.\n\nWer das auslässt, programmiert die Enttäuschung vor, und zwar selbstverschuldet.",
   "status": "entwurf",
   "datum": "2026-12-10",
   "kennzahlen": [],
