@@ -56,7 +56,10 @@
            padding: clamp(32px,4.6vw,62px) 0 clamp(40px,5.4vw,76px); }
 .br-hero .watermark { z-index: 1;
                       width: clamp(360px,40vw,620px); height: clamp(360px,40vw,620px);
-                      left: -11%; bottom: -34%; color: rgba(0,0,0,.15); opacity: 1; }
+                      left: -11%; bottom: -62%; color: rgba(0,0,0,.15); opacity: 1; }
+/* Seit Timer und Knopf in der Textspalte stehen, sitzt der Wecker tiefer:
+   er ragt nur noch knapp unter dem Knopf in den Aufmacher und kreuzt keinen
+   Text mehr. Der groessere Teil liegt in der gelben Sektion. */
 .br-hero > .container,
 .br-rechnung > .container { position: relative; z-index: 2; }
 body { overflow-x: clip; }
@@ -66,15 +69,26 @@ body { overflow-x: clip; }
    hat: im grossen Schriftgrad sitzt der gelbe Balken sonst zu hoch und
    ueberdeckt Unterlaengen - etwa das g in "Budget" und das Wort "weg". */
 .br-hero h1 .hl { margin-left: .02em; }
-.br-hero h1 { font-family: var(--font-serif); font-weight: 500; line-height: 1.1;
+/* Zeilenabstand wie .hero h1 auf der Startseite (1.22): bei 1.1 reichte der
+   gelbe Balken der dritten Zeile in die Unterlaengen von "Budget" und "weg". */
+.br-hero h1 { font-family: var(--font-serif); font-weight: 500; line-height: 1.22;
               letter-spacing: -.015em; font-size: clamp(2.4rem,5vw,4.3rem);
               margin: .5rem 0 1.3rem; }
 .br-lead { font-size: clamp(1rem,1.3vw,1.14rem); line-height: 1.72; color: var(--grey-70);
            max-width: 52ch; margin: 0 0 1rem; }
 .br-lead b { color: var(--ink); font-weight: 600; }
-.br-cta { margin-top: clamp(44px,5.4vw,78px); text-align: center; }
+/* Timer und Knopf stehen in der Textspalte, direkt unter dem Einleitungstext.
+   Unter der ganzen Zweispalte rutschten sie auf MacBook und iPad unter den
+   sichtbaren Bereich, auf schmalen Geraeten sogar hinter das Telefon. */
+.br-cta { margin-top: clamp(26px,2.6vw,38px); text-align: left; }
+.br-cta .br-count { margin: 0 0 clamp(16px,1.6vw,20px); text-align: left; }
+.br-cta .br-feldchen:first-child { align-items: flex-start; min-width: 0;
+                                   padding-right: clamp(12px,1.3vw,16px); }
 /* Der Knopftext darf nie umbrechen - zweizeilig sieht billig aus. */
 .br-cta .btn { white-space: nowrap; }
+/* Der Knopf fuehrt in die naechste Sektion, nicht ans Seitenende. Die gelbe
+   Flaeche soll direkt unter dem klebenden Kopf beginnen. */
+.br-rechnung { scroll-margin-top: var(--br-kopf-h, 76px); }
 
 /* ---- Das Telefon --------------------------------------------------------
    Seitenverhaeltnis nach den Gehaeusemassen des iPhone 16 Pro:
@@ -984,6 +998,21 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <p class="br-lead">Im November wird klar, dass im Topf noch etwas übrig ist – und ab
             dem 1. Januar ist es verfallen. Wir kennen den Anruf, er kommt jedes Jahr.</p>
           <p class="br-lead">Der <b>empiria BudgetRetter</b> ist unsere Antwort darauf.</p>
+          <div class="br-cta">
+            <div class="br-count" id="count">
+              <span class="br-count-txt">Budget verfällt in</span>
+              <div class="br-uhr">
+                <span class="br-feldchen"><b id="c-tage">–</b><small>Tage</small></span>
+                <span class="br-trenn" aria-hidden="true"></span>
+                <span class="br-feldchen"><b id="c-std">–</b><small>Stunden</small></span>
+                <span class="br-trenn" aria-hidden="true"></span>
+                <span class="br-feldchen"><b id="c-min">–</b><small>Minuten</small></span>
+                <span class="br-trenn" aria-hidden="true"></span>
+                <span class="br-feldchen br-feldchen--sek"><b id="c-sek">–</b><small>Sekunden</small></span>
+              </div>
+            </div>
+            <a class="btn btn--dark" href="#rechnung">Budget jetzt retten</a>
+          </div>
         </div>
 
         <div class="br-phone" aria-label="Der typische Anruf im Dezember">
@@ -1040,26 +1069,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         </div>
 
       </div>
-      <div class="br-cta">
-        <div class="br-count" id="count">
-          <span class="br-count-txt">Budget verfällt in</span>
-          <div class="br-uhr">
-            <span class="br-feldchen"><b id="c-tage">–</b><small>Tage</small></span>
-            <span class="br-trenn" aria-hidden="true"></span>
-            <span class="br-feldchen"><b id="c-std">–</b><small>Stunden</small></span>
-            <span class="br-trenn" aria-hidden="true"></span>
-            <span class="br-feldchen"><b id="c-min">–</b><small>Minuten</small></span>
-            <span class="br-trenn" aria-hidden="true"></span>
-            <span class="br-feldchen br-feldchen--sek"><b id="c-sek">–</b><small>Sekunden</small></span>
-          </div>
-        </div>
-        <a class="btn btn--dark" href="#kontakt">Budget jetzt retten</a>
-      </div>
     </div>
   </section>
 
   <!-- ===== Die Rechnungsfrage ===== -->
-  <section class="br-rechnung">
+  <section class="br-rechnung" id="rechnung">
     <div class="container">
       <div class="br-rechnung-grid">
 
@@ -1309,6 +1323,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
   // Ohne Anker in der Adresse immer oben starten.
   if (!location.hash) window.scrollTo(0, 0);
+
+  // Der Kopf klebt oben und ist je nach Breite unterschiedlich hoch. Seine
+  // echte Hoehe bestimmt, wo ein Sprung zur naechsten Sektion endet.
+  var kopf = document.querySelector('.site-header');
+  function kopfHoehe() {
+    if (kopf) document.documentElement.style.setProperty('--br-kopf-h', kopf.offsetHeight + 'px');
+  }
+  kopfHoehe();
+  window.addEventListener('resize', kopfHoehe);
 })();
 </script>
 <script>
