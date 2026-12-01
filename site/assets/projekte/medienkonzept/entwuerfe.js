@@ -3247,17 +3247,17 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 149,
+  "id": 190,
   "kanal": "daniel",
-  "feld": "Geschichten aus der Praxis",
-  "art": "Du als Person · Foto pur",
-  "kern": "Meine gelbe E-Gitarre habe ich gekauft, als ich drei Lagerfeuerakkorde konnte. Mehr nicht.",
-  "text": "Meine gelbe E-Gitarre habe ich gekauft, als ich drei Lagerfeuerakkorde konnte. Mehr nicht.\n\nMusikschule hatte ich nie, Gitarre habe ich mir selbst beigebracht. Für eine E-Gitarre war das eigentlich viel zu früh.\n\nNur hatte ich ein klares Bild vor Augen. Mit meiner Schülerband auf der Bühne unserer Schülerkneipe stehen. Dafür brauchte ich eine E-Gitarre, also habe ich sie gekauft.\n\nIrgendwann standen wir dann da oben. 🎸\n\nGenau das ist der Unterschied zwischen einem Ziel und einem Zielbild. „Gitarre spielen können“ ist ein Ziel. Die Bühne konnte ich sehen.\n\nWenn du für deinen Bereich ein Ziel hast, frage dich mal, ob du es auch sehen kannst. Wenn nicht, ist es noch kein Zielbild.\n\nDie Gitarre habe ich übrigens heute noch.",
+  "feld": null,
+  "art": "Werkzeug · Foto mit Satz",
+  "kern": "Wer ein Thema beim Vorstand voranbringen will, nimmt ihm nach jedem Termin Arbeit ab – dann geht es beim nächsten Mal um die nächste Stufe.",
+  "text": "Manchmal hole ich mir Unterlagen direkt bei der Führungskraft eines Bereichs. Höflich, mit schönem Gruß vom Vorstand.\n\nDer Vorstand muss sich dann um nichts kümmern. Genau darum geht es.\n\nWer mit einem Vorstand an einem Thema arbeitet, merkt schnell, wann er gerade keinen Kopf dafür hat. Dann biete ich an, mich darum zu kümmern, und sage ihm genau, welches Ergebnis er bekommt. Danach ist das Thema von seinem Tisch.\n\nDas sind meistens Kleinigkeiten. Das Besprochene noch am selben Tag zu einem Konzept machen. Die drei Personen anrufen, die wir brauchen, ihre Sicht einholen und den Folgetermin festmachen.\n\nWenn du ein Thema beim Vorstand voranbringen willst, frage dich nach jedem Termin, welche Arbeit du ihm bis zum nächsten Mal abnehmen kannst.\n\nBeim nächsten Termin schaut ihr dann schon auf die nächste Stufe.",
   "status": "entwurf",
   "datum": "2026-12-06",
   "kennzahlen": [],
-  "bild": "rp48",
-  "format": "Du als Person · Foto pur",
+  "bild": "rp71",
+  "format": "Werkzeug · Foto mit Satz",
   "offen": "",
   "termin": "So 06.12.",
   "url": ""
@@ -3324,6 +3324,22 @@ window.MK_ENTWUERFE = [
   "format": "Geschichte · Foto mit Wort",
   "offen": "",
   "termin": "Do 10.12.",
+  "url": ""
+ },
+ {
+  "id": 149,
+  "kanal": "daniel",
+  "feld": "Geschichten aus der Praxis",
+  "art": "Du als Person · Foto pur",
+  "kern": "Meine gelbe E-Gitarre habe ich gekauft, als ich drei Lagerfeuerakkorde konnte. Mehr nicht.",
+  "text": "Meine gelbe E-Gitarre habe ich gekauft, als ich drei Lagerfeuerakkorde konnte. Mehr nicht.\n\nMusikschule hatte ich nie, Gitarre habe ich mir selbst beigebracht. Für eine E-Gitarre war das eigentlich viel zu früh.\n\nNur hatte ich ein klares Bild vor Augen. Mit meiner Schülerband auf der Bühne unserer Schülerkneipe stehen. Dafür brauchte ich eine E-Gitarre, also habe ich sie gekauft.\n\nIrgendwann standen wir dann da oben. 🎸\n\nGenau das ist der Unterschied zwischen einem Ziel und einem Zielbild. „Gitarre spielen können“ ist ein Ziel. Die Bühne konnte ich sehen.\n\nWenn du für deinen Bereich ein Ziel hast, frage dich mal, ob du es auch sehen kannst. Wenn nicht, ist es noch kein Zielbild.\n\nDie Gitarre habe ich übrigens heute noch.",
+  "status": "entwurf",
+  "datum": "2026-12-11",
+  "kennzahlen": [],
+  "bild": "rp48",
+  "format": "Du als Person · Foto pur",
+  "offen": "",
+  "termin": "Fr 11.12.",
   "url": ""
  },
  {
@@ -3472,5 +3488,5 @@ window.MK_ENTWUERFE = [
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12.", "i": 52}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 53}, {"tag": "Di 08.12.", "i": 54}, {"tag": "Mi 09.12.", "i": 55}, {"tag": "Do 10.12.", "i": 56}, {"tag": "Fr 11.12."}, {"tag": "Sa 12.12.", "i": 57}, {"tag": "So 13.12.", "i": 58}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 59}, {"tag": "Di 15.12.", "i": 60}, {"tag": "Mi 16.12.", "i": 61}, {"tag": "Do 17.12.", "i": 62}, {"tag": "Fr 18.12.", "i": 63}, {"tag": "Sa 19.12.", "i": 64}, {"tag": "So 20.12.", "i": 65}]}];
+window.MK_WOCHEN = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12.", "i": 52}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 53}, {"tag": "Di 08.12.", "i": 54}, {"tag": "Mi 09.12.", "i": 55}, {"tag": "Do 10.12.", "i": 56}, {"tag": "Fr 11.12.", "i": 57}, {"tag": "Sa 12.12.", "i": 58}, {"tag": "So 13.12.", "i": 59}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 60}, {"tag": "Di 15.12.", "i": 61}, {"tag": "Mi 16.12.", "i": 62}, {"tag": "Do 17.12.", "i": 63}, {"tag": "Fr 18.12.", "i": 64}, {"tag": "Sa 19.12.", "i": 65}, {"tag": "So 20.12.", "i": 66}]}];
 window.MK_ARCHIV = [{"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
