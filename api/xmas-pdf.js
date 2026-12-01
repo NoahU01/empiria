@@ -64,12 +64,17 @@ ${signatur}
 // worte ("unterm Baum", "Frohe Weihnachten") passen dort nicht. Ohne anlass
 // bleibt alles wie auf der X-Mas-Seite.
 function mailTextBudget(titel) {
-  const p = 'margin:0 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:11pt;line-height:1.5;color:#1a1817';
+  // Zeilenabstand 1, Abstaende nur ueber Leerzeilen (Daniel, 17.11.2026):
+  // jede Zeile ein eigener Absatz ohne Rand, Leerzeile = Absatz mit &nbsp;
+  const z = t => `<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:11pt;color:#1a1817">${t}</p>`;
+  const leer = z('&nbsp;');
   const signatur = fs.readFileSync(path.join(__dirname, '_xmas', 'signatur.html'), 'utf8');
   return `<div>
-<p style="${p}">Hier ist das PDF zu „${html(titel)}“.</p>
-<p style="${p}">Wenn Du das Thema noch in diesem Jahr anstoßen willst, reicht eine kurze Antwort auf diese Mail. Dann klären wir am Telefon den Rahmen, und die Rechnung kommt noch 2026.</p>
-<p style="${p}">Viele Grüße</p>
+${z(`Hier ist das PDF zu „${html(titel)}“.`)}
+${leer}
+${z('Wenn Du das Thema noch in diesem Jahr anstoßen willst, reicht eine kurze Antwort auf diese Mail. Dann klären wir am Telefon den Rahmen, und die Rechnung kommt noch 2026.')}
+${leer}
+${z('Viele Grüße')}
 ${signatur}
 </div>`;
 }
