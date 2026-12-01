@@ -93,6 +93,11 @@ body { overflow-x: clip; }
                                    padding-right: clamp(12px,1.3vw,16px); }
 /* Der Knopftext darf nie umbrechen - zweizeilig sieht billig aus. */
 .br-cta .btn { white-space: nowrap; }
+/* Ein Marker bleibt ein Stueck: "im Topf?" darf nicht auf zwei Zeilen
+   zerfallen (auf dem iPhone waren es sonst zwei gelbe Kaesten). */
+.br-hl-ganz { white-space: nowrap; }
+/* Fenster "PDF per Mail": die Kopfzeile laeuft sonst unter das Kreuz. */
+.lead-kopf { padding-right: 34px; }
 /* Der Knopf fuehrt in die naechste Sektion, nicht ans Seitenende. Die gelbe
    Flaeche soll direkt unter dem klebenden Kopf beginnen. */
 .br-rechnung { scroll-margin-top: var(--br-kopf-h, 76px); }
@@ -275,12 +280,6 @@ body { overflow-x: clip; }
 .br-desc p + p { margin-top: .7em; }
 .br-rahmen { padding-top: 18px; font-size: .88rem; line-height: 1.6; color: rgba(255,255,255,.72); }
 .br-rahmen b { font-weight: 600; color: var(--hl); }
-/* NUR FUER DIE ABSTIMMUNG: der direkte Weg zum PDF, am Lead-Dialog vorbei.
-   Vor dem Livegang raus - sonst ist der Lead-Magnet kostenlos zu haben. */
-.br-ansehen { display: block; margin-top: 10px; text-align: center; font-style: italic;
-              font-size: .82rem; color: #fff; text-decoration: none;
-              border-bottom: 0; opacity: .78; transition: opacity .2s ease; }
-.br-ansehen:hover, .br-ansehen:focus-visible { opacity: 1; text-decoration: underline; }
 .br-knopfzeile { padding-top: 22px; }
 .br-knopf { width: 100%; padding: 13px 18px; border-radius: 12px; cursor: pointer;
             font: inherit; font-weight: 600; font-size: .92rem; border: 1px solid var(--hl);
@@ -494,15 +493,7 @@ body { overflow-x: clip; }
 <a href="vortrag-3.html" class="dev-dd-link"><span class="dev-dd-tag">3</span><span class="dev-dd-txt"><b>Gründe Deinen stärksten Konkurrenten!</b><small>Perspektivwechsel</small></span></a>
 </div></div>
 </div>
-<div class="dev-dd-sub">
-<a href="budget-retter.html" class="dev-dd-link dev-dd-link--parent"><span class="dev-dd-tag">BR</span><span class="dev-dd-txt"><b>Budget-Retter</b><small>Landingpage · Varianten</small></span></a>
-<div class="dev-dd-flyout"><div class="dev-dd-flyout-panel">
-<p class="dev-dd-group">Die Varianten</p>
-<a href="budget-retter-1.html" class="dev-dd-link"><span class="dev-dd-tag">B1</span><span class="dev-dd-txt"><b>Variante 1</b><small>Der gemeinsame Stand</small></span></a>
-<a href="budget-retter-2.html" class="dev-dd-link"><span class="dev-dd-tag">B2</span><span class="dev-dd-txt"><b>Variante 2</b><small>Nach der Kritik umgebaut</small></span></a>
-<a href="budget-retter-3.html" class="dev-dd-link"><span class="dev-dd-tag">B3</span><span class="dev-dd-txt"><b>Variante 3</b><small>Mit dem Zeichen im Aufmacher</small></span></a>
-</div></div>
-</div>
+<a href="budget-retter-3.html" class="dev-dd-link"><span class="dev-dd-tag">BR</span><span class="dev-dd-txt"><b>Budget-Retter</b><small>Landingpage zum Jahresende</small></span></a>
 <div class="dev-dd-sub">
 <a href="visitenkarte.html" class="dev-dd-link dev-dd-link--parent"><span class="dev-dd-tag">VK</span><span class="dev-dd-txt"><b>Visitenkarten</b><small>Digitale Visitenkarte · Varianten</small></span></a>
 <div class="dev-dd-flyout"><div class="dev-dd-flyout-panel">
@@ -880,15 +871,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <a href="vortrag-3.html" class="dev-dd-link"><span class="dev-dd-tag">3</span><span class="dev-dd-txt"><b>Gründe Deinen stärksten Konkurrenten!</b><small>Perspektivwechsel</small></span></a>
 </div></div>
 </div>
-<div class="dev-dd-sub">
-<a href="budget-retter.html" class="dev-dd-link dev-dd-link--parent"><span class="dev-dd-tag">BR</span><span class="dev-dd-txt"><b>Budget-Retter</b><small>Landingpage · Varianten</small></span></a>
-<div class="dev-dd-flyout"><div class="dev-dd-flyout-panel">
-<p class="dev-dd-group">Die Varianten</p>
-<a href="budget-retter-1.html" class="dev-dd-link"><span class="dev-dd-tag">B1</span><span class="dev-dd-txt"><b>Variante 1</b><small>Der gemeinsame Stand</small></span></a>
-<a href="budget-retter-2.html" class="dev-dd-link"><span class="dev-dd-tag">B2</span><span class="dev-dd-txt"><b>Variante 2</b><small>Nach der Kritik umgebaut</small></span></a>
-<a href="budget-retter-3.html" class="dev-dd-link"><span class="dev-dd-tag">B3</span><span class="dev-dd-txt"><b>Variante 3</b><small>Mit dem Zeichen im Aufmacher</small></span></a>
-</div></div>
-</div>
+<a href="budget-retter-3.html" class="dev-dd-link"><span class="dev-dd-tag">BR</span><span class="dev-dd-txt"><b>Budget-Retter</b><small>Landingpage zum Jahresende</small></span></a>
 <div class="dev-dd-sub">
 <a href="visitenkarte.html" class="dev-dd-link dev-dd-link--parent"><span class="dev-dd-tag">VK</span><span class="dev-dd-txt"><b>Visitenkarten</b><small>Digitale Visitenkarte · Varianten</small></span></a>
 <div class="dev-dd-flyout"><div class="dev-dd-flyout-panel">
@@ -1216,15 +1199,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <p class="br-rahmen">Leistung im Dezember<br><b>Im Januar auf sauberer Basis starten</b></p>
           <div class="br-knopfzeile">
             <button class="br-knopf" type="button"
-              data-kicker="empiria BudgetRetter · PDF per Mail"
+              data-kicker="BudgetRetter · PDF per Mail"
               data-lead="Klärungssprint 2027"
               data-text="Wie der Sprint im Dezember abläuft und womit Du ins neue Jahr startest – auf zwei Seiten."
               data-pdf="/assets/downloads/2.0/empiria-klaerungssprint.pdf"
               data-bild="/assets/downloads/2.0/empiria-klaerungssprint-1.png"
               data-datei="klaerungssprint"
               data-anlass="budget">PDF anfordern</button>
-            <!-- NUR ZUR ABSTIMMUNG - vor dem Livegang entfernen (Daniel, 01.12.2026) -->
-            <a class="br-ansehen" href="/assets/downloads/2.0/empiria-klaerungssprint.pdf" target="_blank" rel="noopener">PDF direkt ansehen</a>
           </div>
         </div>
 
@@ -1234,15 +1215,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <p class="br-rahmen">½ bis 2 Tage bei Euch im Haus<br><b>Termin noch im Dezember</b></p>
           <div class="br-knopfzeile">
             <button class="br-knopf" type="button"
-              data-kicker="empiria BudgetRetter · PDF per Mail"
+              data-kicker="BudgetRetter · PDF per Mail"
               data-lead="KI zum Anfassen"
               data-text="Ein Workshop, in dem Dein Team mit echten Tools arbeitet – und danach weiß, wo KI im Alltag hilft."
               data-pdf="/assets/downloads/2.0/empiria-ki-zum-anfassen.pdf"
               data-bild="/assets/downloads/2.0/empiria-ki-zum-anfassen-1.png"
               data-datei="ki-zum-anfassen"
               data-anlass="budget">PDF anfordern</button>
-            <!-- NUR ZUR ABSTIMMUNG - vor dem Livegang entfernen (Daniel, 01.12.2026) -->
-            <a class="br-ansehen" href="/assets/downloads/2.0/empiria-ki-zum-anfassen.pdf" target="_blank" rel="noopener">PDF direkt ansehen</a>
           </div>
         </div>
 
@@ -1263,7 +1242,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="container kontakt-standalone-top">
       <div class="kontakt-standalone-text reveal">
         <p class="kicker">Kontakt</p>
-        <h2 class="h-serif">Was ist noch <span class="hl">im Topf?</span></h2>
+        <h2 class="h-serif">Was ist noch <span class="hl br-hl-ganz">im Topf?</span></h2>
         <p class="lead">Ein kurzes Telefonat reicht: Du nennst uns den Rahmen und das Thema, wir sagen Dir ehrlich, was sich noch in diesem Jahr anstoßen lässt – und was besser Zeit braucht.</p>
         <p class="kontakt-standalone-note">Direkter Draht – keine Warteschleifen, kein Ticketsystem. Und kein Angebot, das erst im Februar kommt.</p>
       </div>
