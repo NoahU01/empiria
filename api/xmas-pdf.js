@@ -13,7 +13,7 @@
      XMAS_CLIENT_SECRET  geheimer Clientschluessel
      XMAS_ABSENDER       optional, Standard daniel.stroebel@empiria.de
 
-   Schutz gegen Missbrauch: nur die sechs festen PDFs, Honigtopf-Feld "firma",
+   Schutz gegen Missbrauch: nur die festen PDFs aus DATEIEN, Honigtopf-Feld "firma",
    Herkunftspruefung, Grenze je Adresse und je IP (pro laufender Instanz). */
 
 const fs = require('fs');
@@ -27,6 +27,8 @@ const DATEIEN = {
   'sprint-landingpage':            { titel: 'Sprint Landingpage',                       datei: 'empiria-sprint-landingpage.pdf' },
   'dashboard-digitales-marketing': { titel: 'MarketingEcoSystem (MES)',                 datei: 'empiria-dashboard-digitales-marketing.pdf' },
   'sparring':                      { titel: '1:1 Sparring',                             datei: 'empiria-sparring.pdf' },
+  // Budget-Retter (01.12.2026)
+  'klaerungssprint':               { titel: 'Klärungssprint 2027',                      datei: 'empiria-klaerungssprint.pdf' },
 };
 
 const ERLAUBTE_HERKUNFT = /^https:\/\/((www\.)?empiria\.de|empiria-[a-z0-9-]+-empiria-gmb-h\.vercel\.app)$/;
