@@ -57,7 +57,6 @@ def sektionen(NAME, vb, SYS):
   %s</section>""" % (pid, LORA % groesse, satz, NAME)
 
     return [
-        satz_unten("rp71", "foto-anzug-balkon.jpg", "45% 50%", "Was kann ich ihm bis zum nächsten Termin abnehmen?"),  # 06.12. neuer Post (Daniel 01.12.2026), Umsetzungsturbo
         kritzel("rp57", "foto-polo-brille.jpg", "50% 40%", "8,49 %?!", 50, 40, 620, False, 150),          # 07.12. (176) 29 Händler
         frage_gross("rp58", "foto-chesterfield-anzug.jpg", "50% 40%", "Der Vorstand<br>wartet auf dich."),       # 08.12. (177) nur ich verstanden
         satz_oben("rp59", "foto-skizzenwand.jpg", "50% 40%", "Der Porsche macht dich<br>nicht zum besseren Fahrer."),  # 09.12. (178) KI-Agenten
@@ -71,5 +70,6 @@ def sektionen(NAME, vb, SYS):
         pur("rp67", "foto-zehn-meter.jpg", "50% 50%"),                                                       # 17.12. (186) LinkedIn-Skeptiker
         wort("rp68", "foto-london-shard.jpg", "50% 40%", "Vertrauen."),  # London, The Shard (Daniel 01.12.2026: Flughafen verbindet keiner mit London)                                   # 18.12. (187) London
         frage_gross("rp69", "foto-strickpulli.jpg", "50% 40%", "Warten ist<br>keine Strategie."),               # 19.12. (188) Abi
-        pur("rp70", "foto-besprechung-hemd.jpg", "60% 50%"),                                                 # 20.12. (189) mittendrin
+        pur("rp70", "foto-anzug-balkon.jpg", "45% 50%"),  # 06.12. (189) mittendrin, vom 20.12. vorgezogen (Daniel 01.12.2026)
+        satz_oben("rp71", "foto-hafen-muetze.jpg", "50% 50%", "Gründlich ist gut,<br>überall gründlich ist teuer."),  # 20.12. neuer Post Bauchentscheidungen
     ]
