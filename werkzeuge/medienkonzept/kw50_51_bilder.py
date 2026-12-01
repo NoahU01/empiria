@@ -65,7 +65,7 @@ def sektionen(NAME, vb, SYS):
         satz_unten("rp62", "foto-polo-besprechung.jpg", "50% 40%", "Hauptsache, das Ding läuft."),  # Chesterfield-Serie schon am 08.12.          # 12.12. (181) Rampenlicht
         pur("rp63", "foto-atrium-anzug.jpg", "50% 40%"),  # sw-flipcharts lief schon als v1                                             # 13.12. (182) keinen Strategieberater
         pur("rp64", "foto-seminar-brezel.jpg", "55% 50%"),  # Folie „3 goldene Regeln“ erzählt das Seminar# 14.12. (183) Schublade
-        satz_oben("rp65", "foto-draussen-schal.jpg", "45% 50%", "Fachlich recht haben<br>reicht im Vorstand nicht."),  # 15.12. (184) Entscheider impfen
+        pur("rp65", "foto-terrasse-polo.jpg", "72% 50%"),  # Schild „When nothing goes right, go left!“ trägt das Bild  # 15.12. (184) Entscheider impfen – foto-draussen-schal (Weihnachtsbaum) für 23./24.12. aufgehoben
         satz_unten("rp66", "foto-leinwand-pullover.jpg", "50% 50%", "Die erste Seite entscheidet."),             # 16.12. (185) falsche Flugebene
         pur("rp67", "foto-zehn-meter.jpg", "50% 50%"),                                                       # 17.12. (186) LinkedIn-Skeptiker
         wort("rp68", "foto-london-shard.jpg", "50% 40%", "Vertrauen."),  # London, The Shard (Daniel 01.12.2026: Flughafen verbindet keiner mit London)                                   # 18.12. (187) London
