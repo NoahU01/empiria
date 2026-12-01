@@ -217,12 +217,17 @@ body { overflow-x: clip; }
    einzelne Text ist. Mindesthoehen zu schaetzen hat genau das nie sauber
    hinbekommen. */
 .br-karten { display: grid; grid-template-columns: repeat(3, 1fr);
-             grid-template-rows: repeat(6, auto);
-             gap: clamp(14px,1.8vw,22px); }
+             grid-template-rows: repeat(4, auto);
+             gap: 0 clamp(14px,1.8vw,22px); }
+/* Kein Zeilenabstand im Gitter: das Subgrid vererbt ihn sonst in jede Karte
+   und reisst Titel, Text und Rahmen auseinander. Die Abstaende innen tragen
+   die Elemente selbst (padding-top). */
+.br-karte .br-desc { padding-top: 10px; }
+.br-karte { padding-bottom: 30px; }
 /* Mehr Luft ueber der Ueberschrift als die 34px, die .produkt-glass
    mitbringt. Gleich fuer alle drei Karten, sonst verrutscht das Subgrid
    gegeneinander. */
-.br-karte { grid-row: span 6; display: grid; grid-template-rows: subgrid; align-content: start;
+.br-karte { grid-row: span 4; display: grid; grid-template-rows: subgrid; align-content: start;
             padding-top: 48px; }
 .br-karte > * { margin: 0; }
 /* Eine Stufe ueber dem Standard des Hauses (Preiskarten stehen dort auf
@@ -263,6 +268,11 @@ body { overflow-x: clip; }
 .br-staffel-was b { font-weight: 600; color: #fff; white-space: nowrap; }
 .br-staffel-preis { font-weight: 600; color: var(--hl); white-space: nowrap; }
 
+/* Kompakte Karte (01.12.2026): Ergebnissatz, ein Satz, Rahmen, Knopf.
+   Alle Details stehen im PDF. Die Rahmenzeile traegt Dauer und Preis -
+   der Preis als einzige gelbe Stelle der Karte. */
+.br-rahmen { padding-top: 18px; font-size: .88rem; line-height: 1.6; color: rgba(255,255,255,.72); }
+.br-rahmen b { font-weight: 600; color: var(--hl); }
 /* NUR FUER DIE ABSTIMMUNG: der direkte Weg zum PDF, am Lead-Dialog vorbei.
    Vor dem Livegang raus - sonst ist der Lead-Magnet kostenlos zu haben. */
 .br-ansehen { display: block; margin-top: 10px; text-align: center; font-style: italic;
@@ -356,7 +366,7 @@ body { overflow-x: clip; }
   .br-rechnung-grid { grid-template-columns: 1fr; gap: 30px; }
   .br-rechnung p { max-width: none; }
   .br-beleg { width: min(340px, 82%); }
-  .br-karten { grid-template-columns: 1fr; grid-template-rows: none; }
+  .br-karten { grid-template-columns: 1fr; grid-template-rows: none; row-gap: 16px; }
   .br-karte { grid-row: auto; display: flex; flex-direction: column; }
   .br-liste { flex: 1; }
   .br-knopfzeile { margin-top: auto; }
@@ -1193,66 +1203,53 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="container">
       <p class="kicker">Die Angebote</p>
       <h2>Wofür Du Dein Budget sinnvoll einsetzt.</h2>
-      <p class="br-sub">Zwei Formate, die wir regelmäßig liefern – und Dein eigenes Thema.
-        Sag uns, was ansteht, dann finden wir den passenden Rahmen.</p>
+      <p class="br-sub">Zwei Formate, die wir regelmäßig liefern, und Raum für Dein eigenes Thema.
+        Zu jedem Format schicken wir Dir das PDF mit allen Details.</p>
 
       <div class="br-karten">
 
         <div class="produkt-glass br-karte">
-          <h3 class="br-titel">KI im Alltag anwenden</h3>
-          <p class="br-dauer">½, 1 oder 2 Tage – bei Euch im Haus</p>
-          <p class="br-desc">Echte Werkzeuge an Euren echten Fällen. Wie tief Ihr geht, entscheidet Ihr – und danach weiß Dein Team, wo KI wirklich trägt.</p>
-          <div class="br-frist"><b>ab 2.500 €</b><span>zzgl. USt.</span></div>
-          <ul class="br-staffel">
-            <li><span class="br-staffel-was"><b>½ Tag</b> · Ausprobieren</span><span class="br-staffel-preis">2.500 €</span></li>
-            <li><span class="br-staffel-was"><b>1 Tag</b> · Eine Fragestellung</span><span class="br-staffel-preis">3.900 €</span></li>
-            <li><span class="br-staffel-was"><b>2 Tage</b> · Ein Anwendungsfall</span><span class="br-staffel-preis">7.350 €</span></li>
-          </ul>
+          <h3 class="br-titel">Ein klares Zielbild für Dein Team</h3>
+          <p class="br-desc">Damit jeder weiß, worauf er hinarbeitet – und Dein Bereich spürbar nach vorne kommt.</p>
+          <p class="br-rahmen">Direkt mit Daniel, 1–2 Stunden pro Woche<br><b>Preis auf Anfrage</b></p>
           <div class="br-knopfzeile">
             <button class="br-knopf" type="button"
-              data-kicker="empiria BudgetRetter · One-Pager"
-              data-lead="KI im Alltag anwenden"
-              data-text="Drei Formate, ein Aufbau, ein Ergebnis zum Mitnehmen. Alles Wichtige auf einer Seite."
-              data-pdf="/assets/downloads/empiria-budget-ki.pdf"
-              data-bild="/assets/downloads/empiria-budget-ki-1.webp">One-Pager laden</button>
-            <a class="br-ansehen" href="/assets/downloads/empiria-budget-ki.pdf" target="_blank" rel="noopener">PDF direkt ansehen</a>
+              data-kicker="empiria BudgetRetter · PDF per Mail"
+              data-lead="Strategie in den Alltag überführen"
+              data-text="Wie aus der Strategie ein Zielbild wird, mit dem Dein Bereich wirklich arbeiten kann."
+              data-pdf="/assets/downloads/2.0/empiria-strategie.pdf"
+              data-bild="/assets/downloads/2.0/empiria-strategie-1.png"
+              data-datei="strategie"
+              data-anlass="budget">PDF anfordern</button>
+            <!-- NUR ZUR ABSTIMMUNG - vor dem Livegang entfernen (Daniel, 01.12.2026) -->
+            <a class="br-ansehen" href="/assets/downloads/2.0/empiria-strategie.pdf" target="_blank" rel="noopener">PDF direkt ansehen</a>
           </div>
         </div>
 
         <div class="produkt-glass br-karte">
-          <h3 class="br-titel">Innovation für Deinen Bereich</h3>
-          <p class="br-dauer">1–2 Tage, je nach Umfang</p>
-          <p class="br-desc">Der Auftakt zum Neudenken, bevor 2027 losgeht: Was gilt bei Euch als gesetzt, nur weil es schon immer so war?</p>
-          <!-- PREIS BITTE SETZEN: Fuer den Innovationsauftakt ist auf der
-               Website keine Zahl dokumentiert; ich erfinde keine. Sobald Du
-               sie nennst, steht hier dasselbe wie in der ersten Karte. -->
-          <div class="br-frist"><b>auf Anfrage</b></div>
-          <ul class="br-liste">
-            <li>Ein Bereich, ein Thema – kein Rundum-Programm</li>
-            <li>Am Ende die Ideen, an denen Ihr 2027 weiterarbeitet</li>
-          </ul>
+          <h3 class="br-titel">KI im Team wirklich verstehen</h3>
+          <p class="br-desc">Ihr arbeitet mit echten Werkzeugen an Euren eigenen Fällen und seht selbst, wo KI im Alltag trägt.</p>
+          <p class="br-rahmen">½ bis 2 Tage bei Euch im Haus<br><b>ab 2.500 €</b> zzgl. USt.</p>
           <div class="br-knopfzeile">
             <button class="br-knopf" type="button"
-              data-kicker="empiria BudgetRetter · One-Pager"
-              data-lead="Innovation für Deinen Bereich"
-              data-text="Auftakt, Arbeitstag, Ergebnis – der Innovationsauftakt kompakt auf einer Seite."
-              data-pdf="/assets/downloads/empiria-budget-innovation.pdf"
-              data-bild="/assets/downloads/empiria-budget-innovation-1.webp">One-Pager laden</button>
-            <a class="br-ansehen" href="/assets/downloads/empiria-budget-innovation.pdf" target="_blank" rel="noopener">PDF direkt ansehen</a>
+              data-kicker="empiria BudgetRetter · PDF per Mail"
+              data-lead="KI zum Anfassen"
+              data-text="Ein Workshop, in dem Dein Team mit echten Tools arbeitet – und danach weiß, wo KI im Alltag hilft."
+              data-pdf="/assets/downloads/2.0/empiria-ki-zum-anfassen.pdf"
+              data-bild="/assets/downloads/2.0/empiria-ki-zum-anfassen-1.png"
+              data-datei="ki-zum-anfassen"
+              data-anlass="budget">PDF anfordern</button>
+            <!-- NUR ZUR ABSTIMMUNG - vor dem Livegang entfernen (Daniel, 01.12.2026) -->
+            <a class="br-ansehen" href="/assets/downloads/2.0/empiria-ki-zum-anfassen.pdf" target="_blank" rel="noopener">PDF direkt ansehen</a>
           </div>
         </div>
 
         <div class="produkt-glass br-karte">
-          <h3 class="br-titel">Dein Thema</h3>
-          <p class="br-dauer">Sag uns, was ansteht</p>
-          <p class="br-desc">Passt keines der beiden? Sag uns, was bei Dir liegt – wir sagen Dir ehrlich, was in diesem Jahr noch geht.</p>
-          <div class="br-frist"><b>nach Umfang</b></div>
-          <ul class="br-liste">
-            <li>Einschätzung noch im selben Gespräch</li>
-            <li>Angebot bis zum nächsten Arbeitstag</li>
-          </ul>
+          <h3 class="br-titel">Dein eigenes Thema</h3>
+          <p class="br-desc">Erzähle uns, was bei Dir ansteht – wir sagen Dir offen, was in diesem Jahr noch geht.</p>
+          <p class="br-rahmen">Einschätzung im selben Gespräch<br><b>Angebot bis zum nächsten Arbeitstag</b></p>
           <div class="br-knopfzeile">
-            <a class="br-knopf" href="#kontakt">Thema besprechen</a>
+            <a class="br-knopf br-knopf--leer" href="#kontakt">Thema besprechen</a>
           </div>
         </div>
 
