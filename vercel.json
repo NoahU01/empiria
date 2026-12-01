@@ -194,6 +194,11 @@
       "source": "/xmas2026/",
       "destination": "/xmas2026",
       "permanent": true
+    },
+    {
+      "source": "/budgetretter/",
+      "destination": "/budgetretter",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -268,6 +273,10 @@
     {
       "source": "/xmas2026",
       "destination": "/site/xmas2026.html"
+    },
+    {
+      "source": "/budgetretter",
+      "destination": "/site/budgetretter.html"
     },
     {
       "source": "/api/(.*)",

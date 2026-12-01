@@ -1,5 +1,6 @@
 /* ===== X-Mas: PDF per Mail verschicken =======================================
-   POST /api/xmas-pdf  { email, datei, firma }
+   POST /api/xmas-pdf  { email, datei, firma, anlass? }
+   anlass 'budget' = Budget-Retter-Seite (eigener Betreff und Text).
    Schickt das PDF zum gewaehlten Vorsatz von Daniels Postfach an die Adresse.
    Die Mail liegt danach in Daniels Outlook unter "Gesendet" - so sieht er,
    wer was angefordert hat. Keine Datenbank, keine weiteren Felder.
@@ -12,7 +13,7 @@
      XMAS_CLIENT_SECRET  geheimer Clientschluessel
      XMAS_ABSENDER       optional, Standard daniel.stroebel@empiria.de
 
-   Schutz gegen Missbrauch: nur die sechs festen PDFs, Honigtopf-Feld "firma",
+   Schutz gegen Missbrauch: nur die festen PDFs aus DATEIEN, Honigtopf-Feld "firma",
    Herkunftspruefung, Grenze je Adresse und je IP (pro laufender Instanz). */
 
 const fs = require('fs');
@@ -26,6 +27,8 @@ const DATEIEN = {
   'sprint-landingpage':            { titel: 'Sprint Landingpage',                       datei: 'empiria-sprint-landingpage.pdf' },
   'dashboard-digitales-marketing': { titel: 'MarketingEcoSystem (MES)',                 datei: 'empiria-dashboard-digitales-marketing.pdf' },
   'sparring':                      { titel: '1:1 Sparring',                             datei: 'empiria-sparring.pdf' },
+  // Budget-Retter (01.12.2026)
+  'klaerungssprint':               { titel: 'Klärungssprint 2027',                      datei: 'empiria-klaerungssprint.pdf' },
 };
 
 const ERLAUBTE_HERKUNFT = /^https:\/\/((www\.)?empiria\.de|empiria-[a-z0-9-]+-empiria-gmb-h\.vercel\.app)$/;
@@ -53,6 +56,25 @@ function mailText(titel) {
 <p style="${p}">Ein Klick – und schon liegt es unterm Baum. Beziehungsweise in Deinem Postfach: Das PDF zu Deinem Vorsatz „${html(titel)}“.</p>
 <p style="${p}">Lust, das gemeinsam ins Rollen zu bringen? Eine kurze Antwort auf diese Mail reicht.</p>
 <p style="${p}">Frohe Weihnachten und einen guten Start in 2027</p>
+${signatur}
+</div>`;
+}
+
+// Budget-Retter: dieselben PDFs, eigener Betreff und Text - die Weihnachts-
+// worte ("unterm Baum", "Frohe Weihnachten") passen dort nicht. Ohne anlass
+// bleibt alles wie auf der X-Mas-Seite.
+function mailTextBudget(titel) {
+  // Zeilenabstand 1, Abstaende nur ueber Leerzeilen (Daniel, 17.11.2026):
+  // jede Zeile ein eigener Absatz ohne Rand, Leerzeile = Absatz mit &nbsp;
+  const z = t => `<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:11pt;color:#1a1817">${t}</p>`;
+  const leer = z('&nbsp;');
+  const signatur = fs.readFileSync(path.join(__dirname, '_xmas', 'signatur.html'), 'utf8');
+  return `<div>
+${z(`Hier ist das PDF zu „${html(titel)}“.`)}
+${leer}
+${z('Wenn Du das Thema noch in diesem Jahr anstoßen willst, reicht eine kurze Antwort auf diese Mail. Dann klären wir am Telefon den Rahmen, und die Rechnung kommt noch 2026.')}
+${leer}
+${z('Viele Grüße')}
 ${signatur}
 </div>`;
 }
@@ -97,12 +119,13 @@ module.exports = async function handler(req, res) {
     return res.status(503).json({ ok: false });
   }
 
+  const budget = body.anlass === 'budget';
   const absender = process.env.XMAS_ABSENDER || 'daniel.stroebel@empiria.de';
   try {
     const nachricht = {
       message: {
-        subject: `Dein Vorsatz für 2027: ${eintrag.titel}`,
-        body: { contentType: 'HTML', content: mailText(eintrag.titel) },
+        subject: budget ? `Dein BudgetRetter: ${eintrag.titel}` : `Dein Vorsatz für 2027: ${eintrag.titel}`,
+        body: { contentType: 'HTML', content: budget ? mailTextBudget(eintrag.titel) : mailText(eintrag.titel) },
         toRecipients: [{ emailAddress: { address: email } }],
         attachments: [
           { '@odata.type': '#microsoft.graph.fileAttachment', name: eintrag.datei,

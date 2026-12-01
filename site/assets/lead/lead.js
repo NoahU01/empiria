@@ -7,6 +7,7 @@
      data-bild        Vorschaubild des PDF (optional)
      data-kicker      Zeile ueber dem Titel (optional, Standard unten)
      data-datei       Kennung fuer den Mailversand (optional, siehe unten)
+     data-anlass      'budget' fuer die Budget-Retter-Seite (eigener Mailtext)
 
    Mailversand (X-Mas-Seite): Hat das Element data-datei, wird das PDF nicht
    heruntergeladen, sondern von /api/xmas-pdf per Mail an die Adresse geschickt.
@@ -136,7 +137,7 @@
     fetch('/api/xmas-pdf', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: adresse, datei: aktuell.datei, firma: form.firma.value })
+      body: JSON.stringify({ email: adresse, datei: aktuell.datei, firma: form.firma.value, anlass: aktuell.anlass || undefined })
     }).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       var fertig = karte.querySelector('.lead-fertig');
@@ -161,7 +162,8 @@
           pdf: el.getAttribute('data-pdf'),
           bild: el.getAttribute('data-bild'),
           kicker: el.getAttribute('data-kicker'),
-          datei: el.getAttribute('data-datei')
+          datei: el.getAttribute('data-datei'),
+          anlass: el.getAttribute('data-anlass')
         }, el);
       });
     });
