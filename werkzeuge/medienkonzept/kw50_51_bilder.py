@@ -71,5 +71,5 @@ def sektionen(NAME, vb, SYS):
         wort("rp68", "foto-london-shard.jpg", "50% 40%", "Vertrauen."),  # London, The Shard (Daniel 01.12.2026: Flughafen verbindet keiner mit London)                                   # 18.12. (187) London
         frage_gross("rp69", "foto-strickpulli.jpg", "50% 40%", "Warten ist<br>keine Strategie."),               # 19.12. (188) Abi
         pur("rp70", "foto-anzug-balkon.jpg", "45% 50%"),  # 06.12. (189) mittendrin, vom 20.12. vorgezogen (Daniel 01.12.2026)
-        satz_oben("rp71", "foto-hafen-muetze.jpg", "50% 50%", "Gründlich ist gut,<br>überall gründlich ist teuer."),  # 20.12. neuer Post Bauchentscheidungen
+        satz_oben("rp71", "foto-hafen-muetze.jpg", "50% 50%", "Klarheit zeigt,<br>dass du es im Griff hast."),  # 20.12. neuer Post Pitch (Daniel 01.12.2026: Bauch-Text verworfen)
     ]
