@@ -2867,6 +2867,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 184,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 263,
+    "reichweite": 190,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp44",
@@ -2926,6 +2933,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 122,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 167,
+    "reichweite": 125,
+    "reaktionen": 7,
+    "kommentare": 0
    }
   ],
   "bild": "rp45",
@@ -2978,6 +2992,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 159,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 234,
+    "reichweite": 166,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp46",
@@ -3023,6 +3044,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 648,
     "reaktionen": 7,
     "kommentare": 2
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 880,
+    "reichweite": 712,
+    "reaktionen": 8,
+    "kommentare": 2
    }
   ],
   "bild": "rp47",
@@ -3061,6 +3089,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 223,
     "reaktionen": 7,
     "kommentare": 2
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 361,
+    "reichweite": 238,
+    "reaktionen": 7,
+    "kommentare": 2
    }
   ],
   "bild": "rp49",
@@ -3092,6 +3127,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 342,
     "reaktionen": 8,
     "kommentare": 1
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 730,
+    "reichweite": 476,
+    "reaktionen": 11,
+    "kommentare": 6
    }
   ],
   "bild": "rp53",
@@ -3109,7 +3151,15 @@ window.MK_ENTWUERFE = [
   "text": "„Dabei sein ist alles“ gilt im Job nicht.\n\nWir sind da alle als Profis unterwegs. Wir werden dafür bezahlt, diesen Job zu machen. Wie soll da jemand ernsthaft sagen, dass es reicht, dabei zu sein?\n\nBei einem Projekt gibt es für mich zwei Möglichkeiten.\n\nEntweder wir entscheiden uns dafür. Dann ist es wichtig für den Erfolg des Unternehmens, und dann wird es gemacht, weil wir genau dafür alle da sind.\n\nOder wir lassen es bewusst bleiben, und das ist völlig in Ordnung. Etwas Drittes gibt es für mich nicht.\n\nTrotzdem sehe ich das Dritte ständig. Ein Projekt läuft nebenher, keiner stoppt es, keiner treibt es. Am Ende stecken Zeit und Geld drin, und das Ergebnis landet in der Schublade. Ich habe keine Lust, für die Tonne zu arbeiten.\n\nWenn bei dir gerade so ein Projekt mitläuft, entscheide dich. Entweder ganz oder gar nicht.",
   "status": "veroeffentlicht",
   "datum": "2026-11-30",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 28.3,
+    "impressionen": 272,
+    "reichweite": 194,
+    "reaktionen": 6,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp50",
   "format": "Frage · Foto mit Verlauf und Wort",
   "offen": "",
