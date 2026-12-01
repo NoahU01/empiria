@@ -3277,22 +3277,6 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 180,
-  "kanal": "daniel",
-  "feld": null,
-  "art": "Branche · Foto pur",
-  "kern": "Vertriebstagungen von hinten planen: Was macht der Agenturleiter am Montag danach anders?",
-  "text": "Nach jeder Vertriebstagung stelle ich dieselbe Frage. Wie gut werden die Impulse jetzt umgesetzt?\n\nMeistens kommt erst einmal ein kurzes Schlucken.\n\nVorher war von toller Stimmung die Rede, von tollen Impulsen und davon, wie wichtig es war, sich mal wieder zu treffen. Dann heißt es, jetzt gehe es darum, die Impulse in den Alltag zu treiben. Nach vier Wochen redet keiner mehr von der Tagung.\n\nIch plane eine Tagung deshalb von hinten. Was soll ein Agenturleiter am Montag danach anders machen als vorher?\n\nKann das keiner beantworten, ist die Tagung ein Fest. Feste sind wichtig. Umsatz bringen sie keinen.",
-  "status": "entwurf",
-  "datum": "2026-12-11",
-  "kennzahlen": [],
-  "bild": "rp61",
-  "format": "Branche · Foto pur",
-  "offen": "",
-  "termin": "Fr 11.12.",
-  "url": ""
- },
- {
   "id": 181,
   "kanal": "daniel",
   "feld": null,
@@ -3314,7 +3298,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Szene · Foto pur (schwarz-weiß)",
   "kern": "„Wir brauchen keinen Strategieberater.“ – gemessen wird an der Entscheidung im Gremium.",
-  "text": "„Wir brauchen keinen Strategieberater.“\n\nMeine Antwort darauf ist immer dieselbe.\n\n„Sie brauchen niemanden, der teure Folien macht. Sie brauchen jemanden, der den Turbo einlegt. Wenn dafür zwei fokussierte Folien nötig sind, machen wir zwei. Lassen Sie uns nach der Aufsichtsratssitzung beurteilen, ob wir die Entscheidung bekommen haben.“\n\nViele kaufen Beratung nach Aufwand ein. Wie viele Workshoptage, wie viele Folien, wie dick das Konzept ist.\n\nZählen tut am Ende die Entscheidung im Gremium.\n\nWenn du einen Externen holst, miss ihn an genau einer Frage. Haben wir die Entscheidung bekommen?\n\nAlles andere ist Papier.",
+  "text": "„Wir brauchen keinen Strategieberater.“\n\nMeine Antwort darauf ist immer dieselbe.\n\n„Sie brauchen niemanden, der teure Folien macht. Sie brauchen jemanden, der den Turbo einlegt. Wenn dafür zwei fokussierte Folien nötig sind, machen wir zwei. Lassen Sie uns nach der Aufsichtsratssitzung beurteilen, ob wir die Entscheidung bekommen haben.“\n\nViele kaufen Beratung nach Aufwand ein. Wie viele Workshoptage, wie viele Folien, wie dick das Konzept ist.\n\nAm Ende zählt die Entscheidung im Gremium.\n\nWenn du einen Externen holst, miss ihn an genau einer Frage. Haben wir die Entscheidung bekommen?\n\nAlles andere ist Papier.",
   "status": "entwurf",
   "datum": "2026-12-13",
   "kennzahlen": [],
@@ -3438,5 +3422,5 @@ window.MK_ENTWUERFE = [
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12.", "i": 52}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 53}, {"tag": "Di 08.12.", "i": 54}, {"tag": "Mi 09.12.", "i": 55}, {"tag": "Do 10.12.", "i": 56}, {"tag": "Fr 11.12.", "i": 57}, {"tag": "Sa 12.12.", "i": 58}, {"tag": "So 13.12.", "i": 59}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 60}, {"tag": "Di 15.12.", "i": 61}, {"tag": "Mi 16.12.", "i": 62}, {"tag": "Do 17.12.", "i": 63}, {"tag": "Fr 18.12.", "i": 64}, {"tag": "Sa 19.12.", "i": 65}, {"tag": "So 20.12.", "i": 66}]}];
+window.MK_WOCHEN = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12.", "i": 52}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 53}, {"tag": "Di 08.12.", "i": 54}, {"tag": "Mi 09.12.", "i": 55}, {"tag": "Do 10.12.", "i": 56}, {"tag": "Fr 11.12."}, {"tag": "Sa 12.12.", "i": 57}, {"tag": "So 13.12.", "i": 58}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 59}, {"tag": "Di 15.12.", "i": 60}, {"tag": "Mi 16.12.", "i": 61}, {"tag": "Do 17.12.", "i": 62}, {"tag": "Fr 18.12.", "i": 63}, {"tag": "Sa 19.12.", "i": 64}, {"tag": "So 20.12.", "i": 65}]}];
 window.MK_ARCHIV = [{"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
