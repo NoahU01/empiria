@@ -3173,14 +3173,14 @@ window.MK_ENTWUERFE = [
   "art": "Szene · Kritzelei auf dem Foto",
   "kern": "Der Kickoff hätte mehr geschadet als genutzt – Einzelgespräche statt großer Runde, danach Rekordzeit.",
   "text": "Der Kickoff hätte mehr geschadet als genutzt. Also habe ich ihn gestrichen.\n\nRiesiger Aufwand, alle am Tisch, jeder in seiner Rolle, vom Vertrieb über das Aktuariat bis hin zur IT. Die langsamen Mühlen hätten wir damit gleich zu Beginn zementiert.\n\nStattdessen habe ich mit jedem Einzelnen gesprochen, so wie es in den Kalender gepasst hat.\n\nJeder hatte seine eigene Bühne und musste keine Maske aufsetzen. Ich konnte heraushören, was jeden motiviert und welches Problem ich ihm lösen kann.\n\nErst danach kam das gemeinsame Briefing. Das lief auf einem anderen Level.\n\nDie Leute waren mit Begeisterung dabei, und das Projekt lief in Rekordzeit.\n\nDen Kickoff hat übrigens niemand vermisst.",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-01",
   "kennzahlen": [],
   "bild": "rp51",
   "format": "Szene · Kritzelei auf dem Foto",
   "offen": "",
   "termin": "Di 01.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533424467956396032"
  },
  {
   "id": 153,
@@ -3189,14 +3189,14 @@ window.MK_ENTWUERFE = [
   "art": "Werkzeug · Foto mit Satz",
   "kern": "Was greifbar ist, wird angreifbar – je schneller eine Idee für alle konkret wird, desto schneller kommt die echte Meinung auf den Tisch.",
   "text": "„In deinem Kopf mag das Sinn machen. Aber ich bin hier draußen.“\n\nSo geht es mir oft, wenn über eine Idee nur geredet wird. Jeder hat ein Bild im Kopf, und jeder glaubt, die anderen sehen dasselbe.\n\nDeshalb mache ich Ideen so früh wie möglich greifbar. Eine Skizze, eine Struktur auf einem Blatt, ein erster Entwurf.\n\nWas greifbar ist, wird angreifbar. Genau das will ich.\n\nJe schneller ein Thema für alle konkret wird, desto schneller kommt die echte Meinung der Leute auf den Tisch. Solange alles im luftleeren Raum bleibt, kommst du nicht voran.\n\nOb am Ende viel von meiner ersten Version übrig bleibt, ist mir egal. Hauptsache, wir reden über dieselbe Sache.",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-02",
   "kennzahlen": [],
   "bild": "rp52",
   "format": "Werkzeug · Foto mit Satz",
   "offen": "",
   "termin": "Mi 02.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7533783361035735040"
  },
  {
   "id": 155,
