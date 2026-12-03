@@ -3205,14 +3205,14 @@ window.MK_ENTWUERFE = [
   "art": "Werkstatt · Foto mit Uhrzeit",
   "kern": "Als Externer setze ich einen Walk and Talk durch, über den ein Interner diskutieren müsste – es geht ums Framing.",
   "text": "Nach der Mittagspause ein Walk and Talk. Als Externer setze ich das ohne lange Diskussion durch.\n\nWürde ein Interner das vorschlagen, hieße es: „Haben wir nichts zu arbeiten?“\n\nGleiche Methode, gleiche Leute, ganz anderer Empfang.\n\nAls Externer habe ich Narrenfreiheit. Ich kann Methoden durchsetzen, die bei Internen angezweifelt würden. Das nutze ich bewusst.\n\nEs geht ums Framing.\n\nFür dich intern heißt das: Gib dem Ungewohnten einen Rahmen. Sage vorher, welche Frage beim Gehen geklärt wird und was danach auf dem Tisch liegt.\n\nDann ist der Spaziergang Arbeit. Und niemand fragt mehr, ob ihr nichts zu tun habt.",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-03",
   "kennzahlen": [],
   "bild": "rp54",
   "format": "Werkstatt · Foto mit Uhrzeit",
   "offen": "",
   "termin": "Do 03.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534145796624150528"
  },
  {
   "id": 156,
