@@ -2999,6 +2999,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 166,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 241,
+    "reichweite": 172,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp46",
@@ -3051,6 +3058,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 712,
     "reaktionen": 8,
     "kommentare": 2
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 935,
+    "reichweite": 758,
+    "reaktionen": 8,
+    "kommentare": 2
    }
   ],
   "bild": "rp47",
@@ -3096,6 +3110,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 238,
     "reaktionen": 7,
     "kommentare": 2
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 371,
+    "reichweite": 243,
+    "reaktionen": 7,
+    "kommentare": 2
    }
   ],
   "bild": "rp49",
@@ -3134,6 +3155,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 476,
     "reaktionen": 11,
     "kommentare": 6
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 804,
+    "reichweite": 532,
+    "reaktionen": 11,
+    "kommentare": 6
    }
   ],
   "bild": "rp53",
@@ -3158,6 +3186,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 194,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 296,
+    "reichweite": 214,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp50",
@@ -3175,7 +3210,15 @@ window.MK_ENTWUERFE = [
   "text": "Der Kickoff hätte mehr geschadet als genutzt. Also habe ich ihn gestrichen.\n\nRiesiger Aufwand, alle am Tisch, jeder in seiner Rolle, vom Vertrieb über das Aktuariat bis hin zur IT. Die langsamen Mühlen hätten wir damit gleich zu Beginn zementiert.\n\nStattdessen habe ich mit jedem Einzelnen gesprochen, so wie es in den Kalender gepasst hat.\n\nJeder hatte seine eigene Bühne und musste keine Maske aufsetzen. Ich konnte heraushören, was jeden motiviert und welches Problem ich ihm lösen kann.\n\nErst danach kam das gemeinsame Briefing. Das lief auf einem anderen Level.\n\nDie Leute waren mit Begeisterung dabei, und das Projekt lief in Rekordzeit.\n\nDen Kickoff hat übrigens niemand vermisst.",
   "status": "veroeffentlicht",
   "datum": "2026-12-01",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 52.3,
+    "impressionen": 969,
+    "reichweite": 747,
+    "reaktionen": 11,
+    "kommentare": 7
+   }
+  ],
   "bild": "rp51",
   "format": "Szene · Kritzelei auf dem Foto",
   "offen": "",
@@ -3191,7 +3234,15 @@ window.MK_ENTWUERFE = [
   "text": "„In deinem Kopf mag das Sinn machen. Aber ich bin hier draußen.“\n\nSo geht es mir oft, wenn über eine Idee nur geredet wird. Jeder hat ein Bild im Kopf, und jeder glaubt, die anderen sehen dasselbe.\n\nDeshalb mache ich Ideen so früh wie möglich greifbar. Eine Skizze, eine Struktur auf einem Blatt, ein erster Entwurf.\n\nWas greifbar ist, wird angreifbar. Genau das will ich.\n\nJe schneller ein Thema für alle konkret wird, desto schneller kommt die echte Meinung der Leute auf den Tisch. Solange alles im luftleeren Raum bleibt, kommst du nicht voran.\n\nOb am Ende viel von meiner ersten Version übrig bleibt, ist mir egal. Hauptsache, wir reden über dieselbe Sache.",
   "status": "veroeffentlicht",
   "datum": "2026-12-02",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 28.3,
+    "impressionen": 153,
+    "reichweite": 99,
+    "reaktionen": 8,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp52",
   "format": "Werkzeug · Foto mit Satz",
   "offen": "",
@@ -3207,7 +3258,15 @@ window.MK_ENTWUERFE = [
   "text": "Nach der Mittagspause ein Walk and Talk. Als Externer setze ich das ohne lange Diskussion durch.\n\nWürde ein Interner das vorschlagen, hieße es: „Haben wir nichts zu arbeiten?“\n\nGleiche Methode, gleiche Leute, ganz anderer Empfang.\n\nAls Externer habe ich Narrenfreiheit. Ich kann Methoden durchsetzen, die bei Internen angezweifelt würden. Das nutze ich bewusst.\n\nEs geht ums Framing.\n\nFür dich intern heißt das: Gib dem Ungewohnten einen Rahmen. Sage vorher, welche Frage beim Gehen geklärt wird und was danach auf dem Tisch liegt.\n\nDann ist der Spaziergang Arbeit. Und niemand fragt mehr, ob ihr nichts zu tun habt.",
   "status": "veroeffentlicht",
   "datum": "2026-12-03",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 137,
+    "reichweite": 90,
+    "reaktionen": 5,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp54",
   "format": "Werkstatt · Foto mit Uhrzeit",
   "offen": "",
