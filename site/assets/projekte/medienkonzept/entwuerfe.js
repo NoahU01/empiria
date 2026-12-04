@@ -3065,6 +3065,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 758,
     "reaktionen": 8,
     "kommentare": 2
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 949,
+    "reichweite": 767,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp47",
@@ -3117,6 +3124,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 243,
     "reaktionen": 7,
     "kommentare": 2
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 372,
+    "reichweite": 244,
+    "reaktionen": 7,
+    "kommentare": 2
    }
   ],
   "bild": "rp49",
@@ -3162,6 +3176,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 532,
     "reaktionen": 11,
     "kommentare": 6
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 824,
+    "reichweite": 550,
+    "reaktionen": 11,
+    "kommentare": 6
    }
   ],
   "bild": "rp53",
@@ -3193,6 +3214,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 214,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 332,
+    "reichweite": 235,
+    "reaktionen": 7,
+    "kommentare": 3
    }
   ],
   "bild": "rp50",
@@ -3215,6 +3243,13 @@ window.MK_ENTWUERFE = [
     "stunden": 52.3,
     "impressionen": 969,
     "reichweite": 747,
+    "reaktionen": 11,
+    "kommentare": 7
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 1019,
+    "reichweite": 789,
     "reaktionen": 11,
     "kommentare": 7
    }
@@ -3241,6 +3276,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 99,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 170,
+    "reichweite": 111,
+    "reaktionen": 9,
+    "kommentare": 0
    }
   ],
   "bild": "rp52",
@@ -3265,6 +3307,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 90,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 350,
+    "reichweite": 251,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp54",
@@ -3282,7 +3331,15 @@ window.MK_ENTWUERFE = [
   "text": "„Ich hätte es mir nie verziehen.“\n\nMit Anfang 30 habe ich zwei Abteilungen geleitet und war auf dem Weg zum Hauptabteilungsleiter, als ich mich selbstständig gemacht habe.\n\nMein Vater hat mich unterstützt, auch wenn er es verrückt fand.\n\nFür mich war es Logik. Die Boxen waren abgehakt, ein Wiedereinstieg jederzeit möglich. Und über Geschäftsmodelle hatte ich schon immer nachgedacht.\n\nHätte ich es nie ausprobiert, wären all diese Gedanken Quatsch gewesen. Oder reines Hobby.\n\nMein damaliger Arbeitgeber ist mir sehr entgegengekommen. Dafür bin ich bis heute dankbar.\n\nWenn du gerade vor so einem Schritt stehst, stelle dir eine Frage: Was passiert, wenn es schiefgeht?\n\nBei mir war die Antwort: Dann steige ich wieder ein. Damit war die Entscheidung klar.",
   "status": "veroeffentlicht",
   "datum": "2026-12-04",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 633,
+    "reichweite": 464,
+    "reaktionen": 8,
+    "kommentare": 3
+   }
+  ],
   "bild": "rp55",
   "format": "Du als Person · Foto pur",
   "offen": "",
