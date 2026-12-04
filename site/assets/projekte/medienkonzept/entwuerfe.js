@@ -3280,14 +3280,14 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · Foto pur",
   "kern": "Mit Anfang 30 auf dem Weg zum Hauptabteilungsleiter habe ich mich selbstständig gemacht – aus Logik: „Ich hätte es mir nie verziehen.“",
   "text": "„Ich hätte es mir nie verziehen.“\n\nMit Anfang 30 habe ich zwei Abteilungen geleitet und war auf dem Weg zum Hauptabteilungsleiter, als ich mich selbstständig gemacht habe.\n\nMein Vater hat mich unterstützt, auch wenn er es verrückt fand.\n\nFür mich war es Logik. Die Boxen waren abgehakt, ein Wiedereinstieg jederzeit möglich. Und über Geschäftsmodelle hatte ich schon immer nachgedacht.\n\nHätte ich es nie ausprobiert, wären all diese Gedanken Quatsch gewesen. Oder reines Hobby.\n\nMein damaliger Arbeitgeber ist mir sehr entgegengekommen. Dafür bin ich bis heute dankbar.\n\nWenn du gerade vor so einem Schritt stehst, stelle dir eine Frage: Was passiert, wenn es schiefgeht?\n\nBei mir war die Antwort: Dann steige ich wieder ein. Damit war die Entscheidung klar.",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-04",
   "kennzahlen": [],
   "bild": "rp55",
   "format": "Du als Person · Foto pur",
   "offen": "",
   "termin": "Fr 04.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534508150704635904"
  },
  {
   "id": 157,
