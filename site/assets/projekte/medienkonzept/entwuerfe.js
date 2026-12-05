@@ -3131,6 +3131,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 244,
     "reaktionen": 7,
     "kommentare": 2
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 377,
+    "reichweite": 248,
+    "reaktionen": 7,
+    "kommentare": 2
    }
   ],
   "bild": "rp49",
@@ -3183,6 +3190,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 550,
     "reaktionen": 11,
     "kommentare": 6
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 834,
+    "reichweite": 559,
+    "reaktionen": 11,
+    "kommentare": 6
    }
   ],
   "bild": "rp53",
@@ -3221,6 +3235,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 235,
     "reaktionen": 7,
     "kommentare": 3
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 364,
+    "reichweite": 256,
+    "reaktionen": 7,
+    "kommentare": 3
    }
   ],
   "bild": "rp50",
@@ -3250,6 +3271,13 @@ window.MK_ENTWUERFE = [
     "stunden": 76.3,
     "impressionen": 1019,
     "reichweite": 789,
+    "reaktionen": 11,
+    "kommentare": 7
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 1051,
+    "reichweite": 817,
     "reaktionen": 11,
     "kommentare": 7
    }
@@ -3283,6 +3311,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 111,
     "reaktionen": 9,
     "kommentare": 0
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 178,
+    "reichweite": 118,
+    "reaktionen": 9,
+    "kommentare": 0
    }
   ],
   "bild": "rp52",
@@ -3314,6 +3349,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 251,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 408,
+    "reichweite": 299,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp54",
@@ -3338,6 +3380,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 464,
     "reaktionen": 8,
     "kommentare": 3
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 2480,
+    "reichweite": 1898,
+    "reaktionen": 17,
+    "kommentare": 3
    }
   ],
   "bild": "rp55",
@@ -3355,7 +3404,15 @@ window.MK_ENTWUERFE = [
   "text": "„Mache es genau so, es wird funktionieren.“\n\nDiesen Satz schicke ich auch mal per Sprachnachricht.\n\nMit einigen Führungskräften arbeite ich in kurzen Regelkontakten. Ein Anruf, ein kurzer Termin, eine Sprachnachricht. Den großen Strategieworkshop alle drei Monate braucht es dafür selten.\n\nMeine Aufgabe dabei: die Sache auf den einen Punkt herunterbrechen, der zum Erfolg führt. Damit es einfacher wird.\n\nUnd Rückhalt geben, wenn jemand den nächsten Schritt gehen will und noch zögert.\n\nIrgendwann merkt die Person, dass sie selbst im Driver Seat sitzt.\n\nDa geht mir das Herz auf.\n\nWenn du ein Team führst: Wann hast du zuletzt jemandem gesagt „Mache es genau so“?",
   "status": "veroeffentlicht",
   "datum": "2026-12-05",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 153,
+    "reichweite": 103,
+    "reaktionen": 3,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp56",
   "format": "Szene · Foto mit Sprachnachricht",
   "offen": "",
