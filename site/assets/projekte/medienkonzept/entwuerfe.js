@@ -3197,6 +3197,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 559,
     "reaktionen": 11,
     "kommentare": 6
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 843,
+    "reichweite": 566,
+    "reaktionen": 12,
+    "kommentare": 6
    }
   ],
   "bild": "rp53",
@@ -3242,6 +3249,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 256,
     "reaktionen": 7,
     "kommentare": 3
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 384,
+    "reichweite": 272,
+    "reaktionen": 8,
+    "kommentare": 3
    }
   ],
   "bild": "rp50",
@@ -3280,6 +3294,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 817,
     "reaktionen": 11,
     "kommentare": 7
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 1071,
+    "reichweite": 833,
+    "reaktionen": 12,
+    "kommentare": 7
    }
   ],
   "bild": "rp51",
@@ -3316,6 +3337,13 @@ window.MK_ENTWUERFE = [
     "stunden": 76.3,
     "impressionen": 178,
     "reichweite": 118,
+    "reaktionen": 9,
+    "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 183,
+    "reichweite": 122,
     "reaktionen": 9,
     "kommentare": 0
    }
@@ -3356,6 +3384,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 299,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 427,
+    "reichweite": 315,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp54",
@@ -3387,6 +3422,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 1898,
     "reaktionen": 17,
     "kommentare": 3
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 3366,
+    "reichweite": 2611,
+    "reaktionen": 19,
+    "kommentare": 5
    }
   ],
   "bild": "rp55",
@@ -3410,6 +3452,13 @@ window.MK_ENTWUERFE = [
     "impressionen": 153,
     "reichweite": 103,
     "reaktionen": 3,
+    "kommentare": 0
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 210,
+    "reichweite": 144,
+    "reaktionen": 4,
     "kommentare": 0
    }
   ],
