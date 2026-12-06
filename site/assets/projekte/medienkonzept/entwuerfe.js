@@ -3506,7 +3506,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Szene · Foto mit großem Satz",
   "kern": "Der Vorstand allein kann nichts ausrichten – der Bereichsleiter übersetzt die Strategie in den Alltag.",
-  "text": "Ein Vorstand kann Ansagen machen, so viele er will. Wenn die Organisation nicht mitzieht, hat er keine Chance. Alles selbst abarbeiten kann er auch nicht.\n\nGenau hier liegt deine Rolle als Bereichsleiter. Du übersetzt die Strategie in deinen Bereich. Für jeden deiner Leute heißt das am Ende eine Frage, und die musst du beantworten können. Was ändert sich morgen in meinem Alltag?\n\nViele warten darauf, dass der Vorstand die Strategie besser erklärt.\n\nDer Vorstand wartet darauf, dass du es tust.",
+  "text": "Ein Vorstand kann Ansagen machen, so viele er will. Wenn die Organisation nicht mitzieht, hat er keine Chance. Alles selbst abarbeiten kann er auch nicht.\n\nGenau hier liegt deine Rolle als Bereichsleiter. Du übersetzt die Strategie in deinen Bereich und beantwortest DIE zentrale Frage aus Sicht Deines Teams:\n\nWas kann ich morgen in meinem Alltag tun, um zum Erfolg des Unternehmens beizutragen? ...und zwar auch dann, wenn kein konkreter Auftrag vorliegt!\n\nViele warten darauf, dass der Vorstand die Strategie besser erklärt.\n\nDer Vorstand wartet darauf, dass du es tust.",
   "status": "entwurf",
   "datum": "2026-12-08",
   "kennzahlen": [],
