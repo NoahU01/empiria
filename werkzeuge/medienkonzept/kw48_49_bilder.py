@@ -61,7 +61,7 @@ def sektionen(NAME, vb, SYS):
         uhr("rp45", "foto-fenster-anzug.jpg", "40% 40%", "Tag 1 nach dem Strategiebeschluss"),  # Daniel 22.11.2026: „Danach.“ sinnbefreit                        # 25.11. (146) Strategie in der Schublade
         frage_gross("rp46", "foto-vorschlaghammer.jpg", "50% 30%", "Wie fahren wir unsere Strategie bewusst gegen die Wand?"),  # 26.11. (147) Daniel 26.11.2026: Text dreht sich um Strategie, nicht Projekt; Daniel 22.11.2026: Foto mit kaputtem Vorschlaghammer
         pur("rp47", "foto-buero-flagge.jpg", "75% 40%"),  # foto-schreiben lief schon am 27.10.                         # 27.11. (148) drei Abende
-        pur("rp48", "foto-fruehstueck.jpg", "50% 40%"),  # sw-hoodie = buero-stehend (04.12.)                                        # 11.12. (149) bis Daniels Foto der gelben E-Gitarre kommt
+        pur("rp48", "foto-fruehstueck.jpg", "50% 40%"),  # sw-hoodie = buero-stehend (04.12.)                                        # 27.12. (149) bis Daniels Foto der gelben E-Gitarre kommt
         satz_oben("rp49", "foto-gold.jpg", "50% 30%", "Regeln biegen,<br>ohne sie zu brechen."),  # 28.11. (150) Monopoly – Porträt statt Spielbrett
         wort("rp50", "foto-arena.jpg", "40% 50%", "Wir sind nicht<br>bei Olympia."),                        # 30.11. (151) Dabei sein ist alles gilt im Job nicht
         kritzel("rp51", "foto-konferenz-lang.jpg", "35% 50%", "Kickoff", 415, 260, 540, True, 220),  # 01.12. (152) gestrichener Kickoff
