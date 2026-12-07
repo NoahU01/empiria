@@ -3256,6 +3256,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 272,
     "reaktionen": 8,
     "kommentare": 3
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 399,
+    "reichweite": 285,
+    "reaktionen": 8,
+    "kommentare": 3
    }
   ],
   "bild": "rp50",
@@ -3299,6 +3306,13 @@ window.MK_ENTWUERFE = [
     "stunden": 124.3,
     "impressionen": 1071,
     "reichweite": 833,
+    "reaktionen": 12,
+    "kommentare": 7
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 1081,
+    "reichweite": 842,
     "reaktionen": 12,
     "kommentare": 7
    }
@@ -3346,6 +3360,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 122,
     "reaktionen": 9,
     "kommentare": 0
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 191,
+    "reichweite": 129,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp52",
@@ -3391,6 +3412,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 315,
     "reaktionen": 11,
     "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 443,
+    "reichweite": 329,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp54",
@@ -3429,6 +3457,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 2611,
     "reaktionen": 19,
     "kommentare": 5
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 3878,
+    "reichweite": 3011,
+    "reaktionen": 20,
+    "kommentare": 5
    }
   ],
   "bild": "rp55",
@@ -3458,6 +3493,13 @@ window.MK_ENTWUERFE = [
     "stunden": 28.3,
     "impressionen": 210,
     "reichweite": 144,
+    "reaktionen": 4,
+    "kommentare": 0
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 227,
+    "reichweite": 155,
     "reaktionen": 4,
     "kommentare": 0
    }
@@ -3493,7 +3535,15 @@ window.MK_ENTWUERFE = [
   "text": "Ende November habe ich 29 Autohändlern dieselbe Anfrage geschickt. Fahrzeug, Laufzeit, Kilometer, alles drin, was man für ein Angebot braucht.\n\n15 haben direkt ein Angebot geschickt. Andere wollten erst telefonieren. Einer hat gefragt, was ich überhaupt möchte, weil die Details intern nie bei ihm angekommen sind. Acht haben sich bis heute nicht gemeldet.\n\nBei den Angeboten liegt der effektive Jahreszins zwischen 1,49 und 8,49 Prozent. Beim ersten Blick auf die 8,49 dachte ich, ich habe mich verlesen.\n\nFür jeden Händler war das eine Anfrage von vielen. Für mich ist es die Entscheidung, bei wem ich kaufe. Die Acht sind raus, ohne es je zu erfahren.\n\nWenn bei dir eine Kundenanfrage reinkommt, weißt du, wie viele davon nie eine Antwort bekommen?",
   "status": "veroeffentlicht",
   "datum": "2026-12-07",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 1474,
+    "reichweite": 1114,
+    "reaktionen": 5,
+    "kommentare": 2
+   }
+  ],
   "bild": "rp57",
   "format": "Werkstatt · Kritzelei auf dem Foto",
   "offen": "",
