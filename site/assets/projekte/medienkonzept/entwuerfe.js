@@ -3491,14 +3491,14 @@ window.MK_ENTWUERFE = [
   "art": "Werkstatt · Kritzelei auf dem Foto",
   "kern": "29 Händler, dieselbe Anfrage – elf antworten nie. Wie viele Kundenanfragen bleiben bei dir unbeantwortet?",
   "text": "Ende November habe ich 29 Autohändlern dieselbe Anfrage geschickt. Fahrzeug, Laufzeit, Kilometer, alles drin, was man für ein Angebot braucht.\n\n15 haben direkt ein Angebot geschickt. Andere wollten erst telefonieren. Einer hat gefragt, was ich überhaupt möchte, weil die Details intern nie bei ihm angekommen sind. Acht haben sich bis heute nicht gemeldet.\n\nBei den Angeboten liegt der effektive Jahreszins zwischen 1,49 und 8,49 Prozent. Beim ersten Blick auf die 8,49 dachte ich, ich habe mich verlesen.\n\nFür jeden Händler war das eine Anfrage von vielen. Für mich ist es die Entscheidung, bei wem ich kaufe. Die Acht sind raus, ohne es je zu erfahren.\n\nWenn bei dir eine Kundenanfrage reinkommt, weißt du, wie viele davon nie eine Antwort bekommen?",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-07",
   "kennzahlen": [],
   "bild": "rp57",
   "format": "Werkstatt · Kritzelei auf dem Foto",
   "offen": "",
   "termin": "Mo 07.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7535595304742486016"
  },
  {
   "id": 177,
