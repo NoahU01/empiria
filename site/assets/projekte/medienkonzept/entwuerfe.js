@@ -3685,7 +3685,7 @@ window.MK_ENTWUERFE = [
   "art": "Szene · Foto pur",
   "kern": "Erwartungsmanagement: Wer groß ankündigt, misst sich am Versprechen – ankündigen, was man liefern kann.",
   "text": "Ein Hotelfrühstück, wie ich es noch nicht gesehen habe. Riesige Auswahl, alles da.\n\nIch hatte in dem Moment Lust auf Nutella. In einer Ecke des Buffets sehe ich ein großes Nutella-Schild und laufe hin. Darunter steht „Wir haben was Besseres“.\n\nIn diesem Moment gibt es nichts Besseres. Wer Nutella will und Nutella liest, will Nutella.\n\nDas Hotel hat die Erwartung selbst hochgeschraubt und dann etwas anderes geliefert. Ob das Ersatzprodukt gut war, spielt keine Rolle mehr. Gegen die eigene Ankündigung kommt es nicht an.\n\nIm Job ist es genauso. Wer ein neues Produkt, einen Prozess oder eine Strategie groß ankündigt, misst sich an genau diesem Versprechen. Kündige an, was du liefern kannst, und liefere dann mehr.\n\nDazu kommt, dass ich gegen Nüsse allergisch bin. Essen hätte ich es sowieso nicht können.",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-17",
   "kennzahlen": [],
   "bild": "rp76",
