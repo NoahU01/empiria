@@ -3781,7 +3781,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto mit Wort",
   "kern": "Vorprägung: Annahmen, die sich richtig anfühlen, prüft keiner – welche hat in deinem Bereich seit Jahren keiner hinterfragt?",
   "text": "Jahrelang habe ich kein Paulaner Spezi getrunken, weil ich dachte, da ist Bier drin. So eine Art Cola-Weizen, nur eben mit Spezi.\n\nNachgeschaut habe ich nie. Warum auch, ich war mir ja sicher.\n\nIrgendwann habe ich es doch probiert. Kein Bier drin, und seitdem kommt mir kein anderes Spezi mehr ins Haus.\n\nDas Foto ist von einem Kooperationspartner in Köln. Der Kiosk neben ihrem Büro ist komplett in Spezi-Farben, da war ich natürlich sofort im Glück.\n\nIm Job läuft es genauso. Wir haben ein Bild im Kopf, es fühlt sich richtig an, also prüfen wir es nie.\n\nWelche Annahme in deinem Bereich hat seit Jahren keiner mehr überprüft?",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-23",
   "kennzahlen": [],
   "bild": "rp75",
