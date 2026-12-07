@@ -3511,22 +3511,6 @@ window.MK_ENTWUERFE = [
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7534870554680557568"
  },
  {
-  "id": 189,
-  "kanal": "daniel",
-  "feld": null,
-  "art": "Szene · Foto pur",
-  "kern": "„Jetzt sind wir ja schon mittendrin“ – daran erkennst du den richtigen Partner.",
-  "text": "In guten Erstgesprächen sagt mein Gegenüber irgendwann: „Oh, jetzt sind wir ja schon mittendrin in der Diskussion.“\n\nIn dem Moment weiß ich, dass daraus etwas wird.\n\nDer Satz fällt, wenn wir dasselbe Thema aus derselben Richtung ansehen und das Gespräch schon weiter ist als geplant. Mein Gegenüber merkt dann, wohin die Reise geht, wenn wir richtig zusammenarbeiten.\n\nWenn du für ein wichtiges Thema einen Partner suchst, mache genau diesen Test. Lege im ersten Gespräch dein echtes Problem auf den Tisch, mit allem, was gerade hakt. Die Vorstellungsrunde über dein Unternehmen kannst du dir sparen.\n\nNach einer halben Stunde weißt du, ob dein Gegenüber dein Thema schon weiterbringt oder noch von seinen Referenzen erzählt.",
-  "status": "entwurf",
-  "datum": "2026-12-06",
-  "kennzahlen": [],
-  "bild": "rp70",
-  "format": "Szene · Foto pur",
-  "offen": "",
-  "termin": "So 06.12.",
-  "url": ""
- },
- {
   "id": 176,
   "kanal": "daniel",
   "feld": null,
@@ -3636,7 +3620,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Szene · Foto pur (schwarz-weiß)",
   "kern": "„Wir brauchen keinen Strategieberater.“ – gemessen wird an der Entscheidung im Gremium.",
-  "text": "„Wir brauchen keinen Strategieberater.“\n\nMeine Antwort darauf ist immer dieselbe.\n\n„Sie brauchen niemanden, der teure Folien macht. Sie brauchen jemanden, der den Turbo einlegt. Wenn dafür zwei fokussierte Folien nötig sind, machen wir zwei. Lassen Sie uns nach der Aufsichtsratssitzung beurteilen, ob wir die Entscheidung bekommen haben.“\n\nViele kaufen Beratung nach Aufwand ein. Wie viele Workshoptage, wie viele Folien, wie dick das Konzept ist.\n\nAm Ende zählt die Entscheidung im Gremium.\n\nWenn du einen Externen holst, miss ihn an genau einer Frage. Haben wir die Entscheidung bekommen?\n\nAlles andere ist Papier.",
+  "text": "Wenn mir jemand sagt, dass er keinen Strategieberater braucht, gebe ich ihm recht.\n\nEr braucht niemanden, der teure Folien macht. Er braucht jemanden, der den Turbo einlegt. Wenn dafür zwei fokussierte Folien reichen, machen wir zwei. Ob es gewirkt hat, sehen wir nach der Aufsichtsratssitzung, nämlich daran, ob wir die Entscheidung bekommen haben.\n\nViele kaufen Beratung nach Aufwand ein. Wie viele Workshoptage, wie viele Folien, wie dick das Konzept ist.\n\nAm Ende zählt die Entscheidung im Gremium.\n\nWenn du einen Externen holst, miss ihn an genau einer Frage. Haben wir die Entscheidung bekommen?\n\nAlles andere ist Papier.",
   "status": "entwurf",
   "datum": "2026-12-13",
   "kennzahlen": [],
@@ -3652,7 +3636,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Szene · Foto pur",
   "kern": "Das erste Projekt entscheidet über deine Schublade.",
-  "text": "„Hallo Herr Ströbel, welches Seminar leiten Sie heute bei uns?“\n\nDas fragt mich ein Vorstandsmitglied jedes Mal, wenn wir uns im Haus begegnen.\n\nVor Ewigkeiten habe ich dort ein Seminar gehalten. Daraus sind inzwischen viele strategische Projekte geworden. Für ihn bin ich trotzdem der Seminar-Mann.\n\nBei einem anderen Kunden ging es im ersten Projekt um Prozesse. Seitdem bin ich dort der Prozessoptimierer.\n\nDas erste Projekt entscheidet, in welcher Schublade du steckst. Für dich im eigenen Haus gilt das genauso.\n\nWenn du ein neues Thema übernimmst oder einen neuen Vorstand bekommst, wähle dein erstes Projekt so, wie du gesehen werden willst.\n\nIch nehme es mit Humor. Menschlich ist es allemal.",
+  "text": "Ein Vorstandsmitglied fragt mich jedes Mal, wenn wir uns im Haus begegnen, welches Seminar ich heute leite.\n\nVor Ewigkeiten habe ich dort ein Seminar gehalten. Daraus sind inzwischen viele strategische Projekte geworden. Für ihn bin ich trotzdem der Seminar-Mann.\n\nBei einem anderen Kunden ging es im ersten Projekt um Prozesse. Seitdem bin ich dort der Prozessoptimierer.\n\nDas erste Projekt entscheidet, in welcher Schublade du steckst. Für dich im eigenen Haus gilt das genauso.\n\nWenn du ein neues Thema übernimmst oder einen neuen Vorstand bekommst, wähle dein erstes Projekt so, wie du gesehen werden willst.\n\nIch nehme es mit Humor. Menschlich ist es allemal.",
   "status": "entwurf",
   "datum": "2026-12-14",
   "kennzahlen": [],
@@ -3695,17 +3679,17 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 186,
+  "id": 221,
   "kanal": "daniel",
   "feld": null,
-  "art": "Geschichte · Foto pur",
-  "kern": "Erst das Warum, dann der Weg – vom LinkedIn-Skeptiker zum Verfechter.",
-  "text": "„Ich mache mich doch auf LinkedIn nicht zum Affen.“\n\nDas war die Ansage eines Vertriebsprofis, als wir zum ersten Mal über LinkedIn gesprochen haben.\n\nHeute ist er ein glühender Verfechter.\n\nÜberredet habe ich ihn nicht. Wir haben zuerst geklärt, warum er das überhaupt machen sollte. Erst danach ging es um den Weg im Alltag.\n\nEs ist dasselbe Prinzip wie bei jeder Strategie, nur im Kleinen. Wer das Warum nicht sieht, bewegt sich keinen Meter. Wer es sieht, braucht keinen Druck mehr.\n\nWenn in deinem Team jemand blockiert, kläre zuerst sein Warum. Den Weg findet er dann meistens selbst.\n\nIch habe übrigens auch keinen Bock auf Selbstdarstellung. Ich habe nur einen logischen Grund, hier zu sein.",
+  "art": "Szene · Foto pur",
+  "kern": "Erwartungsmanagement: Wer groß ankündigt, misst sich am Versprechen – ankündigen, was man liefern kann.",
+  "text": "Ein Hotelfrühstück, wie ich es noch nicht gesehen habe. Riesige Auswahl, alles da.\n\nIch hatte in dem Moment Lust auf Nutella. In einer Ecke des Buffets sehe ich ein großes Nutella-Schild und laufe hin. Darunter steht „Wir haben was Besseres“.\n\nIn diesem Moment gibt es nichts Besseres. Wer Nutella will und Nutella liest, will Nutella.\n\nDas Hotel hat die Erwartung selbst hochgeschraubt und dann etwas anderes geliefert. Ob das Ersatzprodukt gut war, spielt keine Rolle mehr. Gegen die eigene Ankündigung kommt es nicht an.\n\nIm Job ist es genauso. Wer ein neues Produkt, einen Prozess oder eine Strategie groß ankündigt, misst sich an genau diesem Versprechen. Kündige an, was du liefern kannst, und liefere dann mehr.\n\nDazu kommt, dass ich gegen Nüsse allergisch bin. Essen hätte ich es sowieso nicht können.",
   "status": "entwurf",
   "datum": "2026-12-17",
   "kennzahlen": [],
-  "bild": "rp67",
-  "format": "Geschichte · Foto pur",
+  "bild": "rp76",
+  "format": "Szene · Foto pur",
   "offen": "",
   "termin": "Do 17.12.",
   "url": ""
@@ -3796,7 +3780,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto mit Wort",
   "kern": "Vorprägung: Annahmen, die sich richtig anfühlen, prüft keiner – welche hat in deinem Bereich seit Jahren keiner hinterfragt?",
-  "text": "„Gehen wir nachher noch zu unserem Kiosk?“\n\nFür eine Sekunde dachte ich, mein Partner in Köln hat sich einen Kiosk als Beteiligung gekauft. Es ist der Kiosk direkt neben dem Büro, und das Team gehört dort zu den treuesten Stammgästen.\n\nDer Kiosk ist komplett im Paulaner-Spezi-Lack. Dazu muss man wissen, dass ich Spezi liebe und jahrelang kein Paulaner Spezi getrunken habe. Ich war mir sicher, das ist so etwas wie Cola-Weizen, nur mit Spezi. Auf die Idee, dass gar kein Bier drin sein könnte, bin ich nie gekommen.\n\nSeit ich es probiert habe, kommt mir kein anderes Spezi mehr ins Haus.\n\nSo geht es uns mit vielen Dingen im Job. Wir haben ein Bild im Kopf, und weil es sich richtig anfühlt, prüfen wir es nie.\n\nWelche Annahme in deinem Bereich hat seit Jahren keiner mehr hinterfragt?",
+  "text": "Neulich in Köln fragt mich mein Partner, ob wir nachher noch zu ihrem Kiosk gehen. Für eine Sekunde dachte ich, die haben sich einen Kiosk als Beteiligung gekauft.\n\nEs ist der Kiosk direkt neben dem Büro, und das Team gehört dort zu den treuesten Stammgästen.\n\nDer Kiosk ist komplett im Paulaner-Spezi-Lack. Dazu muss man wissen, dass ich Spezi liebe und jahrelang kein Paulaner Spezi getrunken habe. Ich war mir sicher, das ist so etwas wie Cola-Weizen, nur mit Spezi. Auf die Idee, dass gar kein Bier drin sein könnte, bin ich nie gekommen.\n\nSeit ich es probiert habe, kommt mir kein anderes Spezi mehr ins Haus.\n\nSo geht es uns mit vielen Dingen im Job. Wir haben ein Bild im Kopf, und weil es sich richtig anfühlt, prüfen wir es nie.\n\nWelche Annahme in deinem Bereich hat seit Jahren keiner mehr hinterfragt?",
   "status": "entwurf",
   "datum": "2026-12-23",
   "kennzahlen": [],
@@ -3807,17 +3791,33 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 221,
+  "id": 189,
   "kanal": "daniel",
   "feld": null,
   "art": "Szene · Foto pur",
-  "kern": "Erwartungsmanagement: Wer groß ankündigt, misst sich am Versprechen – ankündigen, was man liefern kann.",
-  "text": "Ein Hotelfrühstück, wie ich es noch nicht gesehen habe. Riesige Auswahl, alles da.\n\nIch hatte in dem Moment Lust auf Nutella. In einer Ecke des Buffets sehe ich ein großes Nutella-Schild und laufe hin. Darunter steht „Wir haben was Besseres“.\n\nIn diesem Moment gibt es nichts Besseres. Wer Nutella will und Nutella liest, will Nutella.\n\nDas Hotel hat die Erwartung selbst hochgeschraubt und dann etwas anderes geliefert. Ob das Ersatzprodukt gut war, spielt keine Rolle mehr. Gegen die eigene Ankündigung kommt es nicht an.\n\nIm Job ist es genauso. Wer ein neues Produkt, einen Prozess oder eine Strategie groß ankündigt, misst sich an genau diesem Versprechen. Kündige an, was du liefern kannst, und liefere dann mehr.\n\nDazu kommt, dass ich gegen Nüsse allergisch bin. Essen hätte ich es sowieso nicht können.",
+  "kern": "„Jetzt sind wir ja schon mittendrin“ – daran erkennst du den richtigen Partner.",
+  "text": "In guten Erstgesprächen kommt irgendwann der Moment, in dem mein Gegenüber merkt, dass wir schon mitten in der Diskussion sind.\n\nIn dem Moment weiß ich, dass daraus etwas wird.\n\nDas passiert, wenn wir dasselbe Thema aus derselben Richtung ansehen und das Gespräch schon weiter ist als geplant. Mein Gegenüber merkt dann, wohin die Reise geht, wenn wir richtig zusammenarbeiten.\n\nWenn du für ein wichtiges Thema einen Partner suchst, mache genau diesen Test. Lege im ersten Gespräch dein echtes Problem auf den Tisch, mit allem, was gerade hakt. Die Vorstellungsrunde über dein Unternehmen kannst du dir sparen.\n\nNach einer halben Stunde weißt du, ob dein Gegenüber dein Thema schon weiterbringt oder noch von seinen Referenzen erzählt.",
+  "status": "entwurf",
+  "datum": "2026-12-25",
+  "kennzahlen": [],
+  "bild": "rp70",
+  "format": "Szene · Foto pur",
+  "offen": "",
+  "termin": "Fr 25.12.",
+  "url": ""
+ },
+ {
+  "id": 186,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Geschichte · Foto pur",
+  "kern": "Erst das Warum, dann der Weg – vom LinkedIn-Skeptiker zum Verfechter.",
+  "text": "Ein Vertriebsprofi, mit dem ich arbeite, wollte sich auf LinkedIn auf keinen Fall zum Affen machen. Das hat er mir beim ersten Gespräch darüber sehr klar gesagt.\n\nHeute ist er ein glühender Verfechter.\n\nÜberredet habe ich ihn nicht. Wir haben zuerst geklärt, warum er das überhaupt machen sollte. Erst danach ging es um den Weg im Alltag.\n\nEs ist dasselbe Prinzip wie bei jeder Strategie, nur im Kleinen. Wer das Warum nicht sieht, bewegt sich keinen Meter. Wer es sieht, braucht keinen Druck mehr.\n\nWenn in deinem Team jemand blockiert, kläre zuerst sein Warum. Den Weg findet er dann meistens selbst.\n\nIch habe übrigens auch keinen Bock auf Selbstdarstellung. Ich habe nur einen logischen Grund, hier zu sein.",
   "status": "entwurf",
   "datum": "2026-12-26",
   "kennzahlen": [],
-  "bild": "rp76",
-  "format": "Szene · Foto pur",
+  "bild": "rp67",
+  "format": "Geschichte · Foto pur",
   "offen": "",
   "termin": "Sa 26.12.",
   "url": ""
@@ -3840,5 +3840,5 @@ window.MK_ENTWUERFE = [
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12.", "i": 52}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 53}, {"tag": "Di 08.12.", "i": 54}, {"tag": "Mi 09.12.", "i": 55}, {"tag": "Do 10.12.", "i": 56}, {"tag": "Fr 11.12.", "i": 57}, {"tag": "Sa 12.12.", "i": 58}, {"tag": "So 13.12.", "i": 59}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 60}, {"tag": "Di 15.12.", "i": 61}, {"tag": "Mi 16.12.", "i": 62}, {"tag": "Do 17.12.", "i": 63}, {"tag": "Fr 18.12.", "i": 64}, {"tag": "Sa 19.12.", "i": 65}, {"tag": "So 20.12.", "i": 66}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 67}, {"tag": "Di 22.12.", "i": 68}, {"tag": "Mi 23.12.", "i": 69}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12."}, {"tag": "Sa 26.12.", "i": 70}, {"tag": "So 27.12.", "i": 71}]}];
-window.MK_ARCHIV = [{"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
+window.MK_WOCHEN = [{"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12.", "i": 55}, {"tag": "Fr 11.12.", "i": 56}, {"tag": "Sa 12.12.", "i": 57}, {"tag": "So 13.12.", "i": 58}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 59}, {"tag": "Di 15.12.", "i": 60}, {"tag": "Mi 16.12.", "i": 61}, {"tag": "Do 17.12.", "i": 62}, {"tag": "Fr 18.12.", "i": 63}, {"tag": "Sa 19.12.", "i": 64}, {"tag": "So 20.12.", "i": 65}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 66}, {"tag": "Di 22.12.", "i": 67}, {"tag": "Mi 23.12.", "i": 68}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 69}, {"tag": "Sa 26.12.", "i": 70}, {"tag": "So 27.12.", "i": 71}]}];
+window.MK_ARCHIV = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
