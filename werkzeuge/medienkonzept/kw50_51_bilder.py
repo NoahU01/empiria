@@ -57,6 +57,10 @@ def sektionen(NAME, vb, SYS):
   <div style="position:absolute;left:0;top:0;width:1080px;height:810px;overflow:hidden">%s</div>
   <p style="position:absolute;left:80px;right:80px;top:880px;%s;color:#fff">%s</p>%s</section>""" % (pid, img, LORA % 72, satz, weiss_name)
 
+    def foto(pid, bild, pos):
+        # Foto ohne Namenszeile und ohne Verlauf (Daniel 08.12.2026: Name auf dem Foto macht keinen Sinn)
+        return '<section class="p vollbild" id="%s">%s</section>' % (pid, vb(bild, pos))
+
     def satzkarte(pid, satz, groesse=104):
         # Satzkarte der Woche: Schwarz auf Weiß, ohne Markierung
         return """<section class="p" id="%s" style="padding:84px;background:#fff">
@@ -84,5 +88,5 @@ def sektionen(NAME, vb, SYS):
         kritzel("rp74", "foto-primzahlenwand.jpg", "50% 50%", "P(6) = 1/6", 600, 70, 440, False, 110),  # 22.12. Würfel und Elementarschäden
         wort("rp75", "foto-kiosk-spezi.jpg", "50% 50%", "Vorgeprägt."),                           # 23.12. Kiosk und Paulaner Spezi
         pur("rp76", "foto-nutella-schild.jpg", "50% 50%"),                                       # 26.12. Nutella – Erwartungsmanagement
-        pur("rp77", "foto-sv-akademie-workshop.jpg", "30% 50%"),                                # 09.12. Workshop-Post, Tag 2 Strategieworkshop (Daniel 08.12.2026)
+        foto("rp77", "foto-sv-akademie-workshop.jpg", "30% 50%"),                                # 09.12. Workshop-Post, Tag 2 Strategieworkshop (Daniel 08.12.2026)
     ]
