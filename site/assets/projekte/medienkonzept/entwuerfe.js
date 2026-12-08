@@ -3315,6 +3315,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 842,
     "reaktionen": 12,
     "kommentare": 7
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 1088,
+    "reichweite": 849,
+    "reaktionen": 12,
+    "kommentare": 7
    }
   ],
   "bild": "rp51",
@@ -3365,6 +3372,13 @@ window.MK_ENTWUERFE = [
     "stunden": 124.3,
     "impressionen": 191,
     "reichweite": 129,
+    "reaktionen": 10,
+    "kommentare": 0
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 193,
+    "reichweite": 131,
     "reaktionen": 10,
     "kommentare": 0
    }
@@ -3419,6 +3433,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 329,
     "reaktionen": 11,
     "kommentare": 0
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 476,
+    "reichweite": 359,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp54",
@@ -3464,6 +3485,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 3011,
     "reaktionen": 20,
     "kommentare": 5
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 4250,
+    "reichweite": 3299,
+    "reaktionen": 20,
+    "kommentare": 5
    }
   ],
   "bild": "rp55",
@@ -3502,6 +3530,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 155,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 76.3,
+    "impressionen": 235,
+    "reichweite": 160,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp56",
@@ -3526,6 +3561,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 1114,
     "reaktionen": 5,
     "kommentare": 2
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 7748,
+    "reichweite": 5943,
+    "reaktionen": 10,
+    "kommentare": 4
    }
   ],
   "bild": "rp57",
@@ -3543,7 +3585,15 @@ window.MK_ENTWUERFE = [
   "text": "Ein Vorstand kann Ansagen machen, so viele er will. Wenn die Organisation nicht mitzieht, hat er keine Chance. Alles selbst abarbeiten kann er auch nicht.\n\nGenau hier liegt deine Rolle als Bereichsleiter. Du übersetzt die Strategie in deinen Bereich und beantwortest DIE zentrale Frage aus Sicht Deines Teams:\n\nWas kann ich morgen in meinem Alltag tun, um zum Erfolg des Unternehmens beizutragen? ...und zwar auch dann, wenn kein konkreter Auftrag vorliegt!\n\nViele warten darauf, dass der Vorstand die Strategie besser erklärt.\n\nDer Vorstand wartet darauf, dass du es tust.",
   "status": "veroeffentlicht",
   "datum": "2026-12-08",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 4.3,
+    "impressionen": 150,
+    "reichweite": 109,
+    "reaktionen": 5,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp58",
   "format": "Szene · Foto mit großem Satz",
   "offen": "",
