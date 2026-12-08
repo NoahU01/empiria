@@ -3606,7 +3606,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Szene · Foto pur",
   "kern": "Workshop nur mit Vorarbeit: erst in kurzen Sessions denken, dann gezielt mit Vorbereitung und Power – sonst zu teuer.",
-  "text": "Ich bin grundsätzlich gegen Workshops. Und zwar immer dann, wenn vorher nicht nachgedacht wurde.\n\nOftmals wird ein Workshop aus Reflex angesetzt, um ein Thema zu klären. Das macht aber nur Sinn, wenn man genau weiß, dass die Methode Workshop auch die richtige ist und einen weiterbringt. Das funktioniert nur, wenn man das Wissen der Beteiligten auch systematisch einsetzen will.\n\nEs ist einfach zu teuer, sich in einen Kreis zu setzen und dann anzufangen zu denken.\n\nAm liebsten bereite ich einen Workshop in kurzen Sessions vor. Damit dann ein Ergebnis entsteht, das alle Beteiligten wirklich nach vorne bringt.\n\nSo, jetzt geht es in Tag 2 des Strategieworkshops. Ich freue mich schon auf die Ergebnisse.",
+  "text": "Ich bin grundsätzlich gegen Workshops. Und zwar immer dann, wenn vorher nicht nachgedacht wurde.\n\nOftmals wird ein Workshop aus Reflex angesetzt, um ein Thema zu klären. Das macht aber nur Sinn, wenn man genau weiß, dass die Methode Workshop auch die richtige ist und einen weiterbringt.\n\nEs ist einfach zu teuer, sich in einen Kreis zu setzen und dann anzufangen zu denken.\n\nAm liebsten bereite ich einen Workshop in kurzen Sessions vor, damit dann im Termin ein Ergebnis entsteht, das alle Beteiligten wirklich nach vorne bringt.\n\nSo, jetzt geht es in Tag 2 des Strategieworkshops. Ich freue mich schon auf die Ergebnisse.",
   "status": "entwurf",
   "datum": "2026-12-09",
   "kennzahlen": [],
