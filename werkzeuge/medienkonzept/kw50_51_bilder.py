@@ -84,4 +84,5 @@ def sektionen(NAME, vb, SYS):
         kritzel("rp74", "foto-primzahlenwand.jpg", "50% 50%", "P(6) = 1/6", 600, 70, 440, False, 110),  # 22.12. Würfel und Elementarschäden
         wort("rp75", "foto-kiosk-spezi.jpg", "50% 50%", "Vorgeprägt."),                           # 23.12. Kiosk und Paulaner Spezi
         pur("rp76", "foto-nutella-schild.jpg", "50% 50%"),                                       # 26.12. Nutella – Erwartungsmanagement
+        pur("rp77", "foto-sv-akademie-workshop.jpg", "30% 50%"),                                # 09.12. Workshop-Post, Tag 2 Strategieworkshop (Daniel 08.12.2026)
     ]
