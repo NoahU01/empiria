@@ -3551,17 +3551,17 @@ window.MK_ENTWUERFE = [
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7535957725307080705"
  },
  {
-  "id": 178,
+  "id": 222,
   "kanal": "daniel",
   "feld": null,
-  "art": "Werkzeug · Foto mit Satz oben",
-  "kern": "KI-Agenten machen schneller, nicht besser – der Porsche macht dich nicht zum besseren Fahrer.",
-  "text": "Unzählige Präsentationen entstehen inzwischen mit KI. Es gibt Agenten für Stories, Pitches und fürs Corporate Design.\n\nDas macht dich schneller. Bunter und schöner wird es auch.\n\nWenn du aber nicht weißt, wie du ein Thema auf deine Zielgruppe ausrichtest, kannst du gar nicht beurteilen, ob dich das Ergebnis zum Erfolg bringt.\n\nSetze ich dich morgen in einen Porsche, wirst du dadurch kein besserer Fahrer. Im Porsche musst du sogar umso besser wissen, was du tust.\n\nBevor du den Agenten startest, schreibe einen Satz auf. Was soll der Vorstand nach deiner Präsentation entscheiden?\n\nSonst fährst du mit 300 in die Belanglosigkeit.",
-  "status": "geplant",
+  "art": "Szene · Foto pur",
+  "kern": "Workshop nur mit Vorarbeit: erst in kurzen Sessions denken, dann gezielt mit Vorbereitung und Power – sonst zu teuer.",
+  "text": "Ich bin grundsätzlich gegen Workshops. Und zwar immer dann, wenn vorher nicht nachgedacht wurde.\n\nEinen Workshop anzusetzen ist oft immer noch ein Reflex, um ein Thema zu klären. Sinn macht das aber nur, wenn man sich vorher schon in mehreren Runden dazu unterhalten hat und genau weiß, warum einen die Methode Workshop weiterbringt. Denn das funktioniert nur, wenn das Wissen der verschiedenen Beteiligten auch systematisch eingesetzt wird.\n\nEs ist zu teuer, sich einfach in den Kreis zu setzen und dann anzufangen zu denken. Besser ist es, schrittweise vorzugehen, in kurzen Sessions, und den Workshop dann gezielt zu machen.\n\nDann macht ein Workshop richtig Sinn. Mit Vorbereitung, mit Power und mit einem Ergebnis, das die Beteiligten wirklich nach vorne bringt. Ansonsten ist die Methode einfach zu teuer und zu zeitaufwendig.\n\nSo, jetzt geht es in Tag 2 des Strategieworkshops. Ich freue mich darauf.",
+  "status": "entwurf",
   "datum": "2026-12-09",
   "kennzahlen": [],
-  "bild": "rp59",
-  "format": "Werkzeug · Foto mit Satz oben",
+  "bild": "rp77",
+  "format": "Szene · Foto pur",
   "offen": "",
   "termin": "Mi 09.12.",
   "url": ""
@@ -3837,8 +3837,24 @@ window.MK_ENTWUERFE = [
   "offen": "",
   "termin": "So 27.12.",
   "url": ""
+ },
+ {
+  "id": 178,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Werkzeug · Foto mit Satz oben",
+  "kern": "KI-Agenten machen schneller, nicht besser – der Porsche macht dich nicht zum besseren Fahrer.",
+  "text": "Unzählige Präsentationen entstehen inzwischen mit KI. Es gibt Agenten für Stories, Pitches und fürs Corporate Design.\n\nDas macht dich schneller. Bunter und schöner wird es auch.\n\nWenn du aber nicht weißt, wie du ein Thema auf deine Zielgruppe ausrichtest, kannst du gar nicht beurteilen, ob dich das Ergebnis zum Erfolg bringt.\n\nSetze ich dich morgen in einen Porsche, wirst du dadurch kein besserer Fahrer. Im Porsche musst du sogar umso besser wissen, was du tust.\n\nBevor du den Agenten startest, schreibe einen Satz auf. Was soll der Vorstand nach deiner Präsentation entscheiden?\n\nSonst fährst du mit 300 in die Belanglosigkeit.",
+  "status": "geplant",
+  "datum": "2026-12-28",
+  "kennzahlen": [],
+  "bild": "rp59",
+  "format": "Werkzeug · Foto mit Satz oben",
+  "offen": "",
+  "termin": "Mo 28.12.",
+  "url": ""
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12.", "i": 55}, {"tag": "Fr 11.12.", "i": 56}, {"tag": "Sa 12.12.", "i": 57}, {"tag": "So 13.12.", "i": 58}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 59}, {"tag": "Di 15.12.", "i": 60}, {"tag": "Mi 16.12.", "i": 61}, {"tag": "Do 17.12.", "i": 62}, {"tag": "Fr 18.12.", "i": 63}, {"tag": "Sa 19.12.", "i": 64}, {"tag": "So 20.12.", "i": 65}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 66}, {"tag": "Di 22.12.", "i": 67}, {"tag": "Mi 23.12.", "i": 68}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 69}, {"tag": "Sa 26.12.", "i": 70}, {"tag": "So 27.12.", "i": 71}]}];
+window.MK_WOCHEN = [{"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12.", "i": 55}, {"tag": "Fr 11.12.", "i": 56}, {"tag": "Sa 12.12.", "i": 57}, {"tag": "So 13.12.", "i": 58}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 59}, {"tag": "Di 15.12.", "i": 60}, {"tag": "Mi 16.12.", "i": 61}, {"tag": "Do 17.12.", "i": 62}, {"tag": "Fr 18.12.", "i": 63}, {"tag": "Sa 19.12.", "i": 64}, {"tag": "So 20.12.", "i": 65}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 66}, {"tag": "Di 22.12.", "i": 67}, {"tag": "Mi 23.12.", "i": 68}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 69}, {"tag": "Sa 26.12.", "i": 70}, {"tag": "So 27.12.", "i": 71}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 72}, {"tag": "Di 29.12."}, {"tag": "Mi 30.12."}, {"tag": "Do 31.12."}, {"tag": "Fr 01.01."}, {"tag": "Sa 02.01."}, {"tag": "So 03.01."}]}];
 window.MK_ARCHIV = [{"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
