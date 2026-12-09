@@ -83,10 +83,11 @@ def sektionen(NAME, vb, SYS):
         frage_gross("rp69", "foto-strickpulli.jpg", "50% 40%", "Warten ist<br>keine Strategie."),               # 19.12. (188) Abi
         pur("rp70", "foto-anzug-balkon.jpg", "45% 50%"),  # 06.12. (189) mittendrin, vom 20.12. vorgezogen (Daniel 01.12.2026)
         satz_oben("rp71", "foto-hafen-muetze.jpg", "50% 50%", "Klarheit zeigt,<br>dass du es im Griff hast."),  # 20.12. neuer Post Pitch (Daniel 01.12.2026: Bauch-Text verworfen)
-        pur("rp72", "foto-gute-stube-waffel.jpg", "50% 50%"),                                    # 11.12. Gute Stube Crailsheim (Daniel 07.12.2026: früh bringen)
+        foto("rp72", "foto-gute-stube-waffel.jpg", "50% 50%"),                                    # 11.12. Gute Stube Crailsheim (Daniel 07.12.2026: früh bringen)
         quer("rp73", "foto-agentur-walk.jpg", "50% 50%", "Die Zukunft der Agentur,<br>im Gehen besprochen."),                                         # 21.12. Strategieworkshop Agentur – Personen im Bild, Freigabe nötig
         kritzel("rp74", "foto-primzahlenwand.jpg", "50% 50%", "P(6) = 1/6", 600, 70, 440, False, 110),  # 22.12. Würfel und Elementarschäden
         wort("rp75", "foto-kiosk-spezi.jpg", "50% 50%", "Vorgeprägt."),                           # 23.12. Kiosk und Paulaner Spezi
         pur("rp76", "foto-nutella-schild.jpg", "50% 50%"),                                       # 26.12. Nutella – Erwartungsmanagement
         foto("rp77", "foto-sv-akademie-workshop.jpg", "30% 50%"),                                # 09.12. Workshop-Post, Tag 2 Strategieworkshop (Daniel 08.12.2026)
+        foto("rp78", "foto-gute-stube-sitzend.jpg", "55% 50%"),                                   # 11.12. zweites Bild: Daniel in der Hütte (Daniel 09.12.2026)
     ]

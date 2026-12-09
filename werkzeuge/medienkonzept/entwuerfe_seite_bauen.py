@@ -16,7 +16,7 @@ import datetime, json, os, sys, zipfile
 HIER = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.abspath(os.path.join(HIER, "..", "..", "site"))
 MK = os.path.join(SITE, "assets", "projekte", "medienkonzept")
-V = "98"  # Versionsnummer für CSS/JS
+V = "99"  # Versionsnummer für CSS/JS
 
 # Ergänzungen je Beitrag (Supabase-ID → Darstellung)
 EXTRA = {
@@ -62,6 +62,9 @@ def main(pfad):
         datum = e["geplant_am"][:10]
         x = dict(EXTRA.get(e["id"]) or dict(bild=(e.get("bild") or "").replace(".jpg", ""), format=e["art"], offen=""))
         b = (e.get("bild") or "")
+        if "," in b and " " not in b:   # mehrere Bilder in einem Post (Daniel, 09.12.2026): „rp72.jpg,rp78.jpg“ → blätterbar
+            x["seiten"] = [t.strip()[:-4] for t in b.split(",") if t.strip().endswith(".jpg")]
+            b = b.split(",")[0].strip()
         if b.endswith(".jpg") and " " not in b:   # Bild aus Supabase gilt immer (Daniel, 28.10.2026: Plan zeigte altes Bild)
             x["bild"] = b[:-4]
         # Kein Bild vorhanden (nur Bildidee als Text): Platzhalter mit der Bildidee statt Abbruch (Daniel, 17.11.2026 – Ticket 273)
