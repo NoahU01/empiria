@@ -3381,6 +3381,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 131,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 195,
+    "reichweite": 133,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp52",
@@ -3440,6 +3447,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 359,
     "reaktionen": 11,
     "kommentare": 0
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 497,
+    "reichweite": 374,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp54",
@@ -3492,6 +3506,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 3299,
     "reaktionen": 20,
     "kommentare": 5
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 4358,
+    "reichweite": 3394,
+    "reaktionen": 20,
+    "kommentare": 5
    }
   ],
   "bild": "rp55",
@@ -3537,6 +3558,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 160,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 235,
+    "reichweite": 160,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp56",
@@ -3568,6 +3596,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 5943,
     "reaktionen": 10,
     "kommentare": 4
+   },
+   {
+    "stunden": 52.3,
+    "impressionen": 8324,
+    "reichweite": 6413,
+    "reaktionen": 10,
+    "kommentare": 4
    }
   ],
   "bild": "rp57",
@@ -3592,6 +3627,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 109,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 28.3,
+    "impressionen": 352,
+    "reichweite": 256,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp58",
@@ -3607,9 +3649,17 @@ window.MK_ENTWUERFE = [
   "art": "Szene · Foto pur",
   "kern": "Workshop nur mit Vorarbeit: erst in kurzen Sessions denken, dann gezielt mit Vorbereitung und Power – sonst zu teuer.",
   "text": "Ich bin grundsätzlich gegen Workshops. Und zwar immer dann, wenn vorher nicht nachgedacht wurde.\n\nOftmals wird ein Workshop aus Reflex angesetzt, um ein Thema zu klären. Das macht aber nur Sinn, wenn man genau weiß, dass die Methode Workshop auch die richtige ist und einen weiterbringt.\n\nEs ist einfach zu teuer, sich in einen Kreis zu setzen und dann anzufangen zu denken.\n\nAm liebsten bereite ich einen Workshop in kurzen Sessions vor, damit dann im Termin ein Ergebnis entsteht, das alle Beteiligten wirklich nach vorne bringt.\n\nSo, jetzt geht es in Tag 2 des Strategieworkshops. Ich freue mich schon auf die Ergebnisse.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-09",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 1.9,
+    "impressionen": 94,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp77",
   "format": "Szene · Foto pur",
   "offen": "",
