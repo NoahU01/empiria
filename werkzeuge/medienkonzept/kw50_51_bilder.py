@@ -90,4 +90,5 @@ def sektionen(NAME, vb, SYS):
         pur("rp76", "foto-nutella-schild.jpg", "50% 50%"),                                       # 26.12. Nutella – Erwartungsmanagement
         foto("rp77", "foto-sv-akademie-workshop.jpg", "30% 50%"),                                # 09.12. Workshop-Post, Tag 2 Strategieworkshop (Daniel 08.12.2026)
         foto("rp78", "foto-gute-stube-sitzend.jpg", "55% 50%"),                                   # 11.12. zweites Bild: Daniel in der Hütte (Daniel 09.12.2026)
+        foto("rp79", "foto-circle-of-concern.jpg", "50% 50%"),                                     # 12.12. Circle of Concern statt Rampenlicht (Daniel 10.12.2026)
     ]
