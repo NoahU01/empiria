@@ -3689,7 +3689,7 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · zwei Fotos",
   "kern": "Die Gute Stube in Crailsheim – Waffel probieren, Daniel kommt vorbei.",
   "text": "Eine Skihütte mitten in Crailsheim. Ohne Berg und ohne Piste, dafür mit Waffeln.\n\nDie Gute Stube steht nur in der Weihnachtszeit, du hast also nicht mehr lange.\n\nIch sitze da auch gern zum Arbeiten. Ein Kaffee und mein iPad Mini, mehr brauche ich nicht. Zwischendurch noch eine Waffel, dann bin ich glücklich.\n\nWer die Waffel noch nicht probiert hat, sollte das nachholen.\n\nWenn du gerade in der Guten Stube sitzt, schreibe mir eine Nachricht. Ich komme vorbei, und wir reden kurz.",
-  "status": "entwurf",
+  "status": "freigegeben",
   "datum": "2026-12-11",
   "kennzahlen": [],
   "bild": "rp72",
