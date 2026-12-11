@@ -3740,7 +3740,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Szene · Foto pur",
   "kern": "Das erste Projekt entscheidet über deine Schublade.",
-  "text": "Ein Vorstandsmitglied fragt mich jedes Mal, wenn wir uns im Haus begegnen, welches Seminar ich heute leite.\n\nVor Ewigkeiten habe ich dort ein Seminar gehalten. Daraus sind inzwischen viele strategische Projekte geworden. Für ihn bin ich trotzdem der Seminar-Mann.\n\nBei einem anderen Kunden ging es im ersten Projekt um Prozesse. Seitdem bin ich dort der Prozessoptimierer.\n\nDas erste Projekt entscheidet, in welcher Schublade du steckst. Für dich im eigenen Haus gilt das genauso.\n\nWenn du ein neues Thema übernimmst oder einen neuen Vorstand bekommst, wähle dein erstes Projekt so, wie du gesehen werden willst.\n\nIch nehme es mit Humor. Menschlich ist es allemal.",
+  "text": "Seit Jahren mache ich bei einem Kunden Strategieprojekte. Für einen der Vorstände bin ich trotzdem der Typ mit dem Seminar.\n\nVor Ewigkeiten habe ich dort mal eins gehalten. Seitdem fragt er mich jedes Mal, wenn er mich sieht, welches Seminar ich heute leite.\n\nBei einem anderen Kunden ging es im ersten Projekt um Prozesse. Da bin ich bis heute der Prozessmensch.\n\nLustig ist das nur, solange es dich nicht ausbremst.\n\nIm eigenen Haus läuft es genauso. Dein erstes Projekt mit einem neuen Chef entscheidet, in welche Schublade du kommst, und da kommst du so schnell nicht mehr raus.\n\nWenn du ein neues Thema übernimmst oder einen neuen Vorstand bekommst, suche dir dein erstes Projekt genau so aus, wie du gesehen werden willst.",
   "status": "entwurf",
   "datum": "2026-12-14",
   "kennzahlen": [],
