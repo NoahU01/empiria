@@ -91,4 +91,5 @@ def sektionen(NAME, vb, SYS):
         foto("rp77", "foto-sv-akademie-workshop.jpg", "30% 50%"),                                # 09.12. Workshop-Post, Tag 2 Strategieworkshop (Daniel 08.12.2026)
         foto("rp78", "foto-gute-stube-sitzend.jpg", "55% 50%"),                                   # 11.12. zweites Bild: Daniel in der Hütte (Daniel 09.12.2026)
         foto("rp79", "foto-circle-of-concern.jpg", "50% 50%"),                                     # 12.12. Circle of Concern statt Rampenlicht (Daniel 10.12.2026)
+        satz_oben("rp80", "foto-anzug-gang-hell.jpg", "50% 40%", "Tempo oder Tiefe?"),                     # 13.12. richtige Methode (Daniel 11.12.2026, Lieblingsfoto IMG_7860)
     ]
