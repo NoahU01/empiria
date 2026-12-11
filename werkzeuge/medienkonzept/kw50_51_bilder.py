@@ -92,7 +92,8 @@ def sektionen(NAME, vb, SYS):
         foto("rp78", "foto-gute-stube-sitzend.jpg", "55% 50%"),                                   # 11.12. zweites Bild: Daniel in der Hütte (Daniel 09.12.2026)
         foto("rp79", "foto-circle-of-concern.jpg", "50% 50%"),                                     # 12.12. Circle of Concern statt Rampenlicht (Daniel 10.12.2026)
         satz_oben("rp80", "foto-anzug-gang-hell.jpg", "50% 40%", "Tempo oder Tiefe?"),                     # 13.12. richtige Methode (Daniel 11.12.2026, Lieblingsfoto IMG_7860)
-        foto("rp81", "foto-cafe-besprechung.jpg", "50% 50%"),                                      # 16.12. Rein in die Komfortzone (ersetzt Flugebene, Daniel 11.12.2026)
+        foto("rp81", "foto-latte-macchiato.jpg", "50% 40%"),                                       # 16.12. Komfortzone, Bild 1 (Daniel 11.12.2026: Café-Bild nicht stark genug)
+        foto("rp84", "foto-workshop-strategie-ipad.jpg", "50% 40%"),                               # 16.12. Bild 2: Flipchart „Workshop Strategie“
         foto("rp82", "foto-stuttgart-wegweiser.jpg", "50% 50%"),                                   # 13.12. Stuttgart im Nebel, Wegweiser (ersetzt Tempo oder Tiefe, Daniel 11.12.2026)
         foto("rp83", "foto-stuttgart-nebel.jpg", "50% 50%"),                                       # 13.12. zweites Bild: Nebel statt Ausblick
     ]
