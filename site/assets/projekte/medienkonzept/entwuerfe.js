@@ -3740,7 +3740,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Du als Person · zwei Fotos",
   "kern": "Stuttgart im Nebel – die Sehenswürdigkeiten nur auf dem Wegweiser.",
-  "text": "Endlich mal wieder ein Termin in meinem Stuttgart. Ganz oben in Degerloch, wo du normalerweise über die ganze Stadt schaust, und ich liebe Ausblick.\n\nDann hängt die Suppe so dicht, dass du gerade mal bis zum Nachbarhaus schaust.\n\nIch stehe da oben und denke nur, das darf doch nicht wahr sein.\n\nWenigstens heißen die Besprechungsräume nach den Sehenswürdigkeiten. Altes Schloss, Neues Schloss, Fernsehturm, alles da, sauber ausgeschildert.\n\nGesehen habe ich an dem Tag also trotzdem alles. Nur eben auf dem Wegweiser.",
+  "text": "Ich liebe Termine in Stuttgart. Vor allem in Degerloch, wo du normalerweise über die ganze Stadt schauen kannst. Ich liebe Ausblick!\n\nDann hängt die Suppe so dicht, dass du gerade mal bis zum Nachbarhaus schaust.\n\nIch stehe da oben und denke nur, das darf doch nicht wahr sein.\n\nWenigstens heißen die Besprechungsräume nach den Sehenswürdigkeiten. Altes Schloss, Neues Schloss, Fernsehturm, alles da, sauber ausgeschildert.\n\nGesehen habe ich an dem Tag also trotzdem alles. Nur eben auf dem Wegweiser.",
   "status": "entwurf",
   "datum": "2026-12-14",
   "kennzahlen": [],
