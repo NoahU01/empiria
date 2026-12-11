@@ -3719,6 +3719,22 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
+  "id": 183,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Szene · Foto pur",
+  "kern": "Das erste Projekt entscheidet über deine Schublade.",
+  "text": "Ich habe bei einem Kunden mal ein Seminar gehalten. Ein einziges. Inzwischen baue ich in dem Haus Strategien.\n\nEin Vorstand fragt mich trotzdem jedes Mal, wenn er mich sieht, welches Seminar ich heute leite.\n\nIn seinem Kopf bin ich der Seminar-Typ, und da bleibe ich. Ich finde das inzwischen lustig.\n\nDir geht es genauso, nur merkst du es nicht.\n\nDein erstes Projekt mit einem neuen Chef ist deine Visitenkarte. Machst du als Erstes Prozesse, bist du der Prozessmensch. Baust du als Erstes die Vorlage fürs Gremium, bist du der Folienbauer. Da kommst du so schnell nicht mehr raus.\n\nAlso überlege dir verdammt genau, womit du anfängst.",
+  "status": "entwurf",
+  "datum": "2026-12-13",
+  "kennzahlen": [],
+  "bild": "rp64",
+  "format": "Szene · Foto pur",
+  "offen": "",
+  "termin": "So 13.12.",
+  "url": ""
+ },
+ {
   "id": 182,
   "kanal": "daniel",
   "feld": null,
@@ -3726,7 +3742,7 @@ window.MK_ENTWUERFE = [
   "kern": "Stuttgart im Nebel – die Sehenswürdigkeiten nur auf dem Wegweiser.",
   "text": "Endlich mal wieder ein Termin in meinem Stuttgart. Ganz oben in Degerloch, wo du normalerweise über die ganze Stadt schaust, und ich liebe Ausblick.\n\nDann hängt die Suppe so dicht, dass du gerade mal bis zum Nachbarhaus schaust.\n\nIch stehe da oben und denke nur, das darf doch nicht wahr sein.\n\nWenigstens heißen die Besprechungsräume nach den Sehenswürdigkeiten. Altes Schloss, Neues Schloss, Fernsehturm, alles da, sauber ausgeschildert.\n\nGesehen habe ich an dem Tag also trotzdem alles. Nur eben auf dem Wegweiser.",
   "status": "entwurf",
-  "datum": "2026-12-13",
+  "datum": "2026-12-14",
   "kennzahlen": [],
   "bild": "rp82",
   "format": "Du als Person · zwei Fotos",
@@ -3735,22 +3751,6 @@ window.MK_ENTWUERFE = [
    "rp82",
    "rp83"
   ],
-  "termin": "So 13.12.",
-  "url": ""
- },
- {
-  "id": 183,
-  "kanal": "daniel",
-  "feld": null,
-  "art": "Szene · Foto pur",
-  "kern": "Das erste Projekt entscheidet über deine Schublade.",
-  "text": "Ich habe bei einem Kunden mal ein Seminar gehalten. Ein einziges. Inzwischen baue ich in dem Haus Strategien.\n\nEin Vorstand fragt mich trotzdem jedes Mal, wenn er mich sieht, welches Seminar ich heute leite.\n\nIn seinem Kopf bin ich der Seminar-Typ, und da bleibe ich. Ich finde das inzwischen lustig.\n\nDir geht es genauso, nur merkst du es nicht.\n\nDein erstes Projekt mit einem neuen Chef ist deine Visitenkarte. Machst du als Erstes Prozesse, bist du der Prozessmensch. Baust du als Erstes die Vorlage fürs Gremium, bist du der Folienbauer. Da kommst du so schnell nicht mehr raus.\n\nAlso überlege dir verdammt genau, womit du anfängst.",
-  "status": "entwurf",
-  "datum": "2026-12-14",
-  "kennzahlen": [],
-  "bild": "rp64",
-  "format": "Szene · Foto pur",
-  "offen": "",
   "termin": "Mo 14.12.",
   "url": ""
  },
