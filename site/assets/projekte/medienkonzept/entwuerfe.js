@@ -3708,7 +3708,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Werkzeug · Foto pur",
   "kern": "Love it, change it, leave it reicht nicht – erst klären, was ich beeinflussen und was ich kontrollieren kann; dort Vollgas.",
-  "text": "Love it, change it, leave it klingt gut und hilft dir genau gar nicht weiter.\n\nWeil dir keiner sagt, was du überhaupt ändern kannst.\n\nVon allem, was dich gerade nervt, kannst du nur einen Teil beeinflussen, und nur einen noch kleineren Teil wirklich selbst bestimmen. Genau da gibst du Vollgas, der Rest ist Meckern.\n\nWenn bei mir im Termin alle gleichzeitig genervt sind, male ich drei Kreise ans Flipchart, für das, was uns betrifft, das, was wir beeinflussen können, und das, was wir selbst bestimmen. Kurz danach reden wir nur noch über das, was wir in der Hand haben.\n\nWir werden nicht fürs Aufregen bezahlt. Wir werden fürs Gestalten bezahlt.",
+  "text": "„Love it, change it, leave it“ klingt gut, hilft dir aber nicht weiter.\n\nWeil dir keiner sagt, was du überhaupt ändern kannst.\n\nVon allem, was dich gerade nervt, kannst du nur einen Teil beeinflussen, und nur einen noch kleineren Teil wirklich selbst bestimmen.\n\nGenau da gibst du Vollgas, der Rest ist Meckern.\n\nWenn bei mir im Termin alle genervt sind, male ich genau diese drei Kreise ans Flipchart. Kurz danach reden wir nur noch über das, was wir in der Hand haben.\n\nWir werden nicht fürs Aufregen bezahlt. Wir werden fürs Gestalten bezahlt.",
   "status": "entwurf",
   "datum": "2026-12-12",
   "kennzahlen": [],
