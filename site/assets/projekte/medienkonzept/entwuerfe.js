@@ -3812,7 +3812,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Du als Person · Foto mit Wort",
   "kern": "Fachlichkeit ist Grundvoraussetzung, gewinnen lässt dich Vertrauen.",
-  "text": "Wenn du einmal Vertrauen verspielst, bist du raus. Da ist es völlig egal, wie gut du fachlich bist.\n\nIch habe das in London gesehen, in der Rückversicherung. Einer hatte das Vertrauen verspielt, das man in ihn gesetzt hatte. Danach wollte keiner mehr mit ihm arbeiten, er war raus aus dem Markt.\n\nProfis waren da alle, sonst wären sie gar nicht erst in dem Geschäft gewesen. Den Unterschied hat gemacht, wie jemand mit Menschen umgeht und mit dem Vertrauen, das man ihm gibt.\n\nIm Vertrieb ist es genauso, im eigenen Haus auch. Fachlichkeit bringt dich an den Tisch. Ob du da sitzen bleibst, entscheidet das Vertrauen.\n\nWem hast du zuletzt etwas zugesagt, das du dann nicht gehalten hast?",
+  "text": "Wenn du einmal Vertrauen verspielst, bist du raus. Da ist es völlig egal, wie gut du fachlich bist.\n\nGelernt habe ich das im Jahr 2000 bei einem Rückversicherer in London. Dort habe ich miterlebt, wie jemand das Vertrauen verspielt hat, das man ihm gegeben hatte. Kurz darauf war er aus dem Markt raus.\n\nFachlich war er gut. Geholfen hat ihm das nicht.\n\nIm Vertrieb ist es genauso, im eigenen Haus auch. Fachlichkeit bringt dich an den Tisch. Ob du da sitzen bleibst, entscheidet das Vertrauen.\n\nWem hast du zuletzt etwas zugesagt, das du dann nicht gehalten hast?",
   "status": "entwurf",
   "datum": "2026-12-18",
   "kennzahlen": [],
