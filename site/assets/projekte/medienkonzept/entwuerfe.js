@@ -3760,7 +3760,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto pur",
   "kern": "Fachlich recht haben reicht im Vorstand nicht – Entscheider früh einbinden.",
-  "text": "Im Vorstand gibt es keine Klausur. Da zählt nur die mündliche Note.\n\nIch kenne einen Bereichsleiter, der fachlich alles richtig macht. Saubere Projekte, alle Bereiche auf seiner Ebene im Boot. Sein Thema kommt trotzdem nicht vom Fleck.\n\nEr geht erst zum Vorstand, wenn die Vorlage fertig ist. Bis dahin haben die anderen ihre Entscheider längst geimpft.\n\nSo läuft das Spiel. Kein Vorstand entscheidet rein sachlich, jeder fragt sich zuerst, was er davon hat.\n\nGehe früher hin, mit dem halben Gedanken statt mit der fertigen Vorlage. Frage, was ihm an dem Thema wichtig ist. Dann baust du die Vorlage, die er schon im Kopf hat.\n\nFachlich recht haben bringt dir die Eins in der Klausur. Im Vorstand zählt die mündliche Note.",
+  "text": "Im Vorstand schreibt keiner eine Mathearbeit. Da zählt nur die mündliche Note.\n\nIch kenne einen Bereichsleiter, der fachlich alles richtig macht. Saubere Projekte, alle Bereiche auf seiner Ebene im Boot. Sein Thema kommt trotzdem nicht vom Fleck.\n\nEr geht erst zum Vorstand, wenn die Vorlage fertig ist. Bis dahin haben die anderen ihre Entscheider längst geimpft.\n\nSo läuft das Spiel. Kein Vorstand entscheidet rein sachlich, jeder fragt sich zuerst, was er davon hat.\n\nGehe früher hin, mit dem halben Gedanken statt mit der fertigen Vorlage. Frage, was ihm an dem Thema wichtig ist. Dann baust du die Vorlage, die er schon im Kopf hat.\n\nFachlich recht haben bringt dir in der Schule die Eins in der Mathearbeit. Im Vorstand zählt die mündliche Note.",
   "status": "entwurf",
   "datum": "2026-12-15",
   "kennzahlen": [],
