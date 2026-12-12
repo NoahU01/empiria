@@ -3658,6 +3658,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 61.4,
+    "impressionen": 719,
+    "reichweite": null,
+    "reaktionen": 17,
+    "kommentare": 0
+   },
+   {
+    "stunden": 73.8,
+    "impressionen": 741,
+    "reichweite": null,
+    "reaktionen": 17,
+    "kommentare": 0
    }
   ],
   "bild": "rp77",
@@ -3689,9 +3703,24 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · zwei Fotos",
   "kern": "Die Gute Stube in Crailsheim – Waffel probieren, Daniel kommt vorbei.",
   "text": "Eine Skihütte mitten in Crailsheim. Ohne Berg und ohne Piste, dafür mit Waffeln.\n\nDie Gute Stube steht nur in der Weihnachtszeit, du hast also nicht mehr lange.\n\nIch sitze da auch gern zum Arbeiten. Ein Kaffee und mein iPad Mini, mehr brauche ich nicht. Zwischendurch noch eine Waffel, dann bin ich glücklich.\n\nWer die Waffel noch nicht probiert hat, sollte das nachholen.\n\nWenn du gerade in der Guten Stube sitzt, schreibe mir eine Nachricht. Ich komme vorbei, und wir reden kurz.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-11",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 13.4,
+    "impressionen": 168,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 25.8,
+    "impressionen": 171,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp72",
   "format": "Du als Person · zwei Fotos",
   "offen": "",
@@ -3709,7 +3738,7 @@ window.MK_ENTWUERFE = [
   "art": "Werkzeug · Foto pur",
   "kern": "Love it, change it, leave it reicht nicht – erst klären, was ich beeinflussen und was ich kontrollieren kann; dort Vollgas.",
   "text": "„Love it, change it, leave it“ klingt gut, hilft dir aber nicht weiter.\n\nWeil dir meist der Fokus auf das fehlt, was du überhaupt ändern kannst.\n\nVon allem, was dich gerade nervt, kannst du nur einen Teil beeinflussen, und nur einen noch kleineren Teil wirklich selbst bestimmen.\n\nGenau da gibst du Vollgas, der Rest ist Meckern.\n\nWenn bei mir im Termin alle genervt sind, male ich genau diese drei Kreise ans Flipchart. Kurz danach reden wir nur noch über das, was wir in der Hand haben.\n\nWir werden nicht fürs Aufregen bezahlt. Wir werden fürs Gestalten bezahlt.",
-  "status": "entwurf",
+  "status": "freigegeben",
   "datum": "2026-12-12",
   "kennzahlen": [],
   "bild": "rp79",
