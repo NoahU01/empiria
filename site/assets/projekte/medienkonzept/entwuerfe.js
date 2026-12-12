@@ -3565,6 +3565,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 160,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 256,
+    "reichweite": 174,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp56",
@@ -3603,6 +3610,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 6413,
     "reaktionen": 10,
     "kommentare": 4
+   },
+   {
+    "stunden": 124.3,
+    "impressionen": 9746,
+    "reichweite": 7606,
+    "reaktionen": 10,
+    "kommentare": 4
    }
   ],
   "bild": "rp57",
@@ -3632,6 +3646,13 @@ window.MK_ENTWUERFE = [
     "stunden": 28.3,
     "impressionen": 352,
     "reichweite": 256,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 100.3,
+    "impressionen": 431,
+    "reichweite": 316,
     "reaktionen": 8,
     "kommentare": 0
    }
