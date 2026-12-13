@@ -5,10 +5,10 @@ LORA = "font:700 %dpx/1.1 Lora,Georgia,serif;letter-spacing:-.015em"
 
 
 def sektionen(NAME, vb, SYS):
-    weiss_name = '<p class="namezeile" style="color:#d9d5cf">Daniel Ströbel</p>'
+    weiss_name = ''   # Daniel 13.12.2026: nie mehr nur den Namen aufs Bild („typisches KI-Ding“)
 
     def pur(pid, bild, pos, sw=False):
-        return '<section class="p vollbild" id="%s">%s<div class="verlauf" style="height:14%%"></div>%s</section>' % (pid, vb(bild, pos, sw), weiss_name)
+        return '<section class="p vollbild" id="%s">%s</section>' % (pid, vb(bild, pos, sw))   # ohne Namenszeile, ohne Verlauf (13.12.2026)
 
     def wort(pid, bild, pos, wort_):
         # Foto mit Verlauf und einem Wort unten
