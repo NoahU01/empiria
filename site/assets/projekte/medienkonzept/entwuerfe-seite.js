@@ -7,6 +7,16 @@
   var raster = $('#mke-raster');
   if (!raster) return;
   function nr(i) { return (i + 1 < 10 ? '0' : '') + (i + 1); }
+  // Kopieren mit Leerzeilen (Daniel 13.12.2026): LinkedIn am Mac verschluckt Leerzeilen aus reinem Text.
+  // Deshalb zusätzlich als HTML: jede Zeile ein <p>, jede Leerzeile ein leerer Absatz <p><br></p>.
+  function textKopieren(t) {
+    var html = t.split("\n").map(function (z) { return z.trim() ? "<p>" + z.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</p>" : "<p><br></p>"; }).join("");
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      return navigator.clipboard.write([new ClipboardItem({ "text/plain": new Blob([t], { type: "text/plain" }), "text/html": new Blob([html], { type: "text/html" }) })])
+        .catch(function () { return navigator.clipboard.writeText(t); });
+    }
+    return navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject();
+  }
   function esc(t) { return t.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
   var W = window.MK_WOCHEN || [];
@@ -86,7 +96,7 @@
   $('#mke-zu').addEventListener('click', function () { modal.close(); });
   $('#mke-kopieren').addEventListener('click', function () {
     var t = P[jetzt].text, k = this;
-    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { k.classList.add('ist-kopiert'); k.textContent = 'Kopiert ✓'; }, function () { k.textContent = 'Bitte markieren und kopieren'; });
+    textKopieren(t).then(function () { k.classList.add('ist-kopiert'); k.textContent = 'Kopiert ✓'; }, function () { k.textContent = 'Bitte markieren und kopieren'; });
   });
   modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); });
   modal.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') blaettere(1); if (e.key === 'ArrowLeft') blaettere(-1); });
