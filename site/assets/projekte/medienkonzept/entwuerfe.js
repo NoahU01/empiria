@@ -3693,6 +3693,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 17,
     "kommentare": 0
+   },
+   {
+    "stunden": 84.8,
+    "impressionen": 762,
+    "reichweite": null,
+    "reaktionen": 18,
+    "kommentare": 0
+   },
+   {
+    "stunden": 98.1,
+    "impressionen": 776,
+    "reichweite": null,
+    "reaktionen": 18,
+    "kommentare": 0
    }
   ],
   "bild": "rp77",
@@ -3740,6 +3754,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 0
+   },
+   {
+    "stunden": 36.8,
+    "impressionen": 189,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
+   },
+   {
+    "stunden": 50.1,
+    "impressionen": 192,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
    }
   ],
   "bild": "rp72",
@@ -3759,9 +3787,24 @@ window.MK_ENTWUERFE = [
   "art": "Werkzeug · Foto pur",
   "kern": "Love it, change it, leave it reicht nicht – erst klären, was ich beeinflussen und was ich kontrollieren kann; dort Vollgas.",
   "text": "„Love it, change it, leave it“ klingt gut, hilft dir aber nicht weiter.\n\nWeil dir meist der Fokus auf das fehlt, was du überhaupt ändern kannst.\n\nVon allem, was dich gerade nervt, kannst du nur einen Teil beeinflussen, und nur einen noch kleineren Teil wirklich selbst bestimmen.\n\nGenau da gibst du Vollgas, der Rest ist Meckern.\n\nWenn bei mir im Termin alle genervt sind, male ich genau diese drei Kreise ans Flipchart. Kurz danach reden wir nur noch über das, was wir in der Hand haben.\n\nWir werden nicht fürs Aufregen bezahlt. Wir werden fürs Gestalten bezahlt.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-12",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 12.8,
+    "impressionen": 252,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 0
+   },
+   {
+    "stunden": 26.1,
+    "impressionen": 306,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp79",
   "format": "Werkzeug · Foto pur",
   "offen": "",
@@ -3773,8 +3816,8 @@ window.MK_ENTWUERFE = [
   "kanal": "daniel",
   "feld": null,
   "art": "Szene · Foto pur",
-  "kern": "Das erste Projekt entscheidet über deine Schublade.",
-  "text": "Ich habe bei einem Kunden mal ein Seminar gehalten. Ein einziges. Inzwischen baue ich in dem Haus Strategien.\n\nEin Vorstand fragt mich trotzdem jedes Mal, wenn er mich sieht, welches Seminar ich heute leite.\n\nIn seinem Kopf bin ich der Seminar-Typ, und da bleibe ich. Ich finde das inzwischen lustig.\n\nDir geht es genauso, nur merkst du es nicht.\n\nDein erstes Projekt mit einem neuen Chef ist deine Visitenkarte. Machst du als Erstes Prozesse, bist du der Prozessmensch. Baust du als Erstes die Vorlage fürs Gremium, bist du der Folienbauer. Da kommst du so schnell nicht mehr raus.\n\nAlso überlege dir verdammt genau, womit du anfängst.",
+  "kern": "Du steckst in einer Schublade – erkenne sie und gehe aktiv raus, wenn du anders gesehen werden willst.",
+  "text": "Du steckst in einer Schublade fest, ob du willst oder nicht.\n\nDein erstes Projekt mit einem neuen Chef ist deine Visitenkarte. Machst du als Erstes Prozesse, bist du der Prozessmensch.\n\nBaust du als Erstes die Vorlage fürs Gremium, bist du der Folienbauer.\n\nJetzt liegt es an dir, ob du dich in dieser Schublade wohlfühlst oder anders wahrgenommen werden willst. Dafür musst du dir erst einmal klarmachen, in welcher Schublade du steckst. Willst du da nicht sein, musst du aktiv raus, sonst hast du deinen Stempel.\n\nBei einem meiner Kunden habe ich als Erstes ein Seminar gehalten. Ein einziges. Seitdem sorge ich dafür, dass Unternehmensstrategien in den einzelnen Bereichen auch im Alltag ankommen.\n\nTrotzdem fragt mich einer der Vorstände jedes Mal, wenn er mich sieht, welches Seminar ich heute leite.\n\nIn seinem Kopf bin ich der Seminar-Typ, und da bleibe ich wahrscheinlich auch ewig. Ich finde das inzwischen lustig, weil ich dort im Unternehmen genau das Richtige mache.\n\nIn welchen Schubladen steckst du fest, in denen du gar nicht sein willst?",
   "status": "entwurf",
   "datum": "2026-12-13",
   "kennzahlen": [],
