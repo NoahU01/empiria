@@ -3617,6 +3617,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 7606,
     "reaktionen": 10,
     "kommentare": 4
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 9947,
+    "reichweite": 7778,
+    "reaktionen": 11,
+    "kommentare": 4
    }
   ],
   "bild": "rp57",
@@ -3653,6 +3660,13 @@ window.MK_ENTWUERFE = [
     "stunden": 100.3,
     "impressionen": 431,
     "reichweite": 316,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 148.3,
+    "impressionen": 439,
+    "reichweite": 323,
     "reaktionen": 8,
     "kommentare": 0
    }
