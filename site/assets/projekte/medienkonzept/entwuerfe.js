@@ -3742,6 +3742,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 19,
     "kommentare": 0
+   },
+   {
+    "stunden": 157.1,
+    "impressionen": 820,
+    "reichweite": null,
+    "reaktionen": 20,
+    "kommentare": 0
    }
   ],
   "bild": "rp77",
@@ -3801,6 +3808,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 0
+   },
+   {
+    "stunden": 109.1,
+    "impressionen": 208,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp72",
@@ -3850,6 +3864,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 85.1,
+    "impressionen": 407,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
    }
   ],
   "bild": "rp79",
@@ -3881,6 +3902,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 61.1,
+    "impressionen": 240,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp64",
@@ -3911,6 +3939,13 @@ window.MK_ENTWUERFE = [
     "impressionen": 188,
     "reichweite": null,
     "reaktionen": 7,
+    "kommentare": 0
+   },
+   {
+    "stunden": 37.1,
+    "impressionen": 198,
+    "reichweite": null,
+    "reaktionen": 8,
     "kommentare": 0
    }
   ],
@@ -3946,7 +3981,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto mit Wort",
   "kern": "Vorprägung: Annahmen, die sich richtig anfühlen, prüft keiner – welche hat in deinem Bereich seit Jahren keiner hinterfragt?",
-  "text": "Jahrelang habe ich kein Paulaner Spezi getrunken, weil ich dachte, da ist Bier drin. So eine Art Cola-Weizen, nur eben mit Spezi.\n\nNachgeschaut habe ich nie. Warum auch, ich war mir ja sicher.\n\nIrgendwann habe ich es doch probiert. Kein Bier drin, und seitdem kommt mir kein anderes Spezi mehr ins Haus.\n\nDas Foto ist von einem Kooperationspartner in Köln. Der Kiosk neben ihrem Büro ist komplett in Spezi-Farben, da war ich natürlich sofort im Glück.\n\nIm Job läuft es genauso. Wir haben ein Bild im Kopf, es fühlt sich richtig an, also prüfen wir es nie.\n\nWelche Annahme in deinem Bereich hat seit Jahren keiner mehr überprüft?",
+  "text": "Jahrelang habe ich kein Paulaner Spezi getrunken, weil ich dachte, da ist Bier drin. So eine Art Cola-Weizen, nur eben mit Spezi.\n\nNachgeschaut habe ich nie. Warum auch, ich war mir ja sicher.\n\nIrgendwann habe ich es doch probiert. Kein Bier drin, und seitdem kommt mir kein anderes Spezi mehr ins Haus.\n\nSo weit wie ein befreundetes Unternehmen aus Köln habe ich es allerdings noch nicht gebracht. Die haben diesen wunderschönen Kiosk in Laufdistanz und werden dort als Stammkunden schon mit Namen begrüßt. Aber man muss ja auch noch Ziele im Leben haben.\n\nIm Job läuft es genauso. Wir haben ein Bild im Kopf, es fühlt sich richtig an, also prüfen wir es nie.\n\nWelche Annahme in deinem Bereich hat seit Jahren keiner mehr überprüft?",
   "status": "freigegeben",
   "datum": "2026-12-16",
   "kennzahlen": [],
