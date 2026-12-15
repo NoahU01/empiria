@@ -3669,6 +3669,13 @@ window.MK_ENTWUERFE = [
     "reichweite": 323,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 172.3,
+    "impressionen": 442,
+    "reichweite": 325,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp58",
@@ -3721,6 +3728,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 18,
     "kommentare": 0
+   },
+   {
+    "stunden": 132.8,
+    "impressionen": 809,
+    "reichweite": null,
+    "reaktionen": 19,
+    "kommentare": 0
+   },
+   {
+    "stunden": 146.3,
+    "impressionen": 816,
+    "reichweite": null,
+    "reaktionen": 19,
+    "kommentare": 0
    }
   ],
   "bild": "rp77",
@@ -3766,6 +3787,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 0
+   },
+   {
+    "stunden": 84.8,
+    "impressionen": 206,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
+   },
+   {
+    "stunden": 98.3,
+    "impressionen": 207,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
    }
   ],
   "bild": "rp72",
@@ -3801,6 +3836,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 7,
     "kommentare": 0
+   },
+   {
+    "stunden": 60.8,
+    "impressionen": 384,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 74.3,
+    "impressionen": 398,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp79",
@@ -3818,7 +3867,22 @@ window.MK_ENTWUERFE = [
   "text": "Du steckst in Schubladen fest, ob du willst oder nicht – und wahrscheinlich weißt du gar nicht, in welchen.\n\nDein erstes Projekt mit einem neuen Chef ist deine Visitenkarte. Machst du als Erstes Prozesse, bist du der Prozessmensch.\n\nBaust du als Erstes die Vorlage fürs Gremium, bist du der Folienbauer.\n\nJetzt liegt es an dir, ob du dich in dieser Schublade wohlfühlst oder anders wahrgenommen werden willst. Dafür musst du dir erst einmal klarmachen, in welcher Schublade du steckst. Willst du da nicht sein, musst du aktiv raus, sonst hast du deinen Stempel.\n\nBei einem meiner Kunden habe ich als Erstes ein Seminar gehalten. Ein einziges. Seitdem sorge ich dafür, dass Unternehmensstrategien in den einzelnen Bereichen auch im Alltag ankommen.\n\nTrotzdem fragt mich einer der Vorstände jedes Mal, wenn er mich sieht, welches Seminar ich heute leite.\n\nIn seinem Kopf bin ich der Seminar-Typ, und da bleibe ich wahrscheinlich auch ewig. Ich finde das inzwischen lustig, weil ich dort im Unternehmen genau das Richtige mache.\n\nIn welchen Schubladen steckst du fest, in denen du gar nicht sein willst?",
   "status": "veroeffentlicht",
   "datum": "2026-12-13",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 36.8,
+    "impressionen": 225,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 50.3,
+    "impressionen": 235,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp64",
   "format": "Szene · Foto pur",
   "offen": "",
@@ -3832,9 +3896,24 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · zwei Fotos",
   "kern": "Stuttgart im Nebel – die Sehenswürdigkeiten nur auf dem Wegweiser.",
   "text": "Ich liebe Termine in Stuttgart, vor allem in Degerloch. Von dort hat man normalerweise einen Ausblick über die ganze Stadt.\n\nUnd dann? …ist der Nebel so dicht, dass man gerade mal bis zum Nachbarhaus schauen kann.\n\nIch stehe da oben und denke nur, das darf doch nicht wahr sein.\n\nWenigstens heißen die Besprechungsräume nach den Sehenswürdigkeiten. Altes Schloss, Neues Schloss, Fernsehturm, alles da, sauber ausgeschildert.\n\nGesehen habe ich an dem Tag also trotzdem alles. Nur eben auf dem Wegweiser.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-14",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 12.8,
+    "impressionen": 178,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 26.3,
+    "impressionen": 188,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp82",
   "format": "Du als Person · zwei Fotos",
   "offen": "",
