@@ -3815,6 +3815,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 121.3,
+    "impressionen": 210,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
+   },
+   {
+    "stunden": 133,
+    "impressionen": 210,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
+   },
+   {
+    "stunden": 145.3,
+    "impressionen": 210,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp72",
@@ -3871,6 +3892,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 0
+   },
+   {
+    "stunden": 97.3,
+    "impressionen": 427,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
+   },
+   {
+    "stunden": 109,
+    "impressionen": 441,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
+   },
+   {
+    "stunden": 121.3,
+    "impressionen": 447,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp79",
@@ -3906,6 +3948,27 @@ window.MK_ENTWUERFE = [
    {
     "stunden": 61.1,
     "impressionen": 240,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 73.3,
+    "impressionen": 248,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 85,
+    "impressionen": 250,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 97.3,
+    "impressionen": 255,
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
@@ -3947,6 +4010,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 49.3,
+    "impressionen": 205,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 61,
+    "impressionen": 211,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 73.3,
+    "impressionen": 213,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp82",
@@ -3982,9 +4066,31 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto mit Wort",
   "kern": "Vorprägung: Annahmen, die sich richtig anfühlen, prüft keiner – welche hat in deinem Bereich seit Jahren keiner hinterfragt?",
   "text": "Kennst Du diesen Kiosk in Köln? Komplett im Paulaner-Spezi-Look und in Laufdistanz eines befreundeten Unternehmens.\n\nDort wird das Team als Stammkunden schon mit Namen begrüßt.\n\nSo weit habe ich es noch nicht gebracht, aber man muss ja auch noch Ziele im Leben haben – 😂\n\nDabei habe ich jahrelang kein Paulaner Spezi getrunken, weil ich dachte, da ist Bier drin. So eine Art Cola-Weizen, nur eben mit Spezi.\n\nNachgeschaut habe ich nie. Warum auch, ich war mir ja sicher.\n\nIrgendwann habe ich es doch probiert. Kein Bier drin, und seitdem kommt mir kein anderes Spezi mehr ins Haus.\n\nIm Job läuft es genauso. Wir haben ein Bild im Kopf, es fühlt sich richtig an, also prüfen wir es nie.\n\nWelche Annahme in deinem Bereich hat seit Jahren keiner mehr überprüft?",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-16",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 1.3,
+    "impressionen": 323,
+    "reichweite": null,
+    "reaktionen": 2,
+    "kommentare": 0
+   },
+   {
+    "stunden": 13,
+    "impressionen": 665,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 0
+   },
+   {
+    "stunden": 25.3,
+    "impressionen": 732,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp75",
   "format": "Geschichte · Foto mit Wort",
   "offen": "",
@@ -4029,7 +4135,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto pur",
   "kern": "Dein Thema gewinnst du vor der Sitzung – Entscheider und Blockierer früh einbinden, jedem den Vorteil zeigen, kritische Köpfe zuerst.",
-  "text": "Dein Thema gewinnst du vor der Sitzung. In der Sitzung wird nur noch abgestimmt.\n\nDu feilst wochenlang an deiner Vorlage und zeigst sie am Tag der Sitzung zum ersten Mal? Dann haben andere ihre Leute bis dahin längst überzeugt.\n\nKläre vorher, wer über dein Thema entscheidet und wer es blockieren kann. Mit diesen Leuten sprichst du früh, und jedem zeigst du, was er davon hat. Keiner entscheidet rein sachlich, jeder fragt sich zuerst, was es ihm bringt.\n\nDie kritischen Köpfe holst du als Erste ins Boot. Mein Satz dafür ist „Ohne Ihren Input schaffen wir das nicht.“\n\nDann gibt es in der Sitzung keine Überraschung mehr, nur noch die Entscheidung.",
+  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nKläre vorher, wer über dein Thema entscheidet und wer es blockieren kann. Mit diesen Leuten sprichst du früh, und jedem zeigst du, was er davon hat. Keiner entscheidet rein sachlich, jeder fragt sich zuerst, was es ihm bringt.\n\nDie kritischen Köpfe holst du als Erste ins Boot. Mein Satz dafür ist „Ohne Ihren Input schaffen wir das nicht.“\n\nDann gibt es in der Sitzung keine Überraschung mehr, nur noch die Entscheidung.",
   "status": "entwurf",
   "datum": "2026-12-19",
   "kennzahlen": [],
