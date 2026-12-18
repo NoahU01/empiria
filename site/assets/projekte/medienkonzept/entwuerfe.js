@@ -3927,6 +3927,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 145.6,
+    "impressionen": 450,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp79",
@@ -3990,6 +3997,13 @@ window.MK_ENTWUERFE = [
    {
     "stunden": 109.9,
     "impressionen": 259,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 121.6,
+    "impressionen": 261,
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
@@ -4059,6 +4073,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 97.6,
+    "impressionen": 226,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp82",
@@ -4124,6 +4145,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 49.6,
+    "impressionen": 786,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4148,6 +4176,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 25.6,
+    "impressionen": 130,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4163,9 +4198,17 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto mit Wort",
   "kern": "Beförderte Führungskräfte gehen unter, wenn ihnen niemand vorher ein System gibt.",
   "text": "Erst holst du jemanden, der endlich Struktur in einen Bereich bringen soll. Dann bekommt er volle Regeltermine, brennende Themen und unbesetzte Stellen.\n\nEr läuft jeden Tag im Alarmmodus und kommt nie dazu, seinen Bereich nach vorn zu bringen. Nach einem Jahr denkst du dann, von dieser Person hättest du dir aber auch mehr erwartet.\n\nIm schlimmsten Fall will die Person nach 12 bis 18 Monaten die Führungsrolle zurückgeben. Auch das habe ich erlebt.\n\nWenn du eine Person beförderst, kläre mit ihr, was du von ihr erwartest, wofür ihr Bereich da ist und woran ihr sie messt.\n\nLässt du das aus, programmierst du die Enttäuschung vor, und zwar selbstverschuldet.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-18",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 1.6,
+    "impressionen": 137,
+    "reichweite": null,
+    "reaktionen": 2,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp60",
   "format": "Geschichte · Foto mit Wort",
   "offen": "",
@@ -4178,7 +4221,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto pur",
   "kern": "Dein Thema gewinnst du vor der Sitzung – Entscheider und Blockierer früh einbinden, jedem den Vorteil zeigen, kritische Köpfe zuerst.",
-  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nKläre vorher, wer über dein Thema entscheidet und wer es blockieren kann. Mit diesen Leuten sprichst du früh, und jedem zeigst du, was er davon hat. Keiner entscheidet rein sachlich, jeder fragt sich zuerst, was es ihm bringt.\n\nDie kritischen Köpfe holst du als Erste ins Boot. Mein Satz dafür ist „Ohne Ihren Input schaffen wir das nicht.“\n\nDann gibt es in der Sitzung keine Überraschung mehr, nur noch die Entscheidung.",
+  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nIch habe das in der Konzernstrategie gelernt. Da waren bei jedem Thema mehrere Bereiche betroffen, und glücklich waren selten alle.\n\nAlso bin ich vorher zu den zwei, drei Leuten gegangen, auf die es wirklich ankam, und habe sie auf dem Laufenden gehalten. Weißt du was? Damit war ich saumäßig schnell.\n\nJeder in so einer Runde fragt sich zuerst, was er davon hat. Das ist völlig menschlich, und genau da musst du hin.\n\nDie, die am ehesten dagegen sein könnten, holst du als Erste. Bei mir klingt das dann so: „Ohne Ihren Input schaffen wir das nicht.“\n\nDann sitzt du in der Sitzung und weißt schon vorher, wie es ausgeht.",
   "status": "entwurf",
   "datum": "2026-12-19",
   "kennzahlen": [],
