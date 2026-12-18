@@ -3836,6 +3836,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 157.9,
+    "impressionen": 215,
+    "reichweite": null,
+    "reaktionen": 11,
+    "kommentare": 0
    }
   ],
   "bild": "rp72",
@@ -3913,6 +3920,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 133.9,
+    "impressionen": 450,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp79",
@@ -3969,6 +3983,13 @@ window.MK_ENTWUERFE = [
    {
     "stunden": 97.3,
     "impressionen": 255,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 109.9,
+    "impressionen": 259,
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
@@ -4031,6 +4052,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 85.9,
+    "impressionen": 222,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp82",
@@ -4089,6 +4117,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 37.9,
+    "impressionen": 770,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4104,9 +4139,17 @@ window.MK_ENTWUERFE = [
   "art": "Werkzeug · Foto mit Satz oben",
   "kern": "KI-Agenten machen schneller, nicht besser – der Porsche macht dich nicht zum besseren Fahrer.",
   "text": "Unzählige Präsentationen entstehen inzwischen mit KI. Es gibt Agenten für Stories, Pitches und fürs Corporate Design.\n\nDas macht dich schneller. Bunter und schöner wird es auch.\n\nWenn du aber nicht weißt, wie du ein Thema auf deine Zielgruppe ausrichtest, kannst du gar nicht beurteilen, ob dich das Ergebnis zum Erfolg bringt.\n\nSetze ich dich morgen in einen Porsche, wirst du dadurch kein besserer Fahrer. Im Porsche musst du sogar umso besser wissen, was du tust.\n\nBevor du den Agenten startest, schreibe einen Satz auf. Was soll der Vorstand nach deiner Präsentation entscheiden?\n\nSonst fährst du mit 300 in die Belanglosigkeit.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-17",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 13.9,
+    "impressionen": 119,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp59",
   "format": "Werkzeug · Foto mit Satz oben",
   "offen": "",
@@ -4119,7 +4162,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto mit Wort",
   "kern": "Beförderte Führungskräfte gehen unter, wenn ihnen niemand vorher ein System gibt.",
-  "text": "Erst holt man jemanden, der endlich Struktur in einen Bereich bringen soll. Dann bekommt er volle Regeltermine, brennende Themen und unbesetzte Stellen.\n\nEr läuft jeden Tag im Alarmmodus und kommt nie dazu, seinen Bereich nach vorn zu bringen. Nach einem Jahr heißt es dann, von dieser Person hätte man sich aber auch mehr erwartet.\n\nIm schlimmsten Fall will die Person nach 12 bis 18 Monaten die Führungsrolle zurückgeben. Auch das habe ich erlebt.\n\nWenn du eine Person beförderst, kläre mit ihr, was du von ihr erwartest, wofür ihr Bereich da ist und woran ihr sie messt.\n\nWer das auslässt, programmiert die Enttäuschung vor, und zwar selbstverschuldet.",
+  "text": "Erst holst du jemanden, der endlich Struktur in einen Bereich bringen soll. Dann bekommt er volle Regeltermine, brennende Themen und unbesetzte Stellen.\n\nEr läuft jeden Tag im Alarmmodus und kommt nie dazu, seinen Bereich nach vorn zu bringen. Nach einem Jahr denkst du dann, von dieser Person hättest du dir aber auch mehr erwartet.\n\nIm schlimmsten Fall will die Person nach 12 bis 18 Monaten die Führungsrolle zurückgeben. Auch das habe ich erlebt.\n\nWenn du eine Person beförderst, kläre mit ihr, was du von ihr erwartest, wofür ihr Bereich da ist und woran ihr sie messt.\n\nLässt du das aus, programmierst du die Enttäuschung vor, und zwar selbstverschuldet.",
   "status": "freigegeben",
   "datum": "2026-12-18",
   "kennzahlen": [],
