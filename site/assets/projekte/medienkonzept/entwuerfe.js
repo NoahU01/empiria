@@ -4021,6 +4021,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 145.8,
+    "impressionen": 265,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp64",
@@ -4098,6 +4105,13 @@ window.MK_ENTWUERFE = [
    {
     "stunden": 109.1,
     "impressionen": 227,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 121.8,
+    "impressionen": 228,
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
@@ -4180,6 +4194,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 73.8,
+    "impressionen": 818,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4218,6 +4239,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 49.8,
+    "impressionen": 141,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4249,6 +4277,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 25.8,
+    "impressionen": 351,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4262,8 +4297,8 @@ window.MK_ENTWUERFE = [
   "kanal": "daniel",
   "feld": null,
   "art": "Geschichte · Foto pur",
-  "kern": "Dein Thema gewinnst du vor der Sitzung – Entscheider und Blockierer früh einbinden, jedem den Vorteil zeigen, kritische Köpfe zuerst.",
-  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nHinterher heißt es dann: In dem Gremium ist es halt immer schwierig.\n\nAm Gremium liegt es selten. Vorher hat einfach niemand mit den Leuten gesprochen, die am Ende entscheiden.\n\nDeshalb gehst du vor der Sitzung zu den Menschen, auf die es ankommt. Dafür reichen drei Fragen.\n\nWas ist Ihnen an dem Thema wichtig? So erfährst du, worauf dein Gegenüber achtet, und kannst es in deine Vorlage einbauen.\n\nWas spricht aus Ihrer Sicht dagegen? So kommen die Bedenken im Gespräch unter vier Augen auf den Tisch und nicht vor versammelter Runde.\n\nWas brauchen Sie, um zustimmen zu können? Hier hörst du, was dir in der Sitzung die Zustimmung bringt.\n\nFange bei der Person an, von der du am ehesten Gegenwind erwartest. Dann wird in der Sitzung nur noch abgestimmt.",
+  "kern": "Ein Thema platzierst du, bevor es auf der Tagesordnung steht – du gewinnst die Menschen, ohne die nichts geht, und holst die kritischen Köpfe früh an deine Seite.",
+  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nWenn du ein Thema vorantreiben willst, platzierst du es, bevor es auf der Tagesordnung steht.\n\nDu weißt, wohin du willst. Jetzt sorgst du dafür, dass die richtigen Leute mit dir dorthin wollen. Du suchst dir die zwei, drei Menschen, ohne die nichts geht, und zeigst ihnen, was sie mit deinem Thema gewinnen.\n\nDie kritischen Köpfe holst du früh an deine Seite, bevor sie sich festgelegt haben. Wer mitgestaltet hat, stimmt in der Sitzung selten dagegen.\n\nDann sitzen deine Unterstützer mit am Tisch. Abgestimmt wird trotzdem, entschieden ist es schon.",
   "status": "entwurf",
   "datum": "2026-12-19",
   "kennzahlen": [],
