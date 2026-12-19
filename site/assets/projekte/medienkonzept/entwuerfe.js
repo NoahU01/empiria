@@ -4299,7 +4299,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Erst die Rollen, dann die Namen – wer seinen Bereich um Personen herum baut, baut ihn beim nächsten Wechsel wieder um.",
   "text": "Wenn du deinen Bereich um deine Leute herum baust, baust du ihn beim nächsten Wechsel wieder um.\n\nWir stellen gerade unser eigenes Unternehmen neu auf. Der erste Entwurf der Aufbauorganisation begann mit der Frage, was eine bestimmte Kollegin alles übernehmen kann. Den habe ich zurückgegeben.\n\nDie Reihenfolge fängt beim Geschäftsmodell an. Welche Ergebnisse muss dein Bereich liefern, und welche Rollen braucht es dafür? Erst wenn die Rollen stehen, schaust du, wer zu welcher Rolle passt. So rum wird ein Schuh draus.\n\nDer Reflex andersherum ist menschlich. Du kennst deine Leute, schätzt ihre Stärken und willst ihnen gerecht werden. Genau dabei helfen dir die Rollen. Sie zeigen dir, wo jemand seine Stärken einbringt und wo eine Lücke bleibt, die du besetzen musst.\n\nWann hast du deinen Bereich zuletzt ohne Namen aufgezeichnet?",
-  "status": "entwurf",
+  "status": "freigegeben",
   "datum": "2026-12-19",
   "kennzahlen": [],
   "bild": "rp85",
