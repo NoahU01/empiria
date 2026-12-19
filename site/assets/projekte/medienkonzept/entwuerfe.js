@@ -4293,22 +4293,6 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 184,
-  "kanal": "daniel",
-  "feld": null,
-  "art": "Geschichte · Foto pur",
-  "kern": "Niemand stimmt gern etwas zu, von dem er zum ersten Mal hört – die wichtigen Gespräche gehören vor die Sitzung.",
-  "text": "Niemand stimmt gern etwas zu, von dem er gerade zum ersten Mal hört.\n\nGenau das passiert aber, wenn du dein Thema erst in der Sitzung präsentierst. Die Vorlage ist gut, die Präsentation sitzt, und trotzdem kommen Einwände, mit denen du nicht gerechnet hast. Am Ende wird vertagt.\n\nDie Entscheider hören dein Thema in diesem Moment zum ersten Mal. Also prüfen sie zuerst, was es für ihren eigenen Bereich bedeutet, und suchen nach Risiken.\n\nDeshalb führst du die wichtigen Gespräche vor der Sitzung. Erzähle den zwei, drei Menschen, die am Ende entscheiden, früh, wohin du willst und was ihr Bereich davon hat. Ihre Bedenken hörst du dann, solange du noch etwas daran ändern kannst.\n\nIn der Sitzung hört dann niemand mehr etwas zum ersten Mal. Es geht nur noch um die Entscheidung.",
-  "status": "entwurf",
-  "datum": "2026-12-19",
-  "kennzahlen": [],
-  "bild": "rp65",
-  "format": "Geschichte · Foto pur",
-  "offen": "",
-  "termin": "Sa 19.12.",
-  "url": ""
- },
- {
   "id": 191,
   "kanal": "daniel",
   "feld": null,
@@ -4316,12 +4300,12 @@ window.MK_ENTWUERFE = [
   "kern": "Ein Sammelsurium richtiger Fakten verliert den Pitch – der Entscheider muss an jeder Stelle sofort sehen, dass alles stimmt.",
   "text": "Bei einem Pitch ging es für einen unserer Kunden um mehrere hundert Millionen Euro.\n\nDie Unterlagen waren fachlich einwandfrei. Berechnungen externer Spezialisten, sauber durchgerechnet, alles belastbar. Präsentiert wurde es als Sammlung von Fakten, aus Sicht derer, die sie erarbeitet hatten.\n\nWer auf dieser Ebene entscheidet, durchdringt nicht jedes Detail. Muss er sich durcharbeiten, entsteht ein Gedanke, der jeden Pitch kippen kann. Wenn sie es nicht einfach erklären können, haben sie es selbst nicht im Griff.\n\nWir haben die Unterlagen neu aufgebaut, entlang einer einzigen Frage: Was muss der Entscheider an jeder Stelle sofort verstehen, um sicher zu sein, dass alles stimmt?\n\nDer Pitch wurde gewonnen.\n\nBevor deine nächste Unterlage rausgeht, gib sie jemandem, der das Thema nicht kennt. Kann er nach zwei Minuten sagen, worum es geht und warum es stimmt, ist sie fertig.\n\nDetails zeigen, dass ihr fleißig wart. Klarheit zeigt, dass ihr es im Griff habt.",
   "status": "entwurf",
-  "datum": "2026-12-20",
+  "datum": "2026-12-19",
   "kennzahlen": [],
   "bild": "rp71",
   "format": "Geschichte · Foto mit Satz oben",
   "offen": "",
-  "termin": "So 20.12.",
+  "termin": "Sa 19.12.",
   "url": ""
  },
  {
@@ -4332,12 +4316,12 @@ window.MK_ENTWUERFE = [
   "kern": "Eine Agentur braucht dieselbe strategische Klarheit wie ein Versicherer – im Gehen kommen die großen Fragen.",
   "text": "Strategieworkshop mit einer Versicherungsagentur. Erster Programmpunkt: raus an die frische Luft.\n\nBeim Gehen redet es sich anders. Der Kopf wird frei, und die großen Fragen kommen von selbst auf den Tisch. Wie bleibt die Agentur zukunftsfähig? Womit verdient sie in fünf Jahren ihr Geld? Wie sieht die digitale Vertriebsstrecke aus, die Kunden schon zur Agentur bringt, bevor der erste Anruf kommt?\n\nEine Agentur ist ein Unternehmen. Sie braucht dieselbe strategische Klarheit wie ein Versicherer, nur in kleinerem Maßstab.\n\nWenn du Agenturen führst oder betreust, sprich mit ihnen nicht nur über die Ziele fürs nächste Quartal. Frage sie, wo sie in fünf Jahren stehen wollen und was dafür heute passieren muss.\n\nDie Antwort darauf findet man selten am Konferenztisch.",
   "status": "entwurf",
-  "datum": "2026-12-21",
+  "datum": "2026-12-20",
   "kennzahlen": [],
   "bild": "rp73",
   "format": "Geschichte · Querformat mit Satz",
   "offen": "",
-  "termin": "Mo 21.12.",
+  "termin": "So 20.12.",
   "url": ""
  },
  {
@@ -4348,12 +4332,12 @@ window.MK_ENTWUERFE = [
   "kern": "Elementarschäden folgen derselben Logik wie Würfeln – bei Komplexität zurück auf die Grundlogik.",
   "text": "Neulich saß ich mit meiner Tochter über Wahrscheinlichkeitsrechnung. Ziehen mit Zurücklegen, ohne Zurücklegen, wie oft fällt beim Würfeln die Sechs.\n\nGrundlagen aus der Schule, und genau darauf baut das Geschäftsmodell jedes Versicherers.\n\nNur würfelt ein Versicherer nicht mit sechs Seiten. Er rechnet, wie oft in einer Region Starkregen kommt, wie hoch der Schaden wird und wie viele Kunden gleichzeitig betroffen sind. Bei Elementarschäden ist das um Welten schwieriger als am Küchentisch. Dahinter steckt trotzdem dieselbe Logik.\n\nMir hilft das bei jedem komplexen Thema. Wenn es unübersichtlich wird, gehe ich zurück auf die Grundlogik. Was kann passieren, wie wahrscheinlich ist es, und was kostet es, wenn es eintritt?\n\nWenn dein nächstes Thema zu komplex wirkt, stelle dir genau diese drei Fragen, bevor du in die Details gehst.\n\nDie Würfel werden größer. Die Regeln bleiben dieselben.",
   "status": "entwurf",
-  "datum": "2026-12-22",
+  "datum": "2026-12-21",
   "kennzahlen": [],
   "bild": "rp74",
   "format": "Werkzeug · Kritzelei auf dem Foto",
   "offen": "",
-  "termin": "Di 22.12.",
+  "termin": "Mo 21.12.",
   "url": ""
  },
  {
@@ -4364,12 +4348,12 @@ window.MK_ENTWUERFE = [
   "kern": "Fachlichkeit ist Grundvoraussetzung, gewinnen lässt dich Vertrauen.",
   "text": "Wenn du einmal Vertrauen verspielst, bist du raus. Da ist es völlig egal, wie gut du fachlich bist.\n\nGelernt habe ich das im Jahr 2000 bei einem Rückversicherer in London. Dort habe ich miterlebt, wie jemand das Vertrauen verspielt hat, das man ihm gegeben hatte. Kurz darauf war er aus dem Markt raus.\n\nFachlich war er gut. Geholfen hat ihm das nicht.\n\nIm Vertrieb ist es genauso, im eigenen Haus auch. Fachlichkeit bringt dich an den Tisch. Ob du da sitzen bleibst, entscheidet das Vertrauen.\n\nWem hast du zuletzt etwas zugesagt, das du dann nicht gehalten hast?",
   "status": "entwurf",
-  "datum": "2026-12-23",
+  "datum": "2026-12-22",
   "kennzahlen": [],
   "bild": "rp68",
   "format": "Du als Person · Foto mit Wort",
   "offen": "",
-  "termin": "Mi 23.12.",
+  "termin": "Di 22.12.",
   "url": ""
  },
  {
@@ -4435,8 +4419,24 @@ window.MK_ENTWUERFE = [
   "offen": "",
   "termin": "Mo 28.12.",
   "url": ""
+ },
+ {
+  "id": 184,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Geschichte · Foto pur",
+  "kern": "Niemand stimmt gern etwas zu, von dem er zum ersten Mal hört – die wichtigen Gespräche gehören vor die Sitzung.",
+  "text": "Ein Thema, das in der Sitzung zum ersten Mal auf den Tisch kommt, wird selten an diesem Tag entschieden.\n\nDie Vorlage ist gut, die Präsentation sitzt, und trotzdem kommen Einwände, mit denen du nicht gerechnet hast. Jeder im Raum prüft zuerst, was dein Vorschlag für seinen eigenen Bereich bedeutet, und sucht nach Risiken. Am Ende wird vertagt.\n\nDeshalb führst du die wichtigen Gespräche vorher. Erzähle den zwei, drei Menschen, die am Ende entscheiden, wohin du willst und was ihr Bereich davon hat. Ihre Bedenken hörst du so zu einem Zeitpunkt, an dem du noch etwas ändern kannst.\n\nDann kennt in der Sitzung jeder dein Vorhaben schon, und es geht nur noch um die Entscheidung.",
+  "status": "entwurf",
+  "datum": "2026-12-29",
+  "kennzahlen": [],
+  "bild": "rp65",
+  "format": "Geschichte · Foto pur",
+  "offen": "",
+  "termin": "Di 29.12.",
+  "url": ""
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12.", "i": 64}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 65}, {"tag": "Di 22.12.", "i": 66}, {"tag": "Mi 23.12.", "i": 67}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12.", "i": 69}, {"tag": "So 27.12.", "i": 70}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 71}, {"tag": "Di 29.12."}, {"tag": "Mi 30.12."}, {"tag": "Do 31.12."}, {"tag": "Fr 01.01."}, {"tag": "Sa 02.01."}, {"tag": "So 03.01."}]}];
+window.MK_WOCHEN = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12.", "i": 64}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 65}, {"tag": "Di 22.12.", "i": 66}, {"tag": "Mi 23.12."}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 67}, {"tag": "Sa 26.12.", "i": 68}, {"tag": "So 27.12.", "i": 69}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 70}, {"tag": "Di 29.12.", "i": 71}, {"tag": "Mi 30.12."}, {"tag": "Do 31.12."}, {"tag": "Fr 01.01."}, {"tag": "Sa 02.01."}, {"tag": "So 03.01."}]}];
 window.MK_ARCHIV = [{"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12."}, {"tag": "Fr 11.12.", "i": 55}, {"tag": "Sa 12.12.", "i": 56}, {"tag": "So 13.12.", "i": 57}]}, {"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
