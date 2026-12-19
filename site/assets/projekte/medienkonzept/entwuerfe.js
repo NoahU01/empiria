@@ -3934,6 +3934,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 10,
     "kommentare": 0
+   },
+   {
+    "stunden": 157.1,
+    "impressionen": 454,
+    "reichweite": null,
+    "reaktionen": 10,
+    "kommentare": 0
    }
   ],
   "bild": "rp79",
@@ -4004,6 +4011,13 @@ window.MK_ENTWUERFE = [
    {
     "stunden": 121.6,
     "impressionen": 261,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 133.1,
+    "impressionen": 263,
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
@@ -4080,6 +4094,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 109.1,
+    "impressionen": 227,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp82",
@@ -4152,6 +4173,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 61.1,
+    "impressionen": 805,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4183,6 +4211,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 37.1,
+    "impressionen": 140,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4207,6 +4242,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 2,
     "kommentare": 0
+   },
+   {
+    "stunden": 13.1,
+    "impressionen": 304,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4221,7 +4263,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto pur",
   "kern": "Dein Thema gewinnst du vor der Sitzung – Entscheider und Blockierer früh einbinden, jedem den Vorteil zeigen, kritische Köpfe zuerst.",
-  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nIch habe das in der Konzernstrategie gelernt. Da waren bei jedem Thema mehrere Bereiche betroffen, und glücklich waren selten alle.\n\nAlso bin ich vorher zu den zwei, drei Leuten gegangen, auf die es wirklich ankam, und habe sie auf dem Laufenden gehalten. Weißt du was? Damit war ich saumäßig schnell.\n\nJeder in so einer Runde fragt sich zuerst, was er davon hat. Das ist völlig menschlich, und genau da musst du hin.\n\nDie, die am ehesten dagegen sein könnten, holst du als Erste. Bei mir klingt das dann so: „Ohne Ihren Input schaffen wir das nicht.“\n\nDann sitzt du in der Sitzung und weißt schon vorher, wie es ausgeht.",
+  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nBesser läuft es so: Du gehst vorher zu den zwei, drei Leuten, auf die es ankommt, und erzählst ihnen, woran du arbeitest. Du fragst, was ihnen wichtig ist, und baust das ein.\n\nDen, der am ehesten dagegen sein könnte, sprichst du als Ersten an. Mit einem ehrlichen „Ohne Ihren Input schaffen wir das nicht“.\n\nDann wird in der Sitzung nur noch abgestimmt.",
   "status": "entwurf",
   "datum": "2026-12-19",
   "kennzahlen": [],
