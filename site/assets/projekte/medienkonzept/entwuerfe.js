@@ -4263,7 +4263,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Geschichte · Foto pur",
   "kern": "Dein Thema gewinnst du vor der Sitzung – Entscheider und Blockierer früh einbinden, jedem den Vorteil zeigen, kritische Köpfe zuerst.",
-  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nBesser läuft es so: Du gehst vorher zu den zwei, drei Leuten, auf die es ankommt, und erzählst ihnen, woran du arbeitest. Du fragst, was ihnen wichtig ist, und baust das ein.\n\nDen, der am ehesten dagegen sein könnte, sprichst du als Ersten an. Mit einem ehrlichen „Ohne Ihren Input schaffen wir das nicht“.\n\nDann wird in der Sitzung nur noch abgestimmt.",
+  "text": "Dein Thema gewinnst du vor der Sitzung, nicht während deiner Präsentation.\n\nDu feilst wochenlang an deiner Vorlage und zeigst die Präsentation am Tag der Sitzung zum ersten Mal. Bis dahin haben andere die Entscheider längst überzeugt.\n\nDabei ist es ganz einfach. Rufe vorher die zwei, drei Leute an, auf die es ankommt. Erzähle ihnen, woran du sitzt, und frage, was ihnen dabei wichtig ist. Das baust du ein.\n\nDen, von dem du jetzt schon weißt, dass er querschießen wird, rufst du zuerst an. Ein ehrliches „Ohne Ihren Input schaffen wir das nicht“ bringt mehr als jede Folie.\n\nWenn du dann in die Sitzung gehst, kennen alle dein Thema schon, und sie finden sich darin wieder. Dann wird nur noch abgestimmt.",
   "status": "entwurf",
   "datum": "2026-12-19",
   "kennzahlen": [],
