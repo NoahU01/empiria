@@ -4480,7 +4480,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Mit Machern arbeiten ist nicht bequem – nimmst du deinem Chef Arbeit ab oder machst du ihm welche?",
   "text": "Mit Machern zu arbeiten ist alles andere als bequem – aber sensationell!\n\nMeine Wunschkunden wollen Ergebnisse. Sie möchten, dass es vorangeht, und erwarten, dass ihnen ordentlich zugearbeitet wird. Ein Kunde ist fast genervt, wenn sich nichts bewegt. „Leute, wir brauchen Lösungen“, heißt es dann.\n\nDas bedeutet hohen Anspruch, viele Themen gleichzeitig und viel Feuer in jeder Runde. Wäre es ein Selbstläufer, bräuchte man mich nicht.\n\nWas Macher am meisten nervt, sind Menschen, die nichts vorantreiben. Mir geht es genauso. Erleichtert sind sie, wenn sie jemanden haben, den sie nicht erst briefen müssen.\n\nWenn dein Chef ein Macher ist, frage dich, ob du ihm Arbeit abnimmst oder Arbeit machst.",
-  "status": "entwurf",
+  "status": "freigegeben",
   "datum": "2026-12-22",
   "kennzahlen": [],
   "bild": "rp98",
