@@ -105,4 +105,9 @@ def sektionen(NAME, vb, SYS):
         foto("rp91", "foto-schreiben.jpg", "60% 50%"),                                             # 26.12. Einladung bewusst nicht entschieden
         foto("rp92", "foto-zeigt.jpg", "55% 50%"),                                                 # 27.12. Du bist das Problem
         foto("rp93", "foto-flipcharts.jpg", "40% 50%"),                                            # 29.12. Alphatiere früh einbinden
+        foto("rp94", "foto-gelbes-bild.jpg", "50% 35%"),                                           # 30.12. Aufwand als drittes Kriterium (IMG_8350)
+        foto("rp95", "foto-lampe-abend.jpg", "50% 35%"),                                           # 31.12. Frist und Meilenstein (IMG_7952)
+        foto("rp96", "foto-dach-sonnenaufgang.jpg", "40% 50%"),                                    # 01.01. Auch dein Leben hat ein Geschäftsmodell (IMG_8794)
+        foto("rp97", "foto-besprechung-cafe.jpg", "45% 50%"),                                      # 02.01. Der Auftritt entscheidet (IMG_7837)
+        foto("rp98", "foto-steinbogen.jpg", "50% 35%"),                                            # 03.01. Mit Machern arbeiten (IMG_8407)
     ]
