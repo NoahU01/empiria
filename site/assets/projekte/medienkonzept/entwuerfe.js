@@ -4028,6 +4028,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 158,
+    "impressionen": 268,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp64",
@@ -4112,6 +4119,27 @@ window.MK_ENTWUERFE = [
    {
     "stunden": 121.8,
     "impressionen": 228,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 134,
+    "impressionen": 228,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 145.5,
+    "impressionen": 229,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 157.2,
+    "impressionen": 230,
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
@@ -4201,6 +4229,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 86,
+    "impressionen": 830,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 97.5,
+    "impressionen": 838,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 109.2,
+    "impressionen": 850,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4246,6 +4295,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 62,
+    "impressionen": 146,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 73.5,
+    "impressionen": 151,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 85.2,
+    "impressionen": 157,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4284,6 +4354,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 38,
+    "impressionen": 395,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 2
+   },
+   {
+    "stunden": 49.5,
+    "impressionen": 409,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 2
+   },
+   {
+    "stunden": 61.2,
+    "impressionen": 454,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4299,9 +4390,31 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Erst die Rollen, dann die Namen – wer seinen Bereich um Personen herum baut, baut ihn beim nächsten Wechsel wieder um.",
   "text": "Stellst du deinen Bereich um deine Leute herum auf, musst du ihn beim nächsten Wechsel neu bauen.\n\nWir arbeiten gerade an der Aufbauorganisation für unser eigenes Unternehmen. Der erste Entwurf begann mit der Frage, was eine bestimmte Kollegin alles übernehmen kann. Den habe ich zurückgegeben.\n\nAm Anfang steht das Geschäftsmodell. Welche Ergebnisse muss dein Bereich liefern, und welche Rollen braucht es dafür? Erst wenn die Rollen stehen, schaust du, wer zu welcher Rolle passt. So rum wird ein Schuh draus.\n\nIch verstehe, warum man zuerst an die Namen denkt. Du kennst deine Leute, schätzt sie und willst ihnen gerecht werden. Genau dabei helfen dir die Rollen. Sie zeigen dir, wo jemand seine Stärken einbringt und wo eine Lücke bleibt, die du besetzen musst.\n\nWann hast du deinen Bereich zuletzt ohne Namen aufgezeichnet?",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-19",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 14,
+    "impressionen": 236,
+    "reichweite": null,
+    "reaktionen": 3,
+    "kommentare": 0
+   },
+   {
+    "stunden": 25.5,
+    "impressionen": 274,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
+   },
+   {
+    "stunden": 37.2,
+    "impressionen": 310,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp85",
   "format": "Geschichte · Foto pur",
   "offen": "",
@@ -4325,17 +4438,17 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 219,
+  "id": 235,
   "kanal": "daniel",
   "feld": null,
-  "art": "Werkzeug · Kritzelei auf dem Foto",
-  "kern": "Elementarschäden folgen derselben Logik wie Würfeln – bei Komplexität zurück auf die Grundlogik.",
-  "text": "Neulich saß ich mit meiner Tochter über Wahrscheinlichkeitsrechnung. Ziehen mit Zurücklegen, ohne Zurücklegen, wie oft fällt beim Würfeln die Sechs.\n\nGrundlagen aus der Schule, und genau darauf baut das Geschäftsmodell jedes Versicherers.\n\nNur würfelt ein Versicherer nicht mit sechs Seiten. Er rechnet, wie oft in einer Region Starkregen kommt, wie hoch der Schaden wird und wie viele Kunden gleichzeitig betroffen sind. Bei Elementarschäden ist das um Welten schwieriger als am Küchentisch. Dahinter steckt trotzdem dieselbe Logik.\n\nMir hilft das bei jedem komplexen Thema. Wenn es unübersichtlich wird, gehe ich zurück auf die Grundlogik. Was kann passieren, wie wahrscheinlich ist es, und was kostet es, wenn es eintritt?\n\nWenn dein nächstes Thema zu komplex wirkt, stelle dir genau diese drei Fragen, bevor du in die Details gehst.\n\nDie Würfel werden größer. Die Regeln bleiben dieselben.",
-  "status": "entwurf",
+  "art": "Geschichte · Foto pur",
+  "kern": "Erst muss klar sein, welche Fragen die Daten beantworten sollen – ein Workshop, aus dem der Vorstand unzufrieden rausgeht, kann genau richtig sein.",
+  "text": "Aus unserem Workshop Anfang Dezember ist der Vorstand unzufrieden rausgegangen. Und das war gut so.\n\nAm Ende waren mehr Fragen offen als vorher. „Genau solche Termine sind wichtig, wenn ich hier sitze und keine Antwort habe … da kommen wir zum Kern“, hat er hinterher gesagt.\n\nGekommen war er mit dem Plan, seine Kundendaten noch genauer aufzubereiten. Den haben wir gestoppt. Die Zahlen waren in diesem Moment nicht das Wesentliche, sie hätten ihn nur tiefer in Tarif und Schaden geführt. Bis zum nächsten Termin hat sein Team daran nicht weitergearbeitet.\n\nStattdessen ging es darum, wo er hinwill und welche Unternehmen bei ihm gut aufgehoben sind. Erst muss klar sein, welche Fragen die Daten beantworten sollen. Dann lohnt es sich, sie aufzubereiten. Wer nur seinen Bestand steuert, gewinnt damit keinen einzigen neuen Kunden.\n\nMeine Leitfrage dafür war, wie sie ihr Unternehmen aufstellen würden, wenn es das Haus heute noch nicht gäbe.\n\nWenn nach deinem nächsten Workshop nichts mehr offen ist, hast du nur über das gesprochen, was du schon kennst.",
+  "status": "freigegeben",
   "datum": "2026-12-21",
   "kennzahlen": [],
-  "bild": "rp74",
-  "format": "Werkzeug · Kritzelei auf dem Foto",
+  "bild": "rp86",
+  "format": "Geschichte · Foto pur",
   "offen": "",
   "termin": "Mo 21.12.",
   "url": ""
@@ -4451,8 +4564,24 @@ window.MK_ENTWUERFE = [
   "offen": "",
   "termin": "Di 29.12.",
   "url": ""
+ },
+ {
+  "id": 219,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Werkzeug · Kritzelei auf dem Foto",
+  "kern": "Elementarschäden folgen derselben Logik wie Würfeln – bei Komplexität zurück auf die Grundlogik.",
+  "text": "Neulich saß ich mit meiner Tochter über Wahrscheinlichkeitsrechnung. Ziehen mit Zurücklegen, ohne Zurücklegen, wie oft fällt beim Würfeln die Sechs.\n\nGrundlagen aus der Schule, und genau darauf baut das Geschäftsmodell jedes Versicherers.\n\nNur würfelt ein Versicherer nicht mit sechs Seiten. Er rechnet, wie oft in einer Region Starkregen kommt, wie hoch der Schaden wird und wie viele Kunden gleichzeitig betroffen sind. Bei Elementarschäden ist das um Welten schwieriger als am Küchentisch. Dahinter steckt trotzdem dieselbe Logik.\n\nMir hilft das bei jedem komplexen Thema. Wenn es unübersichtlich wird, gehe ich zurück auf die Grundlogik. Was kann passieren, wie wahrscheinlich ist es, und was kostet es, wenn es eintritt?\n\nWenn dein nächstes Thema zu komplex wirkt, stelle dir genau diese drei Fragen, bevor du in die Details gehst.\n\nDie Würfel werden größer. Die Regeln bleiben dieselben.",
+  "status": "entwurf",
+  "datum": "2026-12-30",
+  "kennzahlen": [],
+  "bild": "rp74",
+  "format": "Werkzeug · Kritzelei auf dem Foto",
+  "offen": "",
+  "termin": "Mi 30.12.",
+  "url": ""
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12.", "i": 64}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 65}, {"tag": "Di 22.12.", "i": 66}, {"tag": "Mi 23.12.", "i": 67}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12.", "i": 69}, {"tag": "So 27.12.", "i": 70}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 71}, {"tag": "Di 29.12.", "i": 72}, {"tag": "Mi 30.12."}, {"tag": "Do 31.12."}, {"tag": "Fr 01.01."}, {"tag": "Sa 02.01."}, {"tag": "So 03.01."}]}];
+window.MK_WOCHEN = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12.", "i": 64}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 65}, {"tag": "Di 22.12.", "i": 66}, {"tag": "Mi 23.12.", "i": 67}, {"tag": "Do 24.12."}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12.", "i": 69}, {"tag": "So 27.12.", "i": 70}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 71}, {"tag": "Di 29.12.", "i": 72}, {"tag": "Mi 30.12.", "i": 73}, {"tag": "Do 31.12."}, {"tag": "Fr 01.01."}, {"tag": "Sa 02.01."}, {"tag": "So 03.01."}]}];
 window.MK_ARCHIV = [{"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12."}, {"tag": "Fr 11.12.", "i": 55}, {"tag": "Sa 12.12.", "i": 56}, {"tag": "So 13.12.", "i": 57}]}, {"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
