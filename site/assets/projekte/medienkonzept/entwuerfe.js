@@ -4250,6 +4250,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 122.2,
+    "impressionen": 852,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4316,6 +4323,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 98.2,
+    "impressionen": 159,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4375,6 +4389,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 74.2,
+    "impressionen": 473,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4413,6 +4434,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 50.2,
+    "impressionen": 324,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
    }
   ],
   "bild": "rp85",
@@ -4428,9 +4456,17 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Erst muss klar sein, welche Fragen die Daten beantworten sollen – ein Workshop, aus dem der Vorstand unzufrieden rausgeht, kann genau richtig sein.",
   "text": "Aus unserem Workshop Anfang Dezember ist der Vorstand unzufrieden rausgegangen. Und das war gut so.\n\nAm Ende waren mehr Fragen offen als vorher. „Genau solche Termine sind wichtig, wenn ich hier sitze und keine Antwort habe … da kommen wir zum Kern“, hat er hinterher gesagt.\n\nGekommen war er mit dem Plan, seine Kundendaten noch genauer aufzubereiten. Den haben wir gestoppt. Die Zahlen waren in diesem Moment nicht das Wesentliche, sie hätten ihn nur tiefer in Tarif und Schaden geführt. Bis zum nächsten Termin hat sein Team daran nicht weitergearbeitet.\n\nStattdessen ging es darum, wo er hinwill und welche Unternehmen bei ihm gut aufgehoben sind. Erst muss klar sein, welche Fragen die Daten beantworten sollen. Dann lohnt es sich, sie aufzubereiten. Wer nur seinen Bestand steuert, gewinnt damit keinen einzigen neuen Kunden.\n\nMeine Leitfrage dafür war, wie sie ihr Unternehmen aufstellen würden, wenn es das Haus heute noch nicht gäbe.\n\nWenn nach deinem nächsten Workshop nichts mehr offen ist, hast du nur über das gesprochen, was du schon kennst.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-21",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 3.2,
+    "impressionen": 37,
+    "reichweite": null,
+    "reaktionen": 0,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp86",
   "format": "Geschichte · Foto pur",
   "offen": "",
@@ -4566,35 +4602,83 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
-  "id": 219,
+  "id": 243,
   "kanal": "daniel",
   "feld": null,
-  "art": "Werkzeug · Kritzelei auf dem Foto",
-  "kern": "Elementarschäden folgen derselben Logik wie Würfeln – bei Komplexität zurück auf die Grundlogik.",
-  "text": "Neulich saß ich mit meiner Tochter über Wahrscheinlichkeitsrechnung. Ziehen mit Zurücklegen, ohne Zurücklegen, wie oft fällt beim Würfeln die Sechs.\n\nGrundlagen aus der Schule, und genau darauf baut das Geschäftsmodell jedes Versicherers.\n\nNur würfelt ein Versicherer nicht mit sechs Seiten. Er rechnet, wie oft in einer Region Starkregen kommt, wie hoch der Schaden wird und wie viele Kunden gleichzeitig betroffen sind. Bei Elementarschäden ist das um Welten schwieriger als am Küchentisch. Dahinter steckt trotzdem dieselbe Logik.\n\nMir hilft das bei jedem komplexen Thema. Wenn es unübersichtlich wird, gehe ich zurück auf die Grundlogik. Was kann passieren, wie wahrscheinlich ist es, und was kostet es, wenn es eintritt?\n\nWenn dein nächstes Thema zu komplex wirkt, stelle dir genau diese drei Fragen, bevor du in die Details gehst.\n\nDie Würfel werden größer. Die Regeln bleiben dieselben.",
+  "art": "Werkzeug · Foto pur",
+  "kern": "Aufwand als drittes Kriterium neben wichtig und dringend – kleine, schnelle Ergebnisse bringen Bewegung.",
+  "text": "Wichtig und dringend reichen nicht, um zu entscheiden, was zuerst kommt.\n\nIn einem Projekt mit mehreren Partnern planen wir gerade das erste Halbjahr. Jeder Punkt bekommt bei uns ein drittes Kriterium, den erwarteten Aufwand.\n\nSagt ein Partner „Das dauert zwei Stunden, dann habt ihr ein Ergebnis“, wäre es unsinnig, das Thema auf 2028 zu schieben, nur weil es nicht ganz oben steht. Heißt es dagegen „Das dauert drei Monate und ist komplex“, kann es klug sein, damit zu warten, weil die Leute gerade an anderer Stelle gebraucht werden.\n\nMit Wichtigkeit und Dringlichkeit allein landen kleine, schnelle Ergebnisse oft ganz hinten. Dabei bringen genau sie ein Vorhaben in Bewegung.\n\nWenn du im Januar deine Themen sortierst, schreibe hinter jedes eine Schätzung, wie lange es dauert. Du wirst sehen, dass sich die Reihenfolge ändert.",
   "status": "entwurf",
   "datum": "2026-12-30",
   "kennzahlen": [],
-  "bild": "rp74",
-  "format": "Werkzeug · Kritzelei auf dem Foto",
+  "bild": "rp94",
+  "format": "Werkzeug · Foto pur",
   "offen": "",
   "termin": "Mi 30.12.",
   "url": ""
  },
  {
-  "id": 187,
+  "id": 244,
   "kanal": "daniel",
   "feld": null,
-  "art": "Du als Person · Foto mit Wort",
-  "kern": "Fachlichkeit ist Grundvoraussetzung, gewinnen lässt dich Vertrauen.",
-  "text": "Wenn du einmal Vertrauen verspielst, bist du raus. Da ist es völlig egal, wie gut du fachlich bist.\n\nGelernt habe ich das im Jahr 2000 bei einem Rückversicherer in London. Dort habe ich miterlebt, wie jemand das Vertrauen verspielt hat, das man ihm gegeben hatte. Kurz darauf war er aus dem Markt raus.\n\nFachlich war er gut. Geholfen hat ihm das nicht.\n\nIm Vertrieb ist es genauso, im eigenen Haus auch. Fachlichkeit bringt dich an den Tisch. Ob du da sitzen bleibst, entscheidet das Vertrauen.\n\nWem hast du zuletzt etwas zugesagt, das du dann nicht gehalten hast?",
+  "art": "Werkzeug · Foto pur",
+  "kern": "Die Frist sagt ein Datum, der Meilenstein einen Inhalt – Planung 2027 sauber trennen.",
+  "text": "Die Frist sagt ein Datum, der Meilenstein sagt einen Inhalt.\n\nIn einer Projektplanung Anfang Dezember haben wir genau das sauber getrennt, weil beides ständig durcheinanderging.\n\nEine Frist kommt oft von außen. Bis dahin muss etwas vorliegen, egal, wie weit du bist. Ein Meilenstein beschreibt, was erarbeitet oder entschieden sein muss, damit der nächste Schritt überhaupt beginnen kann. Die Abgabe eines Berichts an die Aufsicht ist eine Frist. Die Szenarien, die darin stehen sollen, sind ein Meilenstein.\n\nWer nur Fristen plant, merkt zu spät, dass ihm die Inhalte fehlen. Wer nur auf Meilensteine schaut, verpasst den Termin.\n\nBevor du deine Planung für 2027 aufschreibst, prüfe bei jedem Eintrag, ob er ein Datum oder einen Inhalt meint.",
   "status": "entwurf",
   "datum": "2026-12-31",
   "kennzahlen": [],
-  "bild": "rp68",
-  "format": "Du als Person · Foto mit Wort",
+  "bild": "rp95",
+  "format": "Werkzeug · Foto pur",
   "offen": "",
   "termin": "Do 31.12.",
+  "url": ""
+ },
+ {
+  "id": 245,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Du als Person · Foto pur",
+  "kern": "Auch dein Leben hat ein Geschäftsmodell – wofür setzt du 2027 deine Kraft ein?",
+  "text": "Auch dein Leben hat ein Geschäftsmodell.\n\nFür mich ist die Familie ein riesiger Teil davon. Deshalb gebe ich Vollgas bei der Arbeit, beim Hobby und zu Hause, und zwar bewusst bei allen dreien.\n\nWas mich interessiert, mache ich mit voller Kraft. Bei manchem bin ich mit Absicht mittelmäßig, und das ist in Ordnung. Gitarre spiele ich heute für mich, nicht auf Profiniveau.\n\nEin Geschäftsmodell beantwortet die Frage, wofür du deine Kraft einsetzt und was dabei für dich herauskommt. Für Unternehmen stellen wir sie ständig. Für das eigene Leben stellt sie kaum jemand.\n\nHeute ist ein guter Tag, sie für dich zu beantworten. Wofür setzt du 2027 deine Kraft ein?",
+  "status": "entwurf",
+  "datum": "2027-01-01",
+  "kennzahlen": [],
+  "bild": "rp96",
+  "format": "Du als Person · Foto pur",
+  "offen": "",
+  "termin": "Fr 01.01.",
+  "url": ""
+ },
+ {
+  "id": 246,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Geschichte · Foto pur",
+  "kern": "In der Versicherungswelt kann niemand etwas anfassen – der Auftritt entscheidet.",
+  "text": "In der Versicherungswelt kann niemand etwas anfassen. Deshalb entscheidet der Auftritt.\n\nEin Vorstand sieht von einem Vorhaben zuerst die Unterlage. Ob er es versteht, Vertrauen fasst und entscheidet, hängt an der Struktur, an der Gedankenführung und daran, ob sie auf ihn zugeschnitten ist.\n\nDeshalb investiere ich lieber eine Stunde extra. Der Blick soll geführt werden, und die Kernaussage muss auf den ersten Blick klar sein.\n\nWas ich verkaufe, ist das, was funktioniert. Die Unterlage ist der Moment, in dem sich das zeigt, und an dieser Stelle darf man es sich nicht versauen.\n\nSieh dir deine nächste Vorlage mit den Augen dessen an, der entscheidet. Versteht er in zehn Sekunden, worum es geht?",
+  "status": "entwurf",
+  "datum": "2027-01-02",
+  "kennzahlen": [],
+  "bild": "rp97",
+  "format": "Geschichte · Foto pur",
+  "offen": "",
+  "termin": "Sa 02.01.",
+  "url": ""
+ },
+ {
+  "id": 247,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Geschichte · Foto pur",
+  "kern": "Mit Machern arbeiten ist nicht bequem – nimmst du deinem Chef Arbeit ab oder machst du ihm welche?",
+  "text": "Mit Machern zu arbeiten ist alles andere als bequem.\n\nMeine Wunschkunden wollen Ergebnisse. Sie möchten, dass es vorangeht, und erwarten, dass ihnen ordentlich zugearbeitet wird. Ein Kunde ist fast genervt, wenn sich nichts bewegt. „Leute, wir brauchen Lösungen“, heißt es dann.\n\nDas bedeutet hohen Anspruch, viele Themen gleichzeitig und viel Feuer in jeder Runde. Wäre es ein Selbstläufer, bräuchte man mich nicht.\n\nWas Macher am meisten nervt, sind Menschen, die nichts vorantreiben. Mir geht es genauso. Erleichtert sind sie, wenn sie jemanden haben, den sie nicht erst briefen müssen.\n\nWenn dein Chef ein Macher ist, frage dich, ob du ihm Arbeit abnimmst oder Arbeit machst.",
+  "status": "entwurf",
+  "datum": "2027-01-03",
+  "kennzahlen": [],
+  "bild": "rp98",
+  "format": "Geschichte · Foto pur",
+  "offen": "",
+  "termin": "So 03.01.",
   "url": ""
  },
  {
@@ -4605,15 +4689,15 @@ window.MK_ENTWUERFE = [
   "kern": "Meine gelbe E-Gitarre habe ich gekauft, als ich drei Lagerfeuerakkorde konnte. Mehr nicht.",
   "text": "Meine gelbe E-Gitarre habe ich gekauft, als ich drei Lagerfeuerakkorde konnte. Mehr nicht.\n\nMusikschule hatte ich nie, Gitarre habe ich mir selbst beigebracht. Für eine E-Gitarre war das eigentlich viel zu früh.\n\nNur hatte ich ein klares Bild vor Augen. Mit meiner Schülerband auf der Bühne unserer Schülerkneipe stehen. Dafür brauchte ich eine E-Gitarre, also habe ich sie gekauft.\n\nIrgendwann standen wir dann da oben. 🎸\n\nGenau das ist der Unterschied zwischen einem Ziel und einem Zielbild. „Gitarre spielen können“ ist ein Ziel. Die Bühne konnte ich sehen.\n\nWenn du für deinen Bereich ein Ziel hast, frage dich mal, ob du es auch sehen kannst. Wenn nicht, ist es noch kein Zielbild.\n\nDie Gitarre habe ich übrigens heute noch.",
   "status": "entwurf",
-  "datum": "2027-01-02",
+  "datum": "2027-01-10",
   "kennzahlen": [],
   "bild": "rp48",
   "format": "Du als Person · Foto pur",
   "offen": "",
-  "termin": "Sa 02.01.",
+  "termin": "So 10.01.",
   "url": ""
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12."}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 64}, {"tag": "Di 22.12.", "i": 65}, {"tag": "Mi 23.12.", "i": 66}, {"tag": "Do 24.12.", "i": 67}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12.", "i": 69}, {"tag": "So 27.12.", "i": 70}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 71}, {"tag": "Di 29.12.", "i": 72}, {"tag": "Mi 30.12.", "i": 73}, {"tag": "Do 31.12.", "i": 74}, {"tag": "Fr 01.01."}, {"tag": "Sa 02.01.", "i": 75}, {"tag": "So 03.01."}]}];
+window.MK_WOCHEN = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12."}]}, {"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 64}, {"tag": "Di 22.12.", "i": 65}, {"tag": "Mi 23.12.", "i": 66}, {"tag": "Do 24.12.", "i": 67}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12.", "i": 69}, {"tag": "So 27.12.", "i": 70}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 71}, {"tag": "Di 29.12.", "i": 72}, {"tag": "Mi 30.12.", "i": 73}, {"tag": "Do 31.12.", "i": 74}, {"tag": "Fr 01.01.", "i": 75}, {"tag": "Sa 02.01.", "i": 76}, {"tag": "So 03.01.", "i": 77}]}, {"kw": "KW 1", "spanne": "04.01.–10.01.", "tage": [{"tag": "Mo 04.01."}, {"tag": "Di 05.01."}, {"tag": "Mi 06.01."}, {"tag": "Do 07.01."}, {"tag": "Fr 08.01."}, {"tag": "Sa 09.01."}, {"tag": "So 10.01.", "i": 78}]}];
 window.MK_ARCHIV = [{"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12."}, {"tag": "Fr 11.12.", "i": 55}, {"tag": "Sa 12.12.", "i": 56}, {"tag": "So 13.12.", "i": 57}]}, {"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
