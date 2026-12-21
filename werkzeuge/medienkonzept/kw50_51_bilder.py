@@ -98,4 +98,5 @@ def sektionen(NAME, vb, SYS):
         foto("rp83", "foto-stuttgart-nebel.jpg", "50% 50%"),                                       # 13.12. zweites Bild: Nebel statt Ausblick
         foto("rp85", "foto-bus-ipad.jpg", "50% 50%"),                                              # 19.12. Erst die Rollen, dann die Namen (Daniel 19.12.2026)
         foto("rp86", "foto-workshop-morgensonne.jpg", "35% 50%"),                                  # 21.12. Workshop: erst die Fragen an die Daten (IMG_8791)
+        foto("rp87", "foto-themenwand.jpg", "40% 50%"),                                           # 22.12. Führungskreis ohne mich, Zieltapete
     ]
