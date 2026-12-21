@@ -99,4 +99,10 @@ def sektionen(NAME, vb, SYS):
         foto("rp85", "foto-bus-ipad.jpg", "50% 50%"),                                              # 19.12. Erst die Rollen, dann die Namen (Daniel 19.12.2026)
         foto("rp86", "foto-workshop-morgensonne.jpg", "35% 50%"),                                  # 21.12. Workshop: erst die Fragen an die Daten (IMG_8791)
         foto("rp87", "foto-themenwand.jpg", "40% 50%"),                                           # 22.12. Führungskreis ohne mich, Zieltapete
+        foto("rp88", "foto-buero-polo.jpg", "50% 40%"),                                            # 23.12. Turbo statt Strategieberater
+        foto("rp89", "foto-draussen-schal.jpg", "50% 50%"),                                        # 24.12. Heiligabend, Anerkennung von der Familie
+        foto("rp90", "foto-sw-nachdenklich.jpg", "50% 50%"),                                       # 25.12. Versicherung ist ein Kosmos
+        foto("rp91", "foto-schreiben.jpg", "60% 50%"),                                             # 26.12. Einladung bewusst nicht entschieden
+        foto("rp92", "foto-zeigt.jpg", "55% 50%"),                                                 # 27.12. Du bist das Problem
+        foto("rp93", "foto-flipcharts.jpg", "40% 50%"),                                            # 29.12. Alphatiere früh einbinden
     ]
