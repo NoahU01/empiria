@@ -110,4 +110,5 @@ def sektionen(NAME, vb, SYS):
         foto("rp96", "foto-dach-sonnenaufgang.jpg", "40% 50%"),                                    # 01.01. Auch dein Leben hat ein Geschäftsmodell (IMG_8794)
         foto("rp97", "foto-besprechung-cafe.jpg", "45% 50%"),                                      # 02.01. Der Auftritt entscheidet (IMG_7837)
         foto("rp98", "foto-steinbogen.jpg", "50% 35%"),                                            # 03.01. Mit Machern arbeiten (IMG_8407)
+        pur("rp99", "foto-kaugummiparkplatz.jpg", "50% 50%"),                                      # 04.01. Kaugummiparkplatz Parkhaus Stuttgart (Daniel 21.12.2026)
     ]
