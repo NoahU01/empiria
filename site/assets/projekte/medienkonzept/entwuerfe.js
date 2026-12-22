@@ -4257,6 +4257,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 132.9,
+    "impressionen": 856,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 146.6,
+    "impressionen": 860,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4330,6 +4344,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 108.9,
+    "impressionen": 160,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 122.6,
+    "impressionen": 161,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4396,6 +4424,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 84.9,
+    "impressionen": 491,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
+   },
+   {
+    "stunden": 98.6,
+    "impressionen": 520,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4441,6 +4483,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 60.9,
+    "impressionen": 342,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
+   },
+   {
+    "stunden": 74.6,
+    "impressionen": 347,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp85",
@@ -4465,6 +4521,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 0,
     "kommentare": 0
+   },
+   {
+    "stunden": 13.9,
+    "impressionen": 358,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   },
+   {
+    "stunden": 27.6,
+    "impressionen": 581,
+    "reichweite": null,
+    "reaktionen": 11,
+    "kommentare": 2
    }
   ],
   "bild": "rp86",
@@ -4480,9 +4550,17 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Mit Machern arbeiten ist nicht bequem – nimmst du deinem Chef Arbeit ab oder machst du ihm welche?",
   "text": "Mit Machern zu arbeiten ist alles andere als bequem – aber sensationell!\n\nMeine Wunschkunden wollen Ergebnisse. Sie möchten, dass es vorangeht, und erwarten, dass ihnen ordentlich zugearbeitet wird. Ein Kunde ist fast genervt, wenn sich nichts bewegt. „Leute, wir brauchen Lösungen“, heißt es dann.\n\nDas bedeutet hohen Anspruch, viele Themen gleichzeitig und viel Feuer in jeder Runde. Wäre es ein Selbstläufer, bräuchte man mich nicht.\n\nWas Macher am meisten nervt, sind Menschen, die nichts vorantreiben. Mir geht es genauso. Erleichtert sind sie, wenn sie jemanden haben, den sie nicht erst briefen müssen.\n\nWenn dein Chef ein Macher ist, frage dich, ob du ihm Arbeit abnimmst oder Arbeit machst.",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-22",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 3.6,
+    "impressionen": 132,
+    "reichweite": null,
+    "reaktionen": 3,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp98",
   "format": "Geschichte · Foto pur",
   "offen": "",
@@ -4496,7 +4574,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Ergebnis statt Folien – Erfolg an einer Sitzung messen (Themenliste 41).",
   "text": "Ich habe einem Vorstand angeboten, meine Arbeit an einer einzigen Sitzung messen zu lassen.\n\nSein Einwand war klar. „Wir brauchen keinen Strategieberater.“ Damit hatte er recht. Teure Folien und monatelange Analysen hätten ihm nichts gebracht.\n\nEr brauchte jemanden, der den Turbo einlegt. Also habe ich ihm vorgeschlagen, genau so viele Folien zu machen, wie es braucht, und wenn es zwei fokussierte sind, dann eben zwei. Nach der Aufsichtsratssitzung beurteilen wir gemeinsam, ob wir die Entscheidung bekommen haben.\n\nMein Honorar gibt es nicht für Fachlichkeit, sondern dafür, dass genau das Ergebnis eintritt, das mein Auftraggeber erreichen will.\n\nWenn du dir Hilfe von außen holst, vereinbare vorher, woran ihr den Erfolg messt. Ein Termin und eine Entscheidung reichen dafür.",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-23",
   "kennzahlen": [],
   "bild": "rp88",
@@ -4672,7 +4750,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Eine Strategie muss ohne den Berater im Raum tragen – Führungskreis vorbereitet und nicht dabei, Bewegung über die Zieltapete, Abteilungsleiter lassen andere arbeiten.",
   "text": "Ich habe zwei Tage Führungskreis vorbereitet und war an beiden Tagen nicht da. „Gut, dass du nicht dabei warst“, habe ich hinterher gehört.\n\nDie Strategie hat der Bereichsleiter selbst vorgestellt, in einer Viertelstunde, danach wurde diskutiert. Die Rückmeldung lautete „nichts großartig Neues“. Genau darum ging es. Die Geschichte sollte neu erzählt werden, nicht neu erfunden.\n\nBewegung kam über die Ziele. In der Klausur der Abteilungsleiter lagen zehn Zieltabellen in A3 als eine große Tapete nebeneinander, und sie sind sie Punkt für Punkt durchgegangen. Danach wusste jeder, wer was macht, wer mit wem zusammenarbeiten muss und wie alles zusammenhängt. Kurz darauf kam eine WhatsApp mit „richtig gute Tage mit guten Themen“.\n\nDer nächste Schritt verändert, wie die Führung arbeitet. „Ich möchte uns als Abteilungsleiterrunde in die Rolle bringen, dass wir die anderen mal arbeiten lassen und die strategischen Dinge vorgeben“, hat der Bereichsleiter gesagt.\n\nWenn deine Strategie nur trägt, solange der Berater im Raum sitzt, trägt sie nicht.",
-  "status": "freigegeben",
+  "status": "geplant",
   "datum": "2027-01-03",
   "kennzahlen": [],
   "bild": "rp87",
