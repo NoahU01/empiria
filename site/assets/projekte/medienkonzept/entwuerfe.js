@@ -4271,6 +4271,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 157.4,
+    "impressionen": 868,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
    }
   ],
   "bild": "rp75",
@@ -4358,6 +4365,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 133.4,
+    "impressionen": 161,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4438,6 +4452,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 109.4,
+    "impressionen": 534,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4497,6 +4518,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 85.4,
+    "impressionen": 349,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp85",
@@ -4535,6 +4563,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 11,
     "kommentare": 2
+   },
+   {
+    "stunden": 38.4,
+    "impressionen": 699,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
    }
   ],
   "bild": "rp86",
@@ -4559,6 +4594,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 3,
     "kommentare": 0
+   },
+   {
+    "stunden": 14.4,
+    "impressionen": 211,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
    }
   ],
   "bild": "rp98",
@@ -4574,14 +4616,14 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Ergebnis statt Folien – Erfolg an einer Sitzung messen (Themenliste 41).",
   "text": "Ich habe einem Vorstand angeboten, meine Arbeit an einer einzigen Sitzung messen zu lassen.\n\nSein Einwand war klar. „Wir brauchen keinen Strategieberater.“ Damit hatte er recht. Teure Folien und monatelange Analysen hätten ihm nichts gebracht.\n\nEr brauchte jemanden, der den Turbo einlegt. Also habe ich ihm vorgeschlagen, genau so viele Folien zu machen, wie es braucht, und wenn es zwei fokussierte sind, dann eben zwei. Nach der Aufsichtsratssitzung beurteilen wir gemeinsam, ob wir die Entscheidung bekommen haben.\n\nMein Honorar gibt es nicht für Fachlichkeit, sondern dafür, dass genau das Ergebnis eintritt, das mein Auftraggeber erreichen will.\n\nWenn du dir Hilfe von außen holst, vereinbare vorher, woran ihr den Erfolg messt. Ein Termin und eine Entscheidung reichen dafür.",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-23",
   "kennzahlen": [],
   "bild": "rp88",
   "format": "Geschichte · Foto pur",
   "offen": "",
   "termin": "Mi 23.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7541393548936368128"
  },
  {
   "id": 238,
