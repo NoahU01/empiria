@@ -102,7 +102,8 @@ def main(pfad):
             tage.append(t)
         fr = montag + datetime.timedelta(days=6)
         w = dict(kw="KW %d" % montag.isocalendar()[1], spanne="%s–%s" % (montag.strftime("%d.%m."), fr.strftime("%d.%m.")), tage=tage)
-        if any("i" in t for t in tage) and not im_plan:
+        # Vergangene Wochen gehören immer ins Archiv, damit oben die laufende Woche steht (Daniel, 24.12.2026)
+        if any("i" in t for t in tage) and (not im_plan or fr < heute - datetime.timedelta(days=heute.weekday())):
             archiv.insert(0, w)                      # neueste Woche oben
         elif im_plan or montag >= heute - datetime.timedelta(days=heute.weekday()):
             wochen.append(w)
