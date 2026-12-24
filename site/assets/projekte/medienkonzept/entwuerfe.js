@@ -4767,7 +4767,7 @@ window.MK_ENTWUERFE = [
   "feld": null,
   "art": "Du als Person · Foto pur",
   "kern": "Versicherung ist ein Kosmos – wer die Zusammenhänge kennt, findet Stellschrauben.",
-  "text": "Wer Versicherung langweilig findet, hat noch nie genau hingeschaut.\n\nFür mich ist sie ein Kosmos, der fast die ganze Welt umspannt. Jede Sparte, jede Zielgruppe, dazu die Rückversicherung, die alles noch einmal absichert. Hinter jedem Vertrag steckt ein Mensch oder ein Betrieb mit einem Risiko, das er nicht allein tragen will.\n\nIch kenne ihre Schnittstellen, vom Vertrieb bis zur Rückversicherung. Deshalb muss mich niemand zum großen Bild briefen. Zum Problem und zum gewünschten Ergebnis schon.\n\nLangweilig wird es nur, wenn man die Zusammenhänge übersieht. Wer sie kennt, findet in jedem Haus Stellschrauben, an die sich noch keiner getraut hat.\n\nWas hat dich an unserer Branche zuletzt überrascht?",
+  "text": "Wer Versicherung langweilig findet, hat noch nie genau hingeschaut.\n\nFür mich ist sie ein Kosmos, der die ganze Welt umspannt. Jede Sparte, jede Zielgruppe, dazu die Rückversicherung, die alles erst möglich macht.\n\nHinter jedem Vertrag steckt ein Mensch oder ein Betrieb mit einem Risiko, das er nicht allein tragen will.\n\nIch kenne ihre Schnittstellen, vom Vertrieb bis zur Rückversicherung. Deshalb muss mich niemand zum großen Bild briefen. Zum Problem und zum gewünschten Ergebnis schon.\n\nLangweilig wird es nur, wenn man die Zusammenhänge übersieht. Wer sie kennt, findet in jedem Haus Stellschrauben, an die sich noch keiner getraut hat.\n\nWas hat dich an unserer Branche zuletzt überrascht?",
   "status": "entwurf",
   "datum": "2026-12-25",
   "kennzahlen": [],
