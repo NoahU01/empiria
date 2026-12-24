@@ -4372,6 +4372,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 146,
+    "impressionen": 161,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 157.1,
+    "impressionen": 162,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp59",
@@ -4459,6 +4473,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 122,
+    "impressionen": 543,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
+   },
+   {
+    "stunden": 133.1,
+    "impressionen": 547,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
+   },
+   {
+    "stunden": 145.8,
+    "impressionen": 549,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4525,6 +4560,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 98,
+    "impressionen": 351,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
+   },
+   {
+    "stunden": 109.1,
+    "impressionen": 351,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
+   },
+   {
+    "stunden": 121.8,
+    "impressionen": 352,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp85",
@@ -4570,6 +4626,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 13,
     "kommentare": 3
+   },
+   {
+    "stunden": 51,
+    "impressionen": 804,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
+   },
+   {
+    "stunden": 62.1,
+    "impressionen": 847,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
+   },
+   {
+    "stunden": 74.8,
+    "impressionen": 866,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
    }
   ],
   "bild": "rp86",
@@ -4601,6 +4678,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 4,
     "kommentare": 0
+   },
+   {
+    "stunden": 27,
+    "impressionen": 259,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 38.1,
+    "impressionen": 280,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 50.8,
+    "impressionen": 291,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp98",
@@ -4618,7 +4716,29 @@ window.MK_ENTWUERFE = [
   "text": "Ich habe einem Vorstand angeboten, meine Arbeit an einer einzigen Sitzung messen zu lassen.\n\nSein Einwand war klar. „Wir brauchen keinen Strategieberater.“ Damit hatte er recht. Teure Folien und monatelange Analysen hätten ihm nichts gebracht.\n\nEr brauchte jemanden, der den Turbo einlegt. Also habe ich ihm vorgeschlagen, genau so viele Folien zu machen, wie es braucht, und wenn es zwei fokussierte sind, dann eben zwei. Nach der Aufsichtsratssitzung beurteilen wir gemeinsam, ob wir die Entscheidung bekommen haben.\n\nMein Honorar gibt es nicht für Fachlichkeit, sondern dafür, dass genau das Ergebnis eintritt, das mein Auftraggeber erreichen will.\n\nWenn du dir Hilfe von außen holst, vereinbare vorher, woran ihr den Erfolg messt. Ein Termin und eine Entscheidung reichen dafür.",
   "status": "veroeffentlicht",
   "datum": "2026-12-23",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 3,
+    "impressionen": 76,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 2
+   },
+   {
+    "stunden": 14.1,
+    "impressionen": 256,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
+   },
+   {
+    "stunden": 26.8,
+    "impressionen": 350,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 2
+   }
+  ],
   "bild": "rp88",
   "format": "Geschichte · Foto pur",
   "offen": "",
@@ -4632,7 +4752,7 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · Foto pur",
   "kern": "Weihnachtsgruß – Tage, an denen das Handy liegen bleibt.",
   "text": "Frohe Weihnachten!\n\nIch wünsche dir Tage, an denen das Handy einfach mal liegen bleibt. Zeit für deine Familie, für gutes Essen und für Gespräche, die in keinen Kalender passen.\n\nDanke, dass du in diesem Jahr hier mitgelesen und mitgedacht hast.\n\nGenieße die Feiertage.",
-  "status": "entwurf",
+  "status": "veroeffentlicht",
   "datum": "2026-12-24",
   "kennzahlen": [],
   "bild": "rp89",
