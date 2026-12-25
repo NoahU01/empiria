@@ -4494,6 +4494,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 157.3,
+    "impressionen": 555,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp60",
@@ -4581,6 +4588,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 133.3,
+    "impressionen": 353,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp85",
@@ -4647,6 +4661,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 13,
     "kommentare": 3
+   },
+   {
+    "stunden": 86.3,
+    "impressionen": 883,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
    }
   ],
   "bild": "rp86",
@@ -4699,6 +4720,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 62.3,
+    "impressionen": 300,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp98",
@@ -4737,6 +4765,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 7,
     "kommentare": 2
+   },
+   {
+    "stunden": 38.3,
+    "impressionen": 406,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 2
    }
   ],
   "bild": "rp88",
@@ -4754,7 +4789,15 @@ window.MK_ENTWUERFE = [
   "text": "Frohe Weihnachten!\n\nIch wünsche dir Tage, an denen das Handy einfach mal liegen bleibt. Zeit für deine Familie, für gutes Essen und für Gespräche, die in keinen Kalender passen.\n\nDanke, dass du in diesem Jahr hier mitgelesen und mitgedacht hast.\n\nGenieße die Feiertage.",
   "status": "veroeffentlicht",
   "datum": "2026-12-24",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 14.3,
+    "impressionen": 278,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp89",
   "format": "Du als Person · Foto pur",
   "offen": "",
@@ -4768,14 +4811,14 @@ window.MK_ENTWUERFE = [
   "art": "Du als Person · Foto pur",
   "kern": "Versicherung ist ein Kosmos – wer die Zusammenhänge kennt, findet Stellschrauben.",
   "text": "Wer Versicherung langweilig findet, hat noch nie genau hingeschaut.\n\nFür mich ist sie ein Kosmos, der die ganze Welt umspannt. Jede Sparte, jede Zielgruppe, dazu die Rückversicherung, die alles erst möglich macht.\n\nHinter jedem Vertrag steckt ein Mensch oder ein Betrieb mit einem Risiko, das er nicht allein tragen will.\n\nIch kenne ihre Schnittstellen, vom Vertrieb bis zur Rückversicherung. Deshalb muss mich niemand zum großen Bild briefen. Zum Problem und zum gewünschten Ergebnis schon.\n\nLangweilig wird es nur, wenn man die Zusammenhänge übersieht. Wer sie kennt, findet in jedem Haus Stellschrauben, an die sich noch keiner getraut hat.\n\nWas hat dich an unserer Branche zuletzt überrascht?",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-25",
   "kennzahlen": [],
   "bild": "rp90",
   "format": "Du als Person · Foto pur",
   "offen": "",
   "termin": "Fr 25.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7542118321467355136"
  },
  {
   "id": 240,
