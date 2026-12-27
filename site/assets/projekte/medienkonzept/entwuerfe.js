@@ -5030,19 +5030,15 @@ window.MK_ENTWUERFE = [
   "id": 218,
   "kanal": "daniel",
   "feld": null,
-  "art": "Geschichte · zwei Bildvarianten",
+  "art": "Geschichte · Foto mit gelber Fläche und Pfeil",
   "kern": "Eine Agentur braucht dieselbe strategische Klarheit wie ein Versicherer – im Gehen kommen die großen Fragen.",
   "text": "Strategieworkshop mit einer Versicherungsagentur. Wichtiger Programmpunkt: Raus an die frische Luft.\n\nBeim Gehen redet es sich anders. Der Kopf wird frei, und die großen Fragen kommen von selbst auf den Tisch.\n\n• Wie bleibt die Agentur in Zeiten von KI zukunftsfähig?\n• Womit verdient sie in fünf Jahren ihr Geld?\n• Wie sieht die digitale Vertriebsstrecke aus, die Kunden schon zur Agentur bringt, bevor der erste Anruf kommt?\n\nEine Agentur ist ein Unternehmen. Sie braucht dieselbe strategische Klarheit wie ein Versicherer, nur in kleinerem Maßstab.\n\nUnd wenn du willst, dass deine Mitarbeiter von sich aus zum Erfolg der Agentur und zur Strategie beitragen, müssen sie das Geschäftsmodell und die Strategie verstehen. Dafür bist du verantwortlich.\n\nSibylle und Thorsten, danke für den offenen Austausch und die tolle Zusammenarbeit – ich freue mich auf alles, was noch vor uns liegt!",
   "status": "freigegeben",
   "datum": "2026-12-28",
   "kennzahlen": [],
   "bild": "rp101",
-  "format": "Geschichte · zwei Bildvarianten",
+  "format": "Geschichte · Foto mit gelber Fläche und Pfeil",
   "offen": "",
-  "seiten": [
-   "rp101",
-   "rp102"
-  ],
   "termin": "Mo 28.12.",
   "url": ""
  },
