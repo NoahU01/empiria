@@ -4595,6 +4595,20 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 2
+   },
+   {
+    "stunden": 145.5,
+    "impressionen": 353,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
+   },
+   {
+    "stunden": 157.4,
+    "impressionen": 355,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 2
    }
   ],
   "bild": "rp85",
@@ -4668,6 +4682,41 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 13,
     "kommentare": 3
+   },
+   {
+    "stunden": 98.5,
+    "impressionen": 896,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
+   },
+   {
+    "stunden": 110.4,
+    "impressionen": 909,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
+   },
+   {
+    "stunden": 123.3,
+    "impressionen": 920,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
+   },
+   {
+    "stunden": 133.9,
+    "impressionen": 961,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
+   },
+   {
+    "stunden": 146.7,
+    "impressionen": 965,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
    }
   ],
   "bild": "rp86",
@@ -4727,6 +4776,41 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 74.5,
+    "impressionen": 303,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 86.4,
+    "impressionen": 312,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 99.3,
+    "impressionen": 315,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 109.9,
+    "impressionen": 317,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 122.7,
+    "impressionen": 325,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp98",
@@ -4772,6 +4856,41 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 2
+   },
+   {
+    "stunden": 50.5,
+    "impressionen": 438,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 2
+   },
+   {
+    "stunden": 62.4,
+    "impressionen": 470,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 2
+   },
+   {
+    "stunden": 75.3,
+    "impressionen": 493,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 2
+   },
+   {
+    "stunden": 85.9,
+    "impressionen": 540,
+    "reichweite": null,
+    "reaktionen": 8,
+    "kommentare": 2
+   },
+   {
+    "stunden": 98.7,
+    "impressionen": 559,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp88",
@@ -4796,6 +4915,41 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 8,
     "kommentare": 0
+   },
+   {
+    "stunden": 26.5,
+    "impressionen": 307,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 0
+   },
+   {
+    "stunden": 38.4,
+    "impressionen": 375,
+    "reichweite": null,
+    "reaktionen": 11,
+    "kommentare": 0
+   },
+   {
+    "stunden": 51.3,
+    "impressionen": 407,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 0
+   },
+   {
+    "stunden": 61.9,
+    "impressionen": 427,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 0
+   },
+   {
+    "stunden": 74.7,
+    "impressionen": 445,
+    "reichweite": null,
+    "reaktionen": 14,
+    "kommentare": 0
    }
   ],
   "bild": "rp89",
@@ -4813,28 +4967,48 @@ window.MK_ENTWUERFE = [
   "text": "Wer Versicherung langweilig findet, hat noch nie genau hingeschaut.\n\nFür mich ist sie ein Kosmos, der die ganze Welt umspannt. Jede Sparte, jede Zielgruppe, dazu die Rückversicherung, die alles erst möglich macht.\n\nHinter jedem Vertrag steckt ein Mensch oder ein Betrieb mit einem Risiko, das er nicht allein tragen will.\n\nIch kenne ihre Schnittstellen, vom Vertrieb bis zur Rückversicherung. Deshalb muss mich niemand zum großen Bild briefen. Zum Problem und zum gewünschten Ergebnis schon.\n\nLangweilig wird es nur, wenn man die Zusammenhänge übersieht. Wer sie kennt, findet in jedem Haus Stellschrauben, an die sich noch keiner getraut hat.\n\nWas hat dich an unserer Branche zuletzt überrascht?",
   "status": "veroeffentlicht",
   "datum": "2026-12-25",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 2.5,
+    "impressionen": 99,
+    "reichweite": null,
+    "reaktionen": 2,
+    "kommentare": 0
+   },
+   {
+    "stunden": 14.4,
+    "impressionen": 287,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 27.3,
+    "impressionen": 330,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 37.9,
+    "impressionen": 365,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 1
+   },
+   {
+    "stunden": 50.7,
+    "impressionen": 379,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 1
+   }
+  ],
   "bild": "rp90",
   "format": "Du als Person · Foto pur",
   "offen": "",
   "termin": "Fr 25.12.",
   "url": "https://www.linkedin.com/feed/update/urn:li:share:7542118321467355136"
- },
- {
-  "id": 240,
-  "kanal": "daniel",
-  "feld": null,
-  "art": "Werkzeug · Foto pur",
-  "kern": "Zusage aus der eigenen Rolle – drei Prüffragen; manchmal ist der nächste Schritt, keinen zu gehen.",
-  "text": "Eine Einladung zu einem zweitägigen Event haben wir im Workshop bewusst nicht entschieden.\n\nDie beiden Geschäftsführer hätten schnell zusagen können. Stattdessen haben wir drei Dinge geprüft. Ist das gut investierte Zeit, passt es zu ihrer Rolle, und was würde die Alternative bringen?\n\nDanach war klar, dass die Entscheidung warten kann. Zugesagt wird aus der eigenen Rolle heraus und nicht, um eine Erwartung zu erfüllen.\n\nWas als Nächstes kommt, weiß ich meistens, weil ich die Optionen vorher sauber herausarbeite. Manchmal heißt der nächste Schritt eben, erst mal keinen zu gehen.\n\nZwischen den Jahren landen auch bei dir Einladungen und Anfragen für 2027. Bevor du zusagst, stelle dir dieselben drei Fragen.",
-  "status": "entwurf",
-  "datum": "2026-12-26",
-  "kennzahlen": [],
-  "bild": "rp91",
-  "format": "Werkzeug · Foto pur",
-  "offen": "",
-  "termin": "Sa 26.12.",
-  "url": ""
  },
  {
   "id": 241,
@@ -4843,7 +5017,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Kunden sagen, dass sie selbst das Problem sind – „Willst du diesen Weg gehen, ja oder nein?“",
   "text": "Ich habe Kunden schon mehrfach gesagt, dass sie selbst das Problem sind.\n\nMeistens ging es um ihren Führungsstil oder um den Umgang mit wichtigen Beteiligten im Haus. Das Thema lag nicht in der Organisation, sondern bei der Person, die mich geholt hatte.\n\nWie direkt ich werde, hängt vom Gegenüber ab. Manchen sage ich es geradeheraus. Bei anderen gehe ich über die Situation und frage: „Willst du diesen Weg gehen, ja oder nein?“\n\nBequem ist das nicht, für keinen von uns beiden. Aber wer mich holt, will vorankommen, und das geht nicht, solange alle um den eigentlichen Punkt herumreden.\n\nWer sagt dir, wenn du selbst das Problem bist?",
-  "status": "entwurf",
+  "status": "veroeffentlicht",
   "datum": "2026-12-27",
   "kennzahlen": [],
   "bild": "rp92",
@@ -4981,6 +5155,22 @@ window.MK_ENTWUERFE = [
   "url": ""
  },
  {
+  "id": 240,
+  "kanal": "daniel",
+  "feld": null,
+  "art": "Werkzeug · Foto pur",
+  "kern": "Zusage aus der eigenen Rolle – drei Prüffragen; manchmal ist der nächste Schritt, keinen zu gehen.",
+  "text": "Eine Einladung zu einem zweitägigen Event haben wir im Workshop bewusst nicht entschieden.\n\nDie beiden Geschäftsführer hätten schnell zusagen können. Stattdessen haben wir drei Dinge geprüft. Ist das gut investierte Zeit, passt es zu ihrer Rolle, und was würde die Alternative bringen?\n\nDanach war klar, dass die Entscheidung warten kann. Zugesagt wird aus der eigenen Rolle heraus und nicht, um eine Erwartung zu erfüllen.\n\nWas als Nächstes kommt, weiß ich meistens, weil ich die Optionen vorher sauber herausarbeite. Manchmal heißt der nächste Schritt eben, erst mal keinen zu gehen.\n\nGerade landen auch bei dir die ersten Einladungen und Anfragen für 2027. Bevor du zusagst, stelle dir dieselben drei Fragen.",
+  "status": "entwurf",
+  "datum": "2027-01-05",
+  "kennzahlen": [],
+  "bild": "rp91",
+  "format": "Werkzeug · Foto pur",
+  "offen": "",
+  "termin": "Di 05.01.",
+  "url": ""
+ },
+ {
   "id": 149,
   "kanal": "daniel",
   "feld": "Geschichten aus der Praxis",
@@ -4998,5 +5188,5 @@ window.MK_ENTWUERFE = [
  }
 ];
 window.MK_FELDER = {"01 Strategie im Alltag": "01 Strategie im Alltag", "02 Komplexe Themen": "02 Komplexe Themen", "Branche eingeordnet": "Branche eingeordnet"};
-window.MK_WOCHEN = [{"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 64}, {"tag": "Di 22.12.", "i": 65}, {"tag": "Mi 23.12.", "i": 66}, {"tag": "Do 24.12.", "i": 67}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12.", "i": 69}, {"tag": "So 27.12.", "i": 70}]}, {"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 71}, {"tag": "Di 29.12.", "i": 72}, {"tag": "Mi 30.12.", "i": 73}, {"tag": "Do 31.12.", "i": 74}, {"tag": "Fr 01.01.", "i": 75}, {"tag": "Sa 02.01.", "i": 76}, {"tag": "So 03.01.", "i": 77}]}, {"kw": "KW 1", "spanne": "04.01.–10.01.", "tage": [{"tag": "Mo 04.01.", "i": 78}, {"tag": "Di 05.01."}, {"tag": "Mi 06.01."}, {"tag": "Do 07.01."}, {"tag": "Fr 08.01."}, {"tag": "Sa 09.01."}, {"tag": "So 10.01.", "i": 79}]}];
-window.MK_ARCHIV = [{"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12."}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12."}, {"tag": "Fr 11.12.", "i": 55}, {"tag": "Sa 12.12.", "i": 56}, {"tag": "So 13.12.", "i": 57}]}, {"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
+window.MK_WOCHEN = [{"kw": "KW 53", "spanne": "28.12.–03.01.", "tage": [{"tag": "Mo 28.12.", "i": 70}, {"tag": "Di 29.12.", "i": 71}, {"tag": "Mi 30.12.", "i": 72}, {"tag": "Do 31.12.", "i": 73}, {"tag": "Fr 01.01.", "i": 74}, {"tag": "Sa 02.01.", "i": 75}, {"tag": "So 03.01.", "i": 76}]}, {"kw": "KW 1", "spanne": "04.01.–10.01.", "tage": [{"tag": "Mo 04.01.", "i": 77}, {"tag": "Di 05.01.", "i": 78}, {"tag": "Mi 06.01."}, {"tag": "Do 07.01."}, {"tag": "Fr 08.01."}, {"tag": "Sa 09.01."}, {"tag": "So 10.01.", "i": 79}]}];
+window.MK_ARCHIV = [{"kw": "KW 52", "spanne": "21.12.–27.12.", "tage": [{"tag": "Mo 21.12.", "i": 64}, {"tag": "Di 22.12.", "i": 65}, {"tag": "Mi 23.12.", "i": 66}, {"tag": "Do 24.12.", "i": 67}, {"tag": "Fr 25.12.", "i": 68}, {"tag": "Sa 26.12."}, {"tag": "So 27.12.", "i": 69}]}, {"kw": "KW 51", "spanne": "14.12.–20.12.", "tage": [{"tag": "Mo 14.12.", "i": 58}, {"tag": "Di 15.12.", "i": 59}, {"tag": "Mi 16.12.", "i": 60}, {"tag": "Do 17.12.", "i": 61}, {"tag": "Fr 18.12.", "i": 62}, {"tag": "Sa 19.12.", "i": 63}, {"tag": "So 20.12."}]}, {"kw": "KW 50", "spanne": "07.12.–13.12.", "tage": [{"tag": "Mo 07.12.", "i": 52}, {"tag": "Di 08.12.", "i": 53}, {"tag": "Mi 09.12.", "i": 54}, {"tag": "Do 10.12."}, {"tag": "Fr 11.12.", "i": 55}, {"tag": "Sa 12.12.", "i": 56}, {"tag": "So 13.12.", "i": 57}]}, {"kw": "KW 49", "spanne": "30.11.–06.12.", "tage": [{"tag": "Mo 30.11.", "i": 46}, {"tag": "Di 01.12.", "i": 47}, {"tag": "Mi 02.12.", "i": 48}, {"tag": "Do 03.12.", "i": 49}, {"tag": "Fr 04.12.", "i": 50}, {"tag": "Sa 05.12.", "i": 51}, {"tag": "So 06.12."}]}, {"kw": "KW 48", "spanne": "23.11.–29.11.", "tage": [{"tag": "Mo 23.11.", "i": 39}, {"tag": "Di 24.11.", "i": 40}, {"tag": "Mi 25.11.", "i": 41}, {"tag": "Do 26.11.", "i": 42}, {"tag": "Fr 27.11.", "i": 43}, {"tag": "Sa 28.11.", "i": 44}, {"tag": "So 29.11.", "i": 45}]}, {"kw": "KW 47", "spanne": "16.11.–22.11.", "tage": [{"tag": "Mo 16.11.", "i": 32}, {"tag": "Di 17.11.", "i": 33}, {"tag": "Mi 18.11.", "i": 34}, {"tag": "Do 19.11.", "i": 35}, {"tag": "Fr 20.11.", "i": 36}, {"tag": "Sa 21.11.", "i": 37}, {"tag": "So 22.11.", "i": 38}]}, {"kw": "KW 46", "spanne": "09.11.–15.11.", "tage": [{"tag": "Mo 09.11.", "i": 26}, {"tag": "Di 10.11.", "i": 27}, {"tag": "Mi 11.11.", "i": 28}, {"tag": "Do 12.11.", "i": 29}, {"tag": "Fr 13.11.", "i": 30}, {"tag": "Sa 14.11."}, {"tag": "So 15.11.", "i": 31}]}, {"kw": "KW 45", "spanne": "02.11.–08.11.", "tage": [{"tag": "Mo 02.11.", "i": 19}, {"tag": "Di 03.11.", "i": 20}, {"tag": "Mi 04.11.", "i": 21}, {"tag": "Do 05.11.", "i": 22}, {"tag": "Fr 06.11.", "i": 23}, {"tag": "Sa 07.11.", "i": 24}, {"tag": "So 08.11.", "i": 25}]}, {"kw": "KW 44", "spanne": "26.10.–01.11.", "tage": [{"tag": "Mo 26.10.", "i": 12}, {"tag": "Di 27.10.", "i": 13}, {"tag": "Mi 28.10.", "i": 14}, {"tag": "Do 29.10.", "i": 15}, {"tag": "Fr 30.10.", "i": 16}, {"tag": "Sa 31.10.", "i": 17}, {"tag": "So 01.11.", "i": 18}]}, {"kw": "KW 43", "spanne": "19.10.–25.10.", "tage": [{"tag": "Mo 19.10.", "i": 5}, {"tag": "Di 20.10.", "i": 6}, {"tag": "Mi 21.10.", "i": 7}, {"tag": "Do 22.10.", "i": 8}, {"tag": "Fr 23.10.", "i": 9}, {"tag": "Sa 24.10.", "i": 10}, {"tag": "So 25.10.", "i": 11}]}, {"kw": "KW 42", "spanne": "12.10.–18.10.", "tage": [{"tag": "Mo 12.10."}, {"tag": "Di 13.10."}, {"tag": "Mi 14.10.", "i": 0}, {"tag": "Do 15.10.", "i": 1}, {"tag": "Fr 16.10.", "i": 2}, {"tag": "Sa 17.10.", "i": 3}, {"tag": "So 18.10.", "i": 4}]}];
