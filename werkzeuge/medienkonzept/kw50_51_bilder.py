@@ -57,6 +57,14 @@ def sektionen(NAME, vb, SYS):
   <div style="position:absolute;left:0;top:0;width:1080px;height:810px;overflow:hidden">%s</div>
   <p style="position:absolute;left:80px;right:80px;top:880px;%s;color:#fff">%s</p>%s</section>""" % (pid, img, LORA % 72, satz, weiss_name)
 
+    def quer_gelb(pid, bild, pos, satz):
+        # Querformat-Foto groß oben (70 %), gelbe Fläche mit großem Satz darunter – statt dunklem Band (Daniel 27.12.2026: „sieht aus wie ein Nachruf“)
+        img = vb(bild, pos).replace('style="', 'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;', 1)
+        return """<section class="p" id="%s" style="background:#fff400">
+  <div style="position:absolute;left:0;top:0;width:1080px;height:945px;overflow:hidden">%s</div>
+  <div style="position:absolute;left:80px;right:80px;top:945px;bottom:0;display:flex;align-items:center">
+    <p style="margin:0;font:600 76px/1.12 Lora,Georgia,serif;letter-spacing:-.015em;color:#1a1817">%s</p></div></section>""" % (pid, img, satz)
+
     def foto(pid, bild, pos):
         # Foto ohne Namenszeile und ohne Verlauf (Daniel 08.12.2026: Name auf dem Foto macht keinen Sinn)
         return '<section class="p vollbild" id="%s">%s</section>' % (pid, vb(bild, pos))
@@ -112,4 +120,5 @@ def sektionen(NAME, vb, SYS):
         foto("rp98", "foto-steinbogen.jpg", "50% 35%"),                                            # 03.01. Mit Machern arbeiten (IMG_8407)
         pur("rp99", "foto-kaugummiparkplatz.jpg", "50% 50%"),                                      # 04.01. Kaugummiparkplatz Parkhaus Stuttgart (Daniel 21.12.2026)
         foto("rp100", "foto-hell-shirt.jpg", "50% 30%"),                                           # 31.12. Bauchentscheidungen, danach dazu stehen (IMG_7951)
+        quer_gelb("rp101", "foto-agentur-walk.jpg", "50% 50%", "Die Zukunft der Agentur,<br>im Gehen besprochen."),   # 28.12. Sibylle und Thorsten, 4:5 mit gelber Fläche
     ]
