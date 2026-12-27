@@ -111,5 +111,5 @@ def sektionen(NAME, vb, SYS):
         foto("rp97", "foto-besprechung-cafe.jpg", "45% 50%"),                                      # 02.01. Der Auftritt entscheidet (IMG_7837)
         foto("rp98", "foto-steinbogen.jpg", "50% 35%"),                                            # 03.01. Mit Machern arbeiten (IMG_8407)
         pur("rp99", "foto-kaugummiparkplatz.jpg", "50% 50%"),                                      # 04.01. Kaugummiparkplatz Parkhaus Stuttgart (Daniel 21.12.2026)
-        kritzel("rp100", "foto-hell-shirt.jpg", "50% 30%", "3 von 8.", 60, 40, 600, False, 150),     # 31.12. Zweite Runde Händleranfragen – Kritzelei wie das Original rp57 (IMG_7951)
+        foto("rp100", "foto-hell-shirt.jpg", "50% 30%"),                                           # 31.12. Bauchentscheidungen, danach dazu stehen (IMG_7951)
     ]
