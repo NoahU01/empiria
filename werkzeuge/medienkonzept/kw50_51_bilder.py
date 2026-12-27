@@ -65,6 +65,33 @@ def sektionen(NAME, vb, SYS):
   <div style="position:absolute;left:80px;right:80px;top:945px;bottom:0;display:flex;align-items:center">
     <p style="margin:0;font:600 76px/1.12 Lora,Georgia,serif;letter-spacing:-.015em;color:#1a1817">%s</p></div></section>""" % (pid, img, satz)
 
+    import os as _os, re as _re
+    _sprite = open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "seiten-vorlage.html"), encoding="utf-8").read()
+    _m = _re.search(r'<symbol id="ic-forward" viewBox="([^"]+)">(.*?)</symbol>', _sprite, _re.S)
+    PFEIL = '<svg viewBox="%s" aria-hidden="true" style="width:100%%;height:100%%;display:block">%s</svg>' % (_m.group(1), _m.group(2).strip())
+
+    def quer_gelb_pfeil(pid, bild, pos, satz):
+        # Wie Satzkarte Gelb: Foto oben, gelbe Fläche unten mit Satz und angeschnittenem schwarzem Doppelpfeil (Daniel 27.12.2026)
+        img = vb(bild, pos).replace('style="', 'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;', 1)
+        return """<section class="p" id="%s" style="background:#fff400;overflow:hidden">
+  <div style="position:absolute;left:0;top:0;width:1080px;height:900px;overflow:hidden">%s</div>
+  <div style="position:absolute;width:560px;height:560px;right:-190px;bottom:-200px;color:#1a1817">%s</div>
+  <div style="position:absolute;left:80px;width:640px;top:900px;bottom:0;display:flex;align-items:center">
+    <p style="margin:0;font:600 60px/1.14 Lora,Georgia,serif;letter-spacing:-.015em;color:#1a1817;white-space:nowrap">%s</p></div></section>""" % (pid, img, PFEIL, satz)
+
+    def kasten(pid, bild, pos, kicker, oben, unten):
+        # Volksfest-Kasten / Posting im Posting: graue Fläche, weiße Karte, oben und unten weiß mit Text, Foto in der Mitte (Daniel 27.12.2026)
+        img = vb(bild, pos).replace('style="', 'style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;', 1)
+        return """<section class="p" id="%s" style="background:#ece9e5">
+  <div style="position:absolute;inset:64px;border-radius:34px;background:#fff;border:2px solid #ddd8d2;overflow:hidden;display:flex;flex-direction:column">
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 52px">
+      <small style="font:700 22px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b6762">%s</small>
+      <p style="margin:18px 0 0;font:600 46px/1.16 Lora,Georgia,serif;letter-spacing:-.01em;color:#1a1817">%s</p></div>
+    <div style="position:relative;flex:0 0 714px">%s</div>
+    <div style="flex:1;display:flex;align-items:center;padding:0 52px">
+      <p style="margin:0;font:600 46px/1.16 Lora,Georgia,serif;letter-spacing:-.01em;color:#1a1817">%s</p></div>
+  </div></section>""" % (pid, kicker, oben, img, unten)
+
     def foto(pid, bild, pos):
         # Foto ohne Namenszeile und ohne Verlauf (Daniel 08.12.2026: Name auf dem Foto macht keinen Sinn)
         return '<section class="p vollbild" id="%s">%s</section>' % (pid, vb(bild, pos))
@@ -120,5 +147,6 @@ def sektionen(NAME, vb, SYS):
         foto("rp98", "foto-steinbogen.jpg", "50% 35%"),                                            # 03.01. Mit Machern arbeiten (IMG_8407)
         pur("rp99", "foto-kaugummiparkplatz.jpg", "50% 50%"),                                      # 04.01. Kaugummiparkplatz Parkhaus Stuttgart (Daniel 21.12.2026)
         foto("rp100", "foto-hell-shirt.jpg", "50% 30%"),                                           # 31.12. Bauchentscheidungen, danach dazu stehen (IMG_7951)
-        quer_gelb("rp101", "foto-agentur-walk.jpg", "50% 50%", "Die Zukunft der Agentur,<br>im Gehen besprochen."),   # 28.12. Sibylle und Thorsten, 4:5 mit gelber Fläche
+        quer_gelb_pfeil("rp101", "foto-agentur-walk.jpg", "50% 50%", "Die großen Fragen<br>kommen beim Gehen."),   # 28.12. Variante 1: gelbe Fläche mit angeschnittenem Doppelpfeil
+        kasten("rp102", "foto-agentur-walk.jpg", "50% 50%", "Strategieworkshop · Agentur", "Wie bleibt die Agentur in Zeiten von KI zukunftsfähig?", "Die Antwort findet man selten am Konferenztisch."),   # 28.12. Variante 2: Volksfest-Kasten
     ]
