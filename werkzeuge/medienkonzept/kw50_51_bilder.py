@@ -148,5 +148,4 @@ def sektionen(NAME, vb, SYS):
         pur("rp99", "foto-kaugummiparkplatz.jpg", "50% 50%"),                                      # 04.01. Kaugummiparkplatz Parkhaus Stuttgart (Daniel 21.12.2026)
         foto("rp100", "foto-hell-shirt.jpg", "50% 30%"),                                           # 31.12. Bauchentscheidungen, danach dazu stehen (IMG_7951)
         quer_gelb_pfeil("rp101", "foto-agentur-walk.jpg", "50% 50%", "Die großen Fragen<br>kommen beim Gehen."),   # 28.12. Variante 1: gelbe Fläche mit angeschnittenem Doppelpfeil
-        kasten("rp102", "foto-agentur-walk.jpg", "50% 50%", "Strategieworkshop · Agentur", "Wie bleibt die Agentur in Zeiten von KI zukunftsfähig?", "Die Antwort findet man selten am Konferenztisch."),   # 28.12. Variante 2: Volksfest-Kasten
     ]
