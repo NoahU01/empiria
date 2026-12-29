@@ -4940,6 +4940,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 147,
+    "impressionen": 683,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp88",
@@ -5020,6 +5027,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 14,
     "kommentare": 0
+   },
+   {
+    "stunden": 123,
+    "impressionen": 570,
+    "reichweite": null,
+    "reaktionen": 14,
+    "kommentare": 0
    }
   ],
   "bild": "rp89",
@@ -5093,6 +5107,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 7,
     "kommentare": 1
+   },
+   {
+    "stunden": 99,
+    "impressionen": 403,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 1
    }
   ],
   "bild": "rp90",
@@ -5131,6 +5152,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 5,
     "kommentare": 0
+   },
+   {
+    "stunden": 51,
+    "impressionen": 428,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
    }
   ],
   "bild": "rp92",
@@ -5162,6 +5190,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 27,
+    "impressionen": 294,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp101",
@@ -5179,7 +5214,15 @@ window.MK_ENTWUERFE = [
   "text": "Ob ein Vorhaben durchkommt, entscheidet sich selten in der Sitzung.\n\nGewonnen wird davor und danach. Vor wichtigen Terminen spreche ich mit den Beteiligten einzeln, baue Interesse auf und schmiede Allianzen.\n\nBesonders wichtig sind die kritischen Alphatiere. Die hole ich so früh wie möglich ins Boot, mit einem ehrlichen Satz: „Ohne Ihren Input schaffen wir das nicht.“\n\nOb das Vorhaben am Ende durchgeht, liegt kaum an der Qualität der Unterlagen. Es hängt daran, wie gut du diese eine Person eingefangen hast.\n\nWer kann dein nächstes großes Thema kippen? Rede mit dieser Person, bevor sie die Unterlage zum ersten Mal sieht.",
   "status": "veroeffentlicht",
   "datum": "2026-12-29",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 3,
+    "impressionen": 114,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 1
+   }
+  ],
   "bild": "rp93",
   "format": "Geschichte · Foto pur",
   "offen": "",
@@ -5193,7 +5236,7 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Ankündigungsweltmeister – zu jedem Termin etwas mitbringen, womit andere weiterarbeiten können.",
   "text": "Ankündigungsweltmeister wird man schneller, als man denkt.\n\nJede Woche eine Statusmeldung. Wir sind dran, es läuft, bald gibt es mehr. Kommt dreimal hintereinander nichts, womit jemand arbeiten kann, bist du die Person, die nur ankündigt. Egal, wie viel du im Hintergrund wirklich geschafft hast.\n\nDeshalb bringe ich zu jedem Termin etwas mit, das man anfassen kann. Einen Entwurf, eine Skizze, eine Seite für den nächsten Arbeitsschritt, auch wenn sie noch nicht fertig ist. Das bringt ein Thema spürbar weiter als jeder Zwischenstand.\n\nWenn du heute auf dein Jahr zurückschaust, zähle nicht, was du angekündigt hast. Entscheidend ist, womit andere weiterarbeiten konnten.",
-  "status": "entwurf",
+  "status": "geplant",
   "datum": "2026-12-30",
   "kennzahlen": [],
   "bild": "rp95",
