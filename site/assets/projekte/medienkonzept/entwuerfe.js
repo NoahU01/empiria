@@ -4717,6 +4717,13 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 13,
     "kommentare": 3
+   },
+   {
+    "stunden": 158.6,
+    "impressionen": 973,
+    "reichweite": null,
+    "reaktionen": 13,
+    "kommentare": 3
    }
   ],
   "bild": "rp86",
@@ -4811,6 +4818,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 0
+   },
+   {
+    "stunden": 134.6,
+    "impressionen": 329,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 146.6,
+    "impressionen": 331,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   },
+   {
+    "stunden": 159.2,
+    "impressionen": 333,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
    }
   ],
   "bild": "rp98",
@@ -4891,6 +4919,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 9,
     "kommentare": 2
+   },
+   {
+    "stunden": 110.6,
+    "impressionen": 620,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
+   },
+   {
+    "stunden": 122.6,
+    "impressionen": 645,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
+   },
+   {
+    "stunden": 135.2,
+    "impressionen": 670,
+    "reichweite": null,
+    "reaktionen": 9,
+    "kommentare": 2
    }
   ],
   "bild": "rp88",
@@ -4950,6 +4999,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 14,
     "kommentare": 0
+   },
+   {
+    "stunden": 86.6,
+    "impressionen": 515,
+    "reichweite": null,
+    "reaktionen": 14,
+    "kommentare": 0
+   },
+   {
+    "stunden": 98.6,
+    "impressionen": 543,
+    "reichweite": null,
+    "reaktionen": 14,
+    "kommentare": 0
+   },
+   {
+    "stunden": 111.2,
+    "impressionen": 570,
+    "reichweite": null,
+    "reaktionen": 14,
+    "kommentare": 0
    }
   ],
   "bild": "rp89",
@@ -5002,6 +5072,27 @@ window.MK_ENTWUERFE = [
     "reichweite": null,
     "reaktionen": 6,
     "kommentare": 1
+   },
+   {
+    "stunden": 62.6,
+    "impressionen": 387,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 1
+   },
+   {
+    "stunden": 74.6,
+    "impressionen": 392,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 1
+   },
+   {
+    "stunden": 87.2,
+    "impressionen": 400,
+    "reichweite": null,
+    "reaktionen": 7,
+    "kommentare": 1
    }
   ],
   "bild": "rp90",
@@ -5019,7 +5110,29 @@ window.MK_ENTWUERFE = [
   "text": "Ich habe Kunden schon mehrfach gesagt, dass sie selbst das Problem sind.\n\nMeistens ging es um ihren Führungsstil oder um den Umgang mit wichtigen Beteiligten im Haus. Das Thema lag nicht in der Organisation, sondern bei der Person, die mich geholt hatte.\n\nWie direkt ich werde, hängt vom Gegenüber ab. Manchen sage ich es geradeheraus. Bei anderen gehe ich über die Situation und frage: „Willst du diesen Weg gehen, ja oder nein?“\n\nBequem ist das nicht, für keinen von uns beiden. Aber wer mich holt, will vorankommen, und das geht nicht, solange alle um den eigentlichen Punkt herumreden.\n\nWer sagt dir, wenn du selbst das Problem bist?",
   "status": "veroeffentlicht",
   "datum": "2026-12-27",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 14.6,
+    "impressionen": 277,
+    "reichweite": null,
+    "reaktionen": 4,
+    "kommentare": 0
+   },
+   {
+    "stunden": 26.6,
+    "impressionen": 371,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 39.2,
+    "impressionen": 416,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp92",
   "format": "Geschichte · Foto pur",
   "offen": "",
@@ -5033,9 +5146,24 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto mit gelber Fläche und Pfeil",
   "kern": "Eine Agentur braucht dieselbe strategische Klarheit wie ein Versicherer – im Gehen kommen die großen Fragen.",
   "text": "Strategieworkshop mit einer Versicherungsagentur. Wichtiger Programmpunkt: Raus an die frische Luft.\n\nBeim Gehen redet es sich anders. Der Kopf wird frei, und die großen Fragen kommen von selbst auf den Tisch.\n\n• Wie bleibt die Agentur in Zeiten von KI zukunftsfähig?\n• Womit verdient sie in fünf Jahren ihr Geld?\n• Wie sieht die digitale Vertriebsstrecke aus, die Kunden schon zur Agentur bringt, bevor der erste Anruf kommt?\n\nEine Agentur ist ein Unternehmen. Sie braucht dieselbe strategische Klarheit wie ein Versicherer, nur in kleinerem Maßstab.\n\nUnd wenn du willst, dass deine Mitarbeiter von sich aus zum Erfolg der Agentur und zur Strategie beitragen, müssen sie das Geschäftsmodell und die Strategie verstehen. Dafür bist du verantwortlich.\n\nSibylle und Thorsten, danke für den offenen Austausch und die tolle Zusammenarbeit – ich freue mich auf alles, was noch vor uns liegt!",
-  "status": "freigegeben",
+  "status": "veroeffentlicht",
   "datum": "2026-12-28",
-  "kennzahlen": [],
+  "kennzahlen": [
+   {
+    "stunden": 2.6,
+    "impressionen": 101,
+    "reichweite": null,
+    "reaktionen": 5,
+    "kommentare": 0
+   },
+   {
+    "stunden": 15.2,
+    "impressionen": 284,
+    "reichweite": null,
+    "reaktionen": 6,
+    "kommentare": 0
+   }
+  ],
   "bild": "rp101",
   "format": "Geschichte · Foto mit gelber Fläche und Pfeil",
   "offen": "",
@@ -5049,14 +5177,14 @@ window.MK_ENTWUERFE = [
   "art": "Geschichte · Foto pur",
   "kern": "Gewonnen wird vor und nach dem Termin – kritische Alphatiere früh einbinden.",
   "text": "Ob ein Vorhaben durchkommt, entscheidet sich selten in der Sitzung.\n\nGewonnen wird davor und danach. Vor wichtigen Terminen spreche ich mit den Beteiligten einzeln, baue Interesse auf und schmiede Allianzen.\n\nBesonders wichtig sind die kritischen Alphatiere. Die hole ich so früh wie möglich ins Boot, mit einem ehrlichen Satz: „Ohne Ihren Input schaffen wir das nicht.“\n\nOb das Vorhaben am Ende durchgeht, liegt kaum an der Qualität der Unterlagen. Es hängt daran, wie gut du diese eine Person eingefangen hast.\n\nWer kann dein nächstes großes Thema kippen? Rede mit dieser Person, bevor sie die Unterlage zum ersten Mal sieht.",
-  "status": "geplant",
+  "status": "veroeffentlicht",
   "datum": "2026-12-29",
   "kennzahlen": [],
   "bild": "rp93",
   "format": "Geschichte · Foto pur",
   "offen": "",
   "termin": "Di 29.12.",
-  "url": ""
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7543567839488544768"
  },
  {
   "id": 249,
